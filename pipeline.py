@@ -55,9 +55,11 @@ def load_state():
 def clean_generated_files():
     OUTPUT.mkdir(exist_ok=True)
     for item in OUTPUT.iterdir():
-        if item.name in KEEP or (item.name.startswith("bgm") and item.suffix.lower()==".mp3"):
+        # Preserve background music (any .mp3 under output/) and the history file,
+        # so tracked files under output/ are never touched by the cleanup pass.
+        if item.suffix.lower() == ".mp3" or item.name in KEEP:
             continue
-        shutil.rmtree(item) if item.is_dir() else item.unlink()
+        shutil.rmtree(item) if item.is_dir() else item.unlink() 
 
 
 def run_pipeline():
