@@ -46,7 +46,7 @@ def _as_list(value):
     return list(value)
 
 
-def build_prompt(visual: dict) -> str:
+def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
     """Convert a scene's visual dict into a natural-language image prompt."""
     character = str(visual.get("character", "stickman")).lower()
     action = str(visual.get("action", "")).strip()
@@ -56,13 +56,20 @@ def build_prompt(visual: dict) -> str:
 
     parts = [STYLE_PREFIX]
 
+    if for_thumbnail:
+        parts.append(
+            "Wide cinematic composition. Main character positioned on the RIGHT third "
+            "of the frame, filling roughly 45% of the frame height. "
+            "The LEFT two-thirds is mostly open, uncluttered background. "
+            "Bold, dramatic, exaggerated expression. High color contrast. "
+        )
+
     if character in ("none", "object_only", "no_character"):
         if action:
             parts.append(f"Still-life composition: {action}. ")
         if objects:
             parts.append(f"Showing {', '.join(objects)}. ")
     else:
-        # Reinterpret "stickman" as a real illustrated person, not a literal stick figure.
         subject = action or "standing"
         parts.append(f"A simple stylized human character {subject}. ")
         parts.append(f"The character has a {expression} expression. ")
@@ -74,9 +81,15 @@ def build_prompt(visual: dict) -> str:
     return "".join(parts)
 
 
-def generate_image(prompt: str, width: int, height: int) -> bytes:
-    """POST to Cloudflare and return raw image bytes. Retries on 429 and transient errors."""
-    payload = {"prompt": prompt, "steps": 4, "width": width, "height": height}
+def generate_image(prompt: str) -> bytes:
+    """POST to Cloudflare and return raw image bytes.
+
+    Cloudflare's flux-1-schnell does NOT accept width/height — only prompt and
+    steps (max 8). Sending width/height causes HTTP 400. The model returns a
+    default-size image (usually 1024x1024) which we resize locally.
+    """
+    # Note: steps is optional (max 8). 4 is the documented default.
+    payload = {"prompt": prompt, "steps": 4}
     headers = {"Authorization": f"Bearer {CF_API_TOKEN}"}
 
     for attempt in range(1, 5):
@@ -109,10 +122,34 @@ def generate_image(prompt: str, width: int, height: int) -> bytes:
 
 
 def save_jpeg(raw: bytes, path: Path, target_size: tuple[int, int]) -> None:
-    """Decode, upscale to the renderer's expected size with LANCZOS, save as JPEG."""
+    """Decode, crop to the target aspect ratio, resize with LANCZOS, save as JPEG.
+
+    The model returns a default square-ish image. We center-crop to the
+    requested aspect ratio first, then resize to the exact video dimensions.
+    This guarantees the output can never be 'bigger than the frame'.
+    """
     img = Image.open(BytesIO(raw)).convert("RGB")
+    target_w, target_h = target_size
+    target_ratio = target_w / target_h
+    src_w, src_h = img.size
+    src_ratio = src_w / src_h
+
+    if abs(src_ratio - target_ratio) > 0.01:
+        # Center-crop to the target aspect ratio before resizing.
+        if src_ratio > target_ratio:
+            # Source is wider — crop left/right
+            new_w = int(src_h * target_ratio)
+            left = (src_w - new_w) // 2
+            img = img.crop((left, 0, left + new_w, src_h))
+        else:
+            # Source is taller — crop top/bottom
+            new_h = int(src_w / target_ratio)
+            top = (src_h - new_h) // 2
+            img = img.crop((0, top, src_w, top + new_h))
+
     if img.size != target_size:
         img = img.resize(target_size, Image.LANCZOS)
+
     path.parent.mkdir(parents=True, exist_ok=True)
     img.save(path, "JPEG", quality=92, optimize=True)
 
@@ -145,10 +182,6 @@ def main():
         video_type = plan_file.name.replace("_scene_plan.json", "")
         data = load_json(plan_file)
         is_short = video_type == "short"
-
-        # Generate slightly smaller than the video resolution, then upscale.
-        # Keeps Neuron cost low; flat illustration upscales cleanly with LANCZOS.
-        gen_size = (576, 1024) if is_short else (1024, 576)
         final_size = (1080, 1920) if is_short else (1920, 1080)
 
         scenes = data.get("scenes", [])
@@ -163,21 +196,21 @@ def main():
 
             prompt = build_prompt(scene.get("visual", {}))
             print(f"  [{video_type} scene {scene['scene_id']}] generating...")
-            raw = generate_image(prompt, *gen_size)
+            raw = generate_image(prompt)
             save_jpeg(raw, path, final_size)
             print(f"    -> {path.name}")
             generated += 1
 
-        # Thumbnail art
+        # Thumbnail art — same fixed-size approach.
         thumb_path = images_dir / f"{video_type}_thumb_art.jpg"
         assets.append(str(thumb_path))
         if _already_ok(thumb_path):
             print(f"  [cached] {thumb_path.name}")
             cached += 1
         else:
-            prompt = build_prompt(data.get("thumbnail_visual", {}))
+            prompt = build_prompt(data.get("thumbnail_visual", {}), for_thumbnail=True)
             print(f"  [{video_type} thumbnail] generating...")
-            raw = generate_image(prompt, *gen_size)
+            raw = generate_image(prompt)
             save_jpeg(raw, thumb_path, final_size)
             print(f"    -> {thumb_path.name}")
             generated += 1
