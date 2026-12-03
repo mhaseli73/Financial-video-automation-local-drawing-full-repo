@@ -1,0 +1,307 @@
+{
+  "id": "finance_003",
+  "enabled": true,
+  "title": "Why Discounts Make You Spend More",
+  "theme": "Consumer psychology",
+  "topic_angle": "How reference prices, urgency, multi-buy offers, and premium upgrades can turn apparent savings into unplanned spending",
+  "style": "myth_vs_fact",
+  "thumb_text": "SALE OR TRAP?",
+  "thumb_highlight": "TRAP",
+  "long": {
+    "title": "Why Discounts Make You Spend More",
+    "narration": "A bright sale sign says forty percent off. You had not planned to buy the item, but the offer feels too good to ignore. You pick it up, compare the old price with the new one, and feel as if you have saved money. Yet when you reach home, you may realise that you spent money you never intended to spend. That is the strange power of a discount: it can make the price feel like a reason to buy, even when the product itself was not something you needed. The decision quietly changes from 'Do I want this at all?' to 'Would I be foolish to miss this deal?' Those are very different questions. A discount is a reduction from a reference price. The reference price might be a previous selling price, a recommended price, or a price shown by the retailer. It does not automatically tell you whether the new price is good value. The product may have been available elsewhere for less, or the earlier price may not reflect what shoppers usually paid. Another influence is urgency. A countdown clock, a limited-time label, or a message saying only a few items remain can make waiting feel risky. When people believe an opportunity is about to disappear, they may spend less time comparing alternatives. The pressure can be powerful even when the offer is not especially rare. Multi-buy promotions create a different problem. An offer such as buy two and get one free can reduce the average price per item. But it also asks you to buy more than one. If you needed only one, the promotion may increase the amount you spend today and leave you with products you might not use. Discounts can also encourage a higher-quality or more expensive choice than you originally planned. You may enter looking for a basic item, then choose a premium version because the difference seems smaller after the reduction. You have paid less than the premium item's listed price, but you may still have spent more than your original budget. The useful comparison is not simply the old price against the sale price. Compare the sale price with the amount you would have paid for a suitable alternative. Ask whether you would buy the item at that price if there were no sale sign. If the answer is no, the discount may be doing more work than the product. Before buying, pause and identify the need. Is the item on a list? Will you use it? Do you already own something that does the same job? For groceries and household goods, check the unit price and whether the quantity is practical. For larger purchases, compare several sellers and consider delivery, returns, and other costs. A waiting rule can help with non-essential purchases. If an item is not urgent, leave it in your basket or make a note and revisit it after a day or two. The delay gives the excitement time to fade. If you still want it, it fits your budget, and the price compares well, you can make a calmer decision. Retailers use promotions because they can attract attention and encourage purchases. That does not mean every discount is misleading or every sale should be avoided. A genuine reduction on something you already planned to buy can be useful. The key is to decide what you want before the offer tries to decide for you. The next time you see a sale sign, remember that a lower price is not the same as money saved. If you buy something unnecessary, you have still spent money. A good deal is not merely a product with a reduced label. It is a purchase that meets a real need, at a price that makes sense, within the amount you intended to spend.",
+    "description": "A discount can be a genuine saving, but it can also persuade shoppers to buy things they never planned to purchase. This video explores reference prices, urgency, multi-buy promotions, and premium upgrades, then explains how to judge whether a sale is genuinely useful.",
+    "tags": [
+      "discounts",
+      "sales",
+      "shopping psychology",
+      "impulse buying",
+      "consumer behavior",
+      "saving money",
+      "personal finance",
+      "retail promotions",
+      "money habits"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "A bright sale sign says forty percent off. You had not planned to buy the item, but the offer feels too good to ignore. You pick it up, compare the old price with the new one, and feel as if you have saved money. Yet when you reach home, you may realise that you spent money you never intended to spend.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "looking excited at a sale sign while holding a shopping bag",
+          "expression": "happy",
+          "background": "store",
+          "objects": [
+            "shopping_bag",
+            "wallet"
+          ],
+          "metaphor": "sale_attraction"
+        }
+      },
+      {
+        "narration": "That is the strange power of a discount: it can make the price feel like a reason to buy, even when the product itself was not something you needed. The decision quietly changes from 'Do I want this at all?' to 'Would I be foolish to miss this deal?' Those are very different questions.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "holding an item and looking at a price label",
+          "expression": "confused",
+          "background": "store",
+          "objects": [
+            "receipt",
+            "shopping_bag"
+          ],
+          "metaphor": "changed_question"
+        }
+      },
+      {
+        "narration": "A discount is a reduction from a reference price. The reference price might be a previous selling price, a recommended price, or a price shown by the retailer. It does not automatically tell you whether the new price is good value. The product may have been available elsewhere for less, or the earlier price may not reflect what shoppers usually paid.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "none",
+          "action": "showing two price labels beside one product",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "reference_price"
+        }
+      },
+      {
+        "narration": "Another influence is urgency. A countdown clock, a limited-time label, or a message saying only a few items remain can make waiting feel risky. When people believe an opportunity is about to disappear, they may spend less time comparing alternatives. The pressure can be powerful even when the offer is not especially rare.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking urgently at a phone countdown",
+          "expression": "worried",
+          "background": "store",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "urgency"
+        }
+      },
+      {
+        "narration": "Multi-buy promotions create a different problem. An offer such as buy two and get one free can reduce the average price per item. But it also asks you to buy more than one. If you needed only one, the promotion may increase the amount you spend today and leave you with products you might not use.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "carrying several identical shopping bags",
+          "expression": "worried",
+          "background": "store",
+          "objects": [
+            "shopping_bag",
+            "coins"
+          ],
+          "metaphor": "multi_buy"
+        }
+      },
+      {
+        "narration": "Discounts can also encourage a higher-quality or more expensive choice than you originally planned. You may enter looking for a basic item, then choose a premium version because the difference seems smaller after the reduction. You have paid less than the premium item's listed price, but you may still have spent more than your original budget.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing a basic item and a premium item",
+          "expression": "confused",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "shopping_bag"
+          ],
+          "metaphor": "upsell"
+        }
+      },
+      {
+        "narration": "The useful comparison is not simply the old price against the sale price. Compare the sale price with the amount you would have paid for a suitable alternative. Ask whether you would buy the item at that price if there were no sale sign. If the answer is no, the discount may be doing more work than the product.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "checking two prices with a calculator",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "receipt"
+          ],
+          "metaphor": "real_comparison"
+        }
+      },
+      {
+        "narration": "Before buying, pause and identify the need. Is the item on a list? Will you use it? Do you already own something that does the same job? For groceries and household goods, check the unit price and whether the quantity is practical. For larger purchases, compare several sellers and consider delivery, returns, and other costs.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a shopping list beside items at home",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "document",
+            "shopping_bag"
+          ],
+          "metaphor": "need_first"
+        }
+      },
+      {
+        "narration": "A waiting rule can help with non-essential purchases. If an item is not urgent, leave it in your basket or make a note and revisit it after a day or two. The delay gives the excitement time to fade. If you still want it, it fits your budget, and the price compares well, you can make a calmer decision.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "waiting beside a clock and a phone shopping basket",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "clock",
+            "phone"
+          ],
+          "metaphor": "cooling_off"
+        }
+      },
+      {
+        "narration": "Retailers use promotions because they can attract attention and encourage purchases. That does not mean every discount is misleading or every sale should be avoided. A genuine reduction on something you already planned to buy can be useful. The key is to decide what you want before the offer tries to decide for you.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "choosing one planned item from a shopping bag",
+          "expression": "happy",
+          "background": "store",
+          "objects": [
+            "shopping_bag",
+            "wallet"
+          ],
+          "metaphor": "planned_purchase"
+        }
+      },
+      {
+        "narration": "The next time you see a sale sign, remember that a lower price is not the same as money saved. If you buy something unnecessary, you have still spent money. A good deal is not merely a product with a reduced label. It is a purchase that meets a real need, at a price that makes sense, within the amount you intended to spend.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a wallet beside one useful purchase",
+          "expression": "happy",
+          "background": "plain",
+          "objects": [
+            "wallet",
+            "shopping_bag"
+          ],
+          "metaphor": "real_saving"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "holding a shopping bag under a large sale label while looking shocked",
+      "expression": "shocked",
+      "background": "plain",
+      "objects": [
+        "shopping_bag",
+        "wallet",
+        "receipt"
+      ]
+    }
+  },
+  "short": {
+    "title": "Are You Really Saving Money When You Buy on Sale?",
+    "narration": "A sale sign says forty percent off. You were not planning to buy the item, but suddenly it feels impossible to miss. Here is the catch: a discount can make you spend money you never intended to spend. The question changes from 'Do I need this?' to 'Am I missing a bargain?' A countdown or multi-buy offer can push you to decide before comparing the real value. Ask three things: Would I want this without the sale sign? Is this the best price for a suitable alternative? Will I actually use the quantity I am buying? A genuine discount on something you already need can save money. Buying an unnecessary item because it is cheaper than before is still spending.",
+    "description": "A lower price does not always mean you saved money. Learn the simple questions that help separate a useful discount from an unnecessary purchase.",
+    "tags": [
+      "discounts",
+      "impulse buying",
+      "shopping tips",
+      "consumer psychology",
+      "personal finance",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "A sale sign says forty percent off. You were not planning to buy the item, but suddenly it feels impossible to miss.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "reaching toward an item under a sale sign",
+          "expression": "happy",
+          "background": "store",
+          "objects": [
+            "shopping_bag",
+            "wallet"
+          ],
+          "metaphor": "temptation"
+        }
+      },
+      {
+        "narration": "Here is the catch: a discount can make you spend money you never intended to spend. The question changes from 'Do I need this?' to 'Am I missing a bargain?'",
+        "camera": "pan_right",
+        "visual": {
+          "character": "none",
+          "action": "showing a sale label beside an unused item",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "receipt",
+            "shopping_bag"
+          ],
+          "metaphor": "unplanned_spending"
+        }
+      },
+      {
+        "narration": "A countdown or multi-buy offer can push you to decide before comparing the real value.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two prices with a calculator",
+          "expression": "neutral",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "receipt"
+          ],
+          "metaphor": "compare_value"
+        }
+      },
+      {
+        "narration": "Ask three things: Would I want this without the sale sign? Is this the best price for a suitable alternative?",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a shopping list before choosing an item",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "document",
+            "shopping_bag"
+          ],
+          "metaphor": "planned_need"
+        }
+      },
+      {
+        "narration": "Will I actually use the quantity I am buying? A genuine discount on something you already need can save money. Buying an unnecessary item because it is cheaper than before is still spending.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a wallet beside one chosen purchase",
+          "expression": "happy",
+          "background": "plain",
+          "objects": [
+            "wallet",
+            "shopping_bag"
+          ],
+          "metaphor": "intentional_buying"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "looking shocked at a sale label while holding a shopping bag",
+      "expression": "shocked",
+      "background": "plain",
+      "objects": [
+        "shopping_bag",
+        "wallet",
+        "receipt"
+      ]
+    }
+  }
+}

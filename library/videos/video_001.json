@@ -1,0 +1,311 @@
+{
+  "id": "finance_001",
+  "enabled": true,
+  "title": "Why Your Grocery Bill Keeps Getting Bigger",
+  "theme": "Everyday spending",
+  "topic_angle": "How price changes, package sizes, promotions, convenience, and unplanned additions combine to raise the supermarket total",
+  "style": "problem_solution",
+  "thumb_text": "GROCERY BILL SHOCK",
+  "thumb_highlight": "SHOCK",
+  "long": {
+    "title": "Why Your Grocery Bill Keeps Getting Bigger",
+    "narration": "Have you ever walked into a supermarket for a few ordinary items, filled a basket, and felt surprised when the total appeared on the screen? You did not buy a television or a new phone. You bought food for the week. Yet the bill seems to have grown again. The frustrating part is that the increase can be difficult to identify. One visit costs a little more because coffee is pricier. Another costs more because you chose a larger pack of detergent or added snacks near the checkout. Then a familiar product is missing, so you choose a different brand. Each decision seems small. But when several small changes happen in one basket, the final total can move noticeably. The first reason is that a grocery bill combines many prices, not one. If bread, vegetables, cooking oil, dairy products, and household supplies all change by different amounts, your total changes too. Even when most prices stay similar, a few frequently purchased items can make the whole shop feel much more expensive. Your memory also plays a role. You may remember the price of milk or eggs because you buy them often, but forget what you paid for less familiar products. When one remembered price rises, it can become the symbol of the entire shopping trip. That feeling is real, but it does not always reveal which categories account for most of the increase. Pack size makes comparisons harder. A box may look unchanged while containing fewer portions. A bottle may have a new shape, or a familiar product may be sold in a smaller quantity. The shelf price alone cannot tell you whether the purchase is better value. Comparing the price per kilogram, litre, or individual unit gives a clearer picture. Promotions can complicate the calculation. A large discount label attracts attention, but the discounted product may still cost more per unit than a regular alternative. A multi-buy offer can also encourage you to purchase more than you planned. The saving is useful only if you would have bought the product anyway and can use it before it goes to waste. Another source of rising totals is the shopping routine itself. When you shop without a list, small decisions are made while you are hungry, tired, rushed, or distracted. A drink, a snack, a convenient ready-made meal, or an extra household item may each seem reasonable. The problem is not any single purchase; it is the accumulation of unplanned additions. Convenience has a price, too. Pre-cut vegetables, individually wrapped portions, ready-to-cook meals, and small packages can save time. They may be the right choice for a busy household. But comparing them with less processed or larger alternatives helps you see what you are paying for: the food itself, the preparation, the packaging, or the time saved. A useful way to understand your grocery spending is to compare similar baskets over several weeks. Keep the quantities and product types as consistent as possible. Record the total and note any major substitutions. You can then separate a genuine price increase from a larger shop, a different brand, or a one-off purchase. One receipt tells you what happened once; several receipts reveal a pattern. Before the next trip, check what is already at home and plan meals around food that needs using. Make a short list, compare unit prices for products you regularly buy, and decide in advance which treats or convenience items fit your budget. You do not need to choose the cheapest version of everything. You need to know which choices matter most to your total. A growing grocery bill is not always caused by one dramatic price rise or one careless shopper. It is usually a mixture of changing prices, package sizes, substitutions, convenience, and small unplanned decisions. Once you understand those parts, the supermarket total becomes less mysterious. You can make deliberate choices instead of leaving the checkout wondering where the money went.",
+    "description": "Why can an ordinary supermarket trip cost so much more than expected? This video explains how changing prices, smaller packages, promotions, convenience purchases, and unplanned additions combine to affect a grocery bill. It also offers practical ways to compare value and understand your spending without assuming every household shops the same way.",
+    "tags": [
+      "groceries",
+      "grocery bill",
+      "supermarket",
+      "food shopping",
+      "unit price",
+      "everyday spending",
+      "saving money",
+      "personal finance",
+      "shopping habits"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "Have you ever walked into a supermarket for a few ordinary items, filled a basket, and felt surprised when the total appeared on the screen? You did not buy a television or a new phone. You bought food for the week. Yet the bill seems to have grown again. The frustrating part is that the increase can be difficult to identify.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "looking shocked at a grocery receipt",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "receipt",
+            "shopping_bag"
+          ],
+          "metaphor": "unexpected_total"
+        }
+      },
+      {
+        "narration": "One visit costs a little more because coffee is pricier. Another costs more because you chose a larger pack of detergent or added snacks near the checkout. Then a familiar product is missing, so you choose a different brand. Each decision seems small. But when several small changes happen in one basket, the final total can move noticeably.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a shopping bag beside small grocery items",
+          "expression": "confused",
+          "background": "store",
+          "objects": [
+            "shopping_bag",
+            "coins",
+            "receipt"
+          ],
+          "metaphor": "small_costs_add_up"
+        }
+      },
+      {
+        "narration": "The first reason is that a grocery bill combines many prices, not one. If bread, vegetables, cooking oil, dairy products, and household supplies all change by different amounts, your total changes too. Even when most prices stay similar, a few frequently purchased items can make the whole shop feel much more expensive.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "none",
+          "action": "showing several grocery items arranged in a row",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "receipt",
+            "coin",
+            "shopping_bag"
+          ],
+          "metaphor": "many_prices"
+        }
+      },
+      {
+        "narration": "Your memory also plays a role. You may remember the price of milk or eggs because you buy them often, but forget what you paid for less familiar products. When one remembered price rises, it can become the symbol of the entire shopping trip. That feeling is real, but it does not always reveal which categories account for most of the increase.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing a milk carton and a price label",
+          "expression": "confused",
+          "background": "store",
+          "objects": [
+            "receipt",
+            "document"
+          ],
+          "metaphor": "price_memory"
+        }
+      },
+      {
+        "narration": "Pack size makes comparisons harder. A box may look unchanged while containing fewer portions. A bottle may have a new shape, or a familiar product may be sold in a smaller quantity. The shelf price alone cannot tell you whether the purchase is better value. Comparing the price per kilogram, litre, or individual unit gives a clearer picture.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking two package sizes side by side",
+          "expression": "neutral",
+          "background": "store",
+          "objects": [
+            "shopping_bag",
+            "calculator"
+          ],
+          "metaphor": "unit_price"
+        }
+      },
+      {
+        "narration": "Promotions can complicate the calculation. A large discount label attracts attention, but the discounted product may still cost more per unit than a regular alternative. A multi-buy offer can also encourage you to purchase more than you planned. The saving is useful only if you would have bought the product anyway and can use it before it goes to waste.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a discount label while holding two items",
+          "expression": "worried",
+          "background": "store",
+          "objects": [
+            "shopping_bag",
+            "coins",
+            "receipt"
+          ],
+          "metaphor": "false_saving"
+        }
+      },
+      {
+        "narration": "Another source of rising totals is the shopping routine itself. When you shop without a list, small decisions are made while you are hungry, tired, rushed, or distracted. A drink, a snack, a convenient ready-made meal, or an extra household item may each seem reasonable. The problem is not any single purchase; it is the accumulation of unplanned additions.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "adding an extra snack to a shopping bag",
+          "expression": "neutral",
+          "background": "store",
+          "objects": [
+            "shopping_bag",
+            "wallet"
+          ],
+          "metaphor": "impulse_additions"
+        }
+      },
+      {
+        "narration": "Convenience has a price, too. Pre-cut vegetables, individually wrapped portions, ready-to-cook meals, and small packages can save time. They may be the right choice for a busy household. But comparing them with less processed or larger alternatives helps you see what you are paying for: the food itself, the preparation, the packaging, or the time saved.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "choosing between prepared food and basic ingredients",
+          "expression": "confused",
+          "background": "store",
+          "objects": [
+            "shopping_bag",
+            "calculator"
+          ],
+          "metaphor": "convenience_cost"
+        }
+      },
+      {
+        "narration": "A useful way to understand your grocery spending is to compare similar baskets over several weeks. Keep the quantities and product types as consistent as possible. Record the total and note any major substitutions. You can then separate a genuine price increase from a larger shop, a different brand, or a one-off purchase. One receipt tells you what happened once; several receipts reveal a pattern.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking two grocery receipts at a desk",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "track_the_pattern"
+        }
+      },
+      {
+        "narration": "Before the next trip, check what is already at home and plan meals around food that needs using. Make a short list, compare unit prices for products you regularly buy, and decide in advance which treats or convenience items fit your budget. You do not need to choose the cheapest version of everything. You need to know which choices matter most to your total.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "writing a shopping list beside a wallet",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "document",
+            "wallet",
+            "phone"
+          ],
+          "metaphor": "planned_choices"
+        }
+      },
+      {
+        "narration": "A growing grocery bill is not always caused by one dramatic price rise or one careless shopper. It is usually a mixture of changing prices, package sizes, substitutions, convenience, and small unplanned decisions. Once you understand those parts, the supermarket total becomes less mysterious. You can make deliberate choices instead of leaving the checkout wondering where the money went.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a receipt with a calm expression",
+          "expression": "happy",
+          "background": "plain",
+          "objects": [
+            "receipt",
+            "shopping_bag"
+          ],
+          "metaphor": "understanding_the_total"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "holding a long grocery receipt beside an almost empty wallet",
+      "expression": "shocked",
+      "background": "plain",
+      "objects": [
+        "receipt",
+        "wallet",
+        "shopping_bag"
+      ]
+    }
+  },
+  "short": {
+    "title": "Why Your Grocery Shop Costs More Than You Think",
+    "narration": "You went in for bread, milk, and a few basics. At checkout, the total is much higher than expected. The reason may not be one expensive item. It may be several small changes hiding in the same basket. A familiar product gets smaller. Another brand costs more. A discount encourages you to buy two. A snack gets added because you are hungry. Each choice looks minor, but together they can change the bill. Compare unit prices, not just shelf prices. Look at the cost per kilogram, litre, or item. Then compare receipts from similar shopping trips. Before shopping, check your cupboards, plan a few meals, and write a short list. Keep convenience purchases when they genuinely save useful time, but make them deliberate.",
+    "description": "Small price changes and extra purchases can add up fast. Learn how to spot the reasons behind a rising grocery bill and make more deliberate shopping choices.",
+    "tags": [
+      "groceries",
+      "shopping tips",
+      "grocery costs",
+      "money habits",
+      "personal finance",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "You went in for bread, milk, and a few basics. At checkout, the total is much higher than expected.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "looking shocked at a grocery receipt",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "receipt",
+            "shopping_bag"
+          ],
+          "metaphor": "surprise"
+        }
+      },
+      {
+        "narration": "The reason may not be one expensive item. It may be several small changes hiding in the same basket. A familiar product gets smaller. Another brand costs more.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "none",
+          "action": "showing a small coin beside several grocery items",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "coin",
+            "shopping_bag"
+          ],
+          "metaphor": "small_changes"
+        }
+      },
+      {
+        "narration": "A discount encourages you to buy two. A snack gets added because you are hungry. Each choice looks minor, but together they can change the bill.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two package sizes",
+          "expression": "confused",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "receipt"
+          ],
+          "metaphor": "unit_price"
+        }
+      },
+      {
+        "narration": "Compare unit prices, not just shelf prices. Look at the cost per kilogram, litre, or item. Then compare receipts from similar shopping trips.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a shopping list at a desk",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "document",
+            "phone"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Before shopping, check your cupboards, plan a few meals, and write a short list. Keep convenience purchases when they genuinely save useful time, but make them deliberate.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "placing a receipt beside a wallet",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "receipt",
+            "wallet"
+          ],
+          "metaphor": "awareness"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "looking shocked at a grocery receipt",
+      "expression": "shocked",
+      "background": "plain",
+      "objects": [
+        "receipt",
+        "wallet",
+        "shopping_bag"
+      ]
+    }
+  }
+}
