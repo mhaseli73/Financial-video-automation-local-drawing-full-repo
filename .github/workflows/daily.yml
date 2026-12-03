@@ -62,11 +62,14 @@ jobs:
           git add library/used_videos.json
           if git diff --cached --quiet; then
             echo "No package usage changes"
-          else
-            git commit -m "Record completed finance video package"
-            git pull --rebase
-            git push
+            exit 0
           fi
+          git commit -m "Record completed finance video package"
+          echo "--- Working tree after commit ---"
+          git status --short || true
+          # --autostash: stash any leftover unstaged changes, rebase, then re-apply.
+          git pull --rebase --autostash
+          git push
 
       - name: Save generated files
         if: always()
