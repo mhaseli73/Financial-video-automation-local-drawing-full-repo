@@ -42,6 +42,18 @@ def _validate_package(package, path):
             if not isinstance(scene.get("visual"), dict):
                 raise ValueError(f"{path.name}: {video_type}.scenes[{index}].visual must be an object")
 
+        # Narration-consistency guard: catches packages where long.narration /
+        # short.narration is not exactly the concatenation of its scene narrations.
+        # Without this, TTS audio and picture sequence drift out of sync mid-video.
+        full = " ".join(" ".join(s["narration"].split()) for s in scenes)
+        declared = " ".join(str(item["narration"]).split())
+        if full != declared:
+            raise ValueError(
+                f"{path.name}: {video_type}.narration doesn't match the "
+                f"concatenation of its {len(scenes)} scene narrations "
+                f"({len(declared)} vs {len(full)} chars)"
+            )
+
 
 def select_package():
     LIBRARY.mkdir(parents=True, exist_ok=True)
