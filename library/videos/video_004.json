@@ -1,0 +1,720 @@
+{
+  "id": "finance_004",
+  "enabled": true,
+  "title": "Why the Cheapest Pack Can Cost You More",
+  "theme": "Shopping decisions",
+  "topic_angle": "Unit pricing, package sizes, waste and whether bulk buying genuinely saves money",
+  "style": "myth_vs_fact",
+  "thumb_text": "CHEAP OR COSTLY?",
+  "thumb_highlight": "COSTLY?",
+  "long": {
+    "title": "Why the Cheapest Pack Can Cost You More at the Supermarket",
+    "narration": "At 6:20 on Saturday, Oliver stands in a supermarket aisle choosing between a small cereal box for €2.10 and a large one for €4.60. The smaller box costs less at the till, but the larger package may contain more cereal for each euro spent. That is why the shelf price alone cannot tell you which option offers better value. Many shops display a unit price, such as cost per kilogram, litre or individual item. When the unit is comparable, it helps shoppers compare different package sizes without doing the arithmetic from scratch. If the unit price is missing or difficult to read, divide the package price by the amount inside. For example, a two-kilogram bag costing four euros works out at two euros per kilogram. A one-kilogram bag costing €2.30 costs thirty cents more per kilogram, even though its checkout price is lower. On paper, the larger bag is the better value, but the calculation is not the whole decision. A bulk purchase saves money only if the household uses the product before it expires or loses quality. A family that eats cereal every morning may finish a large box easily. A person who eats it occasionally may leave half the package unused and eventually throw it away. The unused portion turns an apparent saving into wasted spending. Storage matters too: a large pack may need freezer space, airtight containers or a place that stays dry. If buying in bulk creates clutter or makes food harder to use, the lower unit price may not help. There is also a behavioural trap: a large quantity can make people feel they have plenty and use more than planned. The same comparison applies to cleaning products, toiletries, pet food and household supplies. But check that the products are truly equivalent, including concentration, quality, serving size and included accessories. A concentrated cleaner may look smaller while providing more uses than a larger diluted bottle. A multipack may be cheaper per item but contain flavours or sizes that nobody in the household wants. If these practical comparisons are useful, consider liking the video and subscribing for more everyday money explanations. A good supermarket decision combines unit price with realistic use, storage and the likelihood of waste. Start by checking the amount in each package and comparing the same measurement unit. Then estimate how quickly your household will use it, rather than imagining an ideal week with no leftovers. For perishable products, consider whether you can freeze portions safely or share a larger pack with someone. For non-perishable products, check that the storage space and expiry period make the quantity practical. Do not buy an extra item only because a promotion says the second one is cheaper. If you did not need the second item, spending less per unit can still mean spending more overall. Oliver checks the unit labels and realises the large cereal box is cheaper per kilogram. He also knows his household will finish it, so the larger pack is a sensible choice this time. On another week, the smaller pack may be better if plans change or the product is likely to go unused. The cheapest package is not always the best value; the best value is what you can use at a fair total cost. A unit-price comparison is less useful when package sizes use different measurement units, so convert them to the same basis first. Which supermarket item has surprised you with its unit price? Tell me in the comments and share how you compare packs. Next time, we will examine the small charges that can make a bank account more expensive than it appears.",
+    "description": "A smaller package may have a lower shelf price, while a larger one may offer a better unit price—or simply encourage waste. This video explains how to compare cost per kilogram, litre or item, and when bulk buying makes sense for a real household.",
+    "tags": [
+      "grocery shopping",
+      "unit price",
+      "supermarket savings",
+      "food waste",
+      "personal finance",
+      "money explained"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "At 6:20 on Saturday, Oliver stands in a supermarket aisle choosing between a small cereal box for €2.10 and a large one for €4.60.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two grocery packages",
+          "expression": "confused",
+          "background": "store",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "The smaller box costs less at the till, but the larger package may contain more cereal for each euro spent.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a shelf label",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "That is why the shelf price alone cannot tell you which option offers better value.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "placing groceries in a shopping bag",
+          "expression": "shocked",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "coins"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Many shops display a unit price, such as cost per kilogram, litre or individual item.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator",
+          "expression": "happy",
+          "background": "store",
+          "objects": [
+            "coins",
+            "shopping_bag"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "When the unit is comparable, it helps shoppers compare different package sizes without doing the arithmetic from scratch.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a receipt",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "If the unit price is missing or difficult to read, divide the package price by the amount inside.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two grocery packages",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "For example, a two-kilogram bag costing four euros works out at two euros per kilogram.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a shelf label",
+          "expression": "neutral",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "coins"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "A one-kilogram bag costing €2.30 costs thirty cents more per kilogram, even though its checkout price is lower.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "placing groceries in a shopping bag",
+          "expression": "shocked",
+          "background": "home",
+          "objects": [
+            "coins",
+            "shopping_bag"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "On paper, the larger bag is the better value, but the calculation is not the whole decision.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "A bulk purchase saves money only if the household uses the product before it expires or loses quality.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a receipt",
+          "expression": "worried",
+          "background": "store",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "A family that eats cereal every morning may finish a large box easily.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two grocery packages",
+          "expression": "confused",
+          "background": "home",
+          "objects": [
+            "calculator",
+            "coins"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "A person who eats it occasionally may leave half the package unused and eventually throw it away.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a shelf label",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "coins",
+            "shopping_bag"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "The unused portion turns an apparent saving into wasted spending.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "placing groceries in a shopping bag",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Storage matters too: a large pack may need freezer space, airtight containers or a place that stays dry.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "If buying in bulk creates clutter or makes food harder to use, the lower unit price may not help.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a receipt",
+          "expression": "worried",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "coins"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "There is also a behavioural trap: a large quantity can make people feel they have plenty and use more than planned.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two grocery packages",
+          "expression": "confused",
+          "background": "store",
+          "objects": [
+            "coins",
+            "shopping_bag"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "The same comparison applies to cleaning products, toiletries, pet food and household supplies.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a shelf label",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "But check that the products are truly equivalent, including concentration, quality, serving size and included accessories.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "placing groceries in a shopping bag",
+          "expression": "shocked",
+          "background": "desk",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "A concentrated cleaner may look smaller while providing more uses than a larger diluted bottle.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator",
+          "expression": "happy",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "coins"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "A multipack may be cheaper per item but contain flavours or sizes that nobody in the household wants.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a receipt",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "coins",
+            "shopping_bag"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "If these practical comparisons are useful, consider liking the video and subscribing for more everyday money explanations.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two grocery packages",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "A good supermarket decision combines unit price with realistic use, storage and the likelihood of waste.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a shelf label",
+          "expression": "neutral",
+          "background": "store",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Start by checking the amount in each package and comparing the same measurement unit.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "placing groceries in a shopping bag",
+          "expression": "shocked",
+          "background": "home",
+          "objects": [
+            "calculator",
+            "coins"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Then estimate how quickly your household will use it, rather than imagining an ideal week with no leftovers.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "coins",
+            "shopping_bag"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "For perishable products, consider whether you can freeze portions safely or share a larger pack with someone.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a receipt",
+          "expression": "worried",
+          "background": "store",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "For non-perishable products, check that the storage space and expiry period make the quantity practical.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two grocery packages",
+          "expression": "confused",
+          "background": "home",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Do not buy an extra item only because a promotion says the second one is cheaper.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a shelf label",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "coins"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "If you did not need the second item, spending less per unit can still mean spending more overall.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "placing groceries in a shopping bag",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "coins",
+            "shopping_bag"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Oliver checks the unit labels and realises the large cereal box is cheaper per kilogram.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "He also knows his household will finish it, so the larger pack is a sensible choice this time.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a receipt",
+          "expression": "worried",
+          "background": "desk",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "On another week, the smaller pack may be better if plans change or the product is likely to go unused.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two grocery packages",
+          "expression": "confused",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "coins"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "The cheapest package is not always the best value; the best value is what you can use at a fair total cost.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a shelf label",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "coins",
+            "shopping_bag"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "A unit-price comparison is less useful when package sizes use different measurement units, so convert them to the same basis first.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a shelf label",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "coins",
+            "shopping_bag"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Which supermarket item has surprised you with its unit price? Tell me in the comments and share how you compare packs.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "placing groceries in a shopping bag",
+          "expression": "shocked",
+          "background": "desk",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Next time, we will examine the small charges that can make a bank account more expensive than it appears.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator",
+          "expression": "happy",
+          "background": "store",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "choice"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "comparing two grocery packages",
+      "expression": "shocked",
+      "background": "plain",
+      "objects": [
+        "shopping_bag",
+        "receipt"
+      ]
+    }
+  },
+  "short": {
+    "title": "The Bigger Pack Is Not Always Better Value",
+    "narration": "A large cereal box costs €4.60, while a small one costs €2.10. The smaller price looks cheaper, but check the cost per kilogram before deciding. A lower unit price can mean better value if your household will use the whole pack. If food expires or gets thrown away, the bulk discount may become wasted money. Compare equal units, then consider storage, freshness and how quickly you use the product. Buying more is only a saving when you actually use more. A lower unit price matters only when the quantity suits your household and the product will not go to waste. Compare equal measurements, then consider freshness, storage space and how often you normally use the item. Watch the full supermarket guide on this channel and follow for more practical money lessons.",
+    "description": "Compare unit prices, but remember that unused bulk purchases are not savings. The complete supermarket guide is available in the long video on the channel.",
+    "tags": [
+      "supermarket savings",
+      "unit pricing",
+      "grocery tips",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "A large cereal box costs €4.60, while a small one costs €2.10.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two grocery packages",
+          "expression": "confused",
+          "background": "store",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "The smaller price looks cheaper, but check the cost per kilogram before deciding.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a shelf label",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "A lower unit price can mean better value if your household will use the whole pack.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "placing groceries in a shopping bag",
+          "expression": "shocked",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "coins"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "If food expires or gets thrown away, the bulk discount may become wasted money.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator",
+          "expression": "happy",
+          "background": "store",
+          "objects": [
+            "coins",
+            "shopping_bag"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Compare equal units, then consider storage, freshness and how quickly you use the product.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a receipt",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Buying more is only a saving when you actually use more.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two grocery packages",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "A lower unit price matters only when the quantity suits your household and the product will not go to waste.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two grocery packages",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Compare equal measurements, then consider freshness, storage space and how often you normally use the item.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a shelf label",
+          "expression": "neutral",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "coins"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Watch the full supermarket guide on this channel and follow for more practical money lessons.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a shelf label",
+          "expression": "neutral",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "coins"
+          ],
+          "metaphor": "choice"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "checking a shelf label",
+      "expression": "worried",
+      "background": "plain",
+      "objects": [
+        "shopping_bag",
+        "receipt"
+      ]
+    }
+  }
+}

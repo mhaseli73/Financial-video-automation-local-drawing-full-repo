@@ -1,0 +1,720 @@
+{
+  "id": "finance_002",
+  "enabled": true,
+  "title": "Why Your Electricity Bill Changes When Your Habits Do Not",
+  "theme": "Household bills",
+  "topic_angle": "Understanding estimated readings, billing periods, tariffs and seasonal usage",
+  "style": "question_answer",
+  "thumb_text": "BILL SHOCK",
+  "thumb_highlight": "SHOCK",
+  "long": {
+    "title": "Why Your Electricity Bill Changes Even When Your Habits Do Not",
+    "narration": "On Friday morning, Daniel opens an electricity bill that is €38 higher than last month, although the household routine feels unchanged. The heating schedule is familiar, the same appliances are used, and nobody remembers leaving lights on for hours. A larger bill can reflect higher energy use, but it can also reflect timing, pricing or the way consumption was measured. The first detail to check is the billing period, because two bills may cover different numbers of days. A bill covering thirty-five days should not be compared casually with one covering twenty-eight days. Even when the total is higher, the average daily cost may tell a different story. Next, look for whether the meter reading is actual, customer-submitted or estimated. An estimated bill is based on a calculation rather than a fresh measurement of the meter at that moment. If earlier estimates were too low, a later actual reading can create a sudden catch-up charge. That increase may look like a new burst of consumption, even though part of it relates to earlier periods. Where customers can safely read their own meters, submitting an accurate reading may help correct future estimates. The supplier's instructions matter, because meter types and reporting methods differ between countries and homes. The next place to look is the unit rate, which is the price charged for each unit of energy used. A tariff change can raise the bill even if the number of units stays broadly similar. Some bills also include a daily standing charge or fixed service fee that is separate from consumption. If that fixed charge changes, the total can rise without any change in household habits. Season matters too, even when people believe they have kept their routine steady. Colder weather can make a heating system run longer to maintain the same indoor temperature. A household may also use more hot water or lighting during darker months without noticing each small change. The important comparison is not simply this month's total against last month's total. If these explanations are useful, consider liking the video and subscribing for more practical guides to everyday money decisions. Compare the number of units used, the number of days billed, the unit rate and any fixed charges. If the bill separates peak and off-peak usage, compare those figures as well, where that tariff applies. Look for a meter-reading section that identifies the previous and current readings and whether each was estimated. If a reading seems incorrect, contact the supplier through its official contact details and keep a copy of the bill. Ask for a clear explanation of the calculation rather than assuming the amount is correct or incorrect. If the tariff has changed, check the notice and the date the new rate began. For households comparing suppliers, use the complete annual cost and check contract terms, exit fees and eligibility. Do not compare a temporary introductory rate with a standard rate as though they were identical offers. Daniel notices that the latest bill covers more days and includes an actual reading after two estimated periods. The higher amount is still worth checking, but it is no longer a mystery caused by an unexplained change in habits. A bill becomes easier to understand when you separate consumption, time, price and fixed charges. A useful record of several bills can reveal whether a change is temporary, seasonal or part of a longer pricing pattern. Have you ever received a bill that seemed impossible to explain? Tell me what you discovered in the comments. Next time, we will explore why a monthly payment can make an expensive purchase feel deceptively manageable.",
+    "description": "An electricity bill can change for reasons beyond a noticeable change in behaviour. This video explains billing periods, estimated readings, seasonal demand, tariff changes and standing charges, while showing what to check before assuming the household has suddenly used more energy. Rules and billing formats vary by country and supplier.",
+    "tags": [
+      "electricity bill",
+      "household expenses",
+      "energy costs",
+      "personal finance",
+      "utility bills",
+      "money explained"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "On Friday morning, Daniel opens an electricity bill that is €38 higher than last month, although the household routine feels unchanged.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking worried at a bill",
+          "expression": "confused",
+          "background": "home",
+          "objects": [
+            "bill",
+            "clock"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "The heating schedule is familiar, the same appliances are used, and nobody remembers leaving lights on for hours.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a meter reading",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "A larger bill can reflect higher energy use, but it can also reflect timing, pricing or the way consumption was measured.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at a bill",
+          "expression": "shocked",
+          "background": "room",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "The first detail to check is the billing period, because two bills may cover different numbers of days.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator at a desk",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "calculator",
+            "bill"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "A bill covering thirty-five days should not be compared casually with one covering twenty-eight days.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a house thermostat",
+          "expression": "worried",
+          "background": "desk",
+          "objects": [
+            "bill",
+            "clock"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Even when the total is higher, the average daily cost may tell a different story.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking worried at a bill",
+          "expression": "confused",
+          "background": "room",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Next, look for whether the meter reading is actual, customer-submitted or estimated.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a meter reading",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "An estimated bill is based on a calculation rather than a fresh measurement of the meter at that moment.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at a bill",
+          "expression": "shocked",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "bill"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "If earlier estimates were too low, a later actual reading can create a sudden catch-up charge.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator at a desk",
+          "expression": "happy",
+          "background": "room",
+          "objects": [
+            "bill",
+            "clock"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "That increase may look like a new burst of consumption, even though part of it relates to earlier periods.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a house thermostat",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Where customers can safely read their own meters, submitting an accurate reading may help correct future estimates.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "looking worried at a bill",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "The supplier's instructions matter, because meter types and reporting methods differ between countries and homes.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a meter reading",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "calculator",
+            "bill"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "The next place to look is the unit rate, which is the price charged for each unit of energy used.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at a bill",
+          "expression": "shocked",
+          "background": "home",
+          "objects": [
+            "bill",
+            "clock"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "A tariff change can raise the bill even if the number of units stays broadly similar.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator at a desk",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Some bills also include a daily standing charge or fixed service fee that is separate from consumption.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a house thermostat",
+          "expression": "worried",
+          "background": "room",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "If that fixed charge changes, the total can rise without any change in household habits.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "looking worried at a bill",
+          "expression": "confused",
+          "background": "home",
+          "objects": [
+            "calculator",
+            "bill"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Season matters too, even when people believe they have kept their routine steady.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a meter reading",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "bill",
+            "clock"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Colder weather can make a heating system run longer to maintain the same indoor temperature.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at a bill",
+          "expression": "shocked",
+          "background": "room",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "A household may also use more hot water or lighting during darker months without noticing each small change.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator at a desk",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "The important comparison is not simply this month's total against last month's total.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a house thermostat",
+          "expression": "worried",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "bill"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "If these explanations are useful, consider liking the video and subscribing for more practical guides to everyday money decisions.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "looking worried at a bill",
+          "expression": "confused",
+          "background": "room",
+          "objects": [
+            "bill",
+            "clock"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Compare the number of units used, the number of days billed, the unit rate and any fixed charges.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a meter reading",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "If the bill separates peak and off-peak usage, compare those figures as well, where that tariff applies.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at a bill",
+          "expression": "shocked",
+          "background": "desk",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Look for a meter-reading section that identifies the previous and current readings and whether each was estimated.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator at a desk",
+          "expression": "happy",
+          "background": "room",
+          "objects": [
+            "calculator",
+            "bill"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "If a reading seems incorrect, contact the supplier through its official contact details and keep a copy of the bill.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a house thermostat",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "bill",
+            "clock"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Ask for a clear explanation of the calculation rather than assuming the amount is correct or incorrect.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking worried at a bill",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "If the tariff has changed, check the notice and the date the new rate began.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a meter reading",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "For households comparing suppliers, use the complete annual cost and check contract terms, exit fees and eligibility.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at a bill",
+          "expression": "shocked",
+          "background": "home",
+          "objects": [
+            "calculator",
+            "bill"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Do not compare a temporary introductory rate with a standard rate as though they were identical offers.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator at a desk",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "bill",
+            "clock"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Daniel notices that the latest bill covers more days and includes an actual reading after two estimated periods.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a house thermostat",
+          "expression": "worried",
+          "background": "room",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "The higher amount is still worth checking, but it is no longer a mystery caused by an unexplained change in habits.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking worried at a bill",
+          "expression": "confused",
+          "background": "home",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "A bill becomes easier to understand when you separate consumption, time, price and fixed charges.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a meter reading",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "bill"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "A useful record of several bills can reveal whether a change is temporary, seasonal or part of a longer pricing pattern.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a meter reading",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "bill"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Have you ever received a bill that seemed impossible to explain? Tell me what you discovered in the comments.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at a bill",
+          "expression": "shocked",
+          "background": "room",
+          "objects": [
+            "bill",
+            "clock"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Next time, we will explore why a monthly payment can make an expensive purchase feel deceptively manageable.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator at a desk",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "choice"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "looking worried at a bill",
+      "expression": "shocked",
+      "background": "plain",
+      "objects": [
+        "bill",
+        "clock"
+      ]
+    }
+  },
+  "short": {
+    "title": "Four Reasons Your Electricity Bill Can Rise",
+    "narration": "Your electricity bill rises by €38, but you have not changed your routine. Before assuming you used more energy, check four things. Did this bill cover more days? Was the meter reading estimated before an actual reading arrived? Did the unit price change, or did a fixed daily charge increase? Colder weather can also increase heating use while the thermostat setting stays the same. Compare units, billing days, rates and fixed charges rather than totals alone. Check the meter readings and billing dates first, because a catch-up adjustment can look like sudden extra consumption. If the numbers still do not make sense, ask the supplier to explain the calculation and keep the response. The full guide is on this channel; follow for more practical money explanations.",
+    "description": "Your electricity bill can rise even if your routine feels unchanged. Learn which four details to check before blaming usage. The full explanation is on the channel.",
+    "tags": [
+      "electricity bill",
+      "energy costs",
+      "household budget",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "Your electricity bill rises by €38, but you have not changed your routine.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking worried at a bill",
+          "expression": "confused",
+          "background": "home",
+          "objects": [
+            "bill",
+            "clock"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Before assuming you used more energy, check four things.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a meter reading",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Did this bill cover more days? Was the meter reading estimated before an actual reading arrived?",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at a bill",
+          "expression": "shocked",
+          "background": "room",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Did the unit price change, or did a fixed daily charge increase?",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator at a desk",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "calculator",
+            "bill"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Colder weather can also increase heating use while the thermostat setting stays the same.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a house thermostat",
+          "expression": "worried",
+          "background": "desk",
+          "objects": [
+            "bill",
+            "clock"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Compare units, billing days, rates and fixed charges rather than totals alone.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking worried at a bill",
+          "expression": "confused",
+          "background": "room",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Check the meter readings and billing dates first, because a catch-up adjustment can look like sudden extra consumption.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "looking worried at a bill",
+          "expression": "confused",
+          "background": "room",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "If the numbers still do not make sense, ask the supplier to explain the calculation and keep the response.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a meter reading",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "The full guide is on this channel; follow for more practical money explanations.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a meter reading",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "choice"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "checking a meter reading",
+      "expression": "worried",
+      "background": "plain",
+      "objects": [
+        "bill",
+        "clock"
+      ]
+    }
+  }
+}

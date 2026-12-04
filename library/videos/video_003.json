@@ -1,0 +1,720 @@
+{
+  "id": "finance_003",
+  "enabled": true,
+  "title": "The Free Trial That Was Never Really Free",
+  "theme": "Subscriptions and consumer behaviour",
+  "topic_angle": "How trial periods, renewal dates and cancellation friction create unwanted recurring charges",
+  "style": "story",
+  "thumb_text": "FREE? REALLY?",
+  "thumb_highlight": "FREE?",
+  "long": {
+    "title": "The Free Trial That Was Never Really Free: How to Avoid Surprise Renewals",
+    "narration": "At 10:42 on Sunday night, Lena starts a seven-day video service trial because one documentary is available only to members. The sign-up screen says the first week costs nothing, and the monthly price appears in smaller text underneath. Lena plans to cancel before the trial ends, but the next week becomes busy and the reminder never arrives. A month later, she notices a charge on her bank statement for a service she has barely used. The trial was free for a limited period, but the membership was designed to continue unless she cancelled. That arrangement is common across digital services, software, entertainment platforms and some physical product memberships. The key detail is not only the trial length; it is what happens automatically when the trial finishes. Some offers convert to a monthly plan, while others renew annually or begin charging after a discounted introductory period. The payment date may be easy to overlook because it arrives long after the original decision. People also forget because the service is not a physical item sitting in front of them. A streaming subscription can disappear from daily attention while its payment continues in the background. The charge may be small enough to escape notice, especially when several services renew at different times. The first defence is to read the renewal terms before entering payment details. Find the regular price, the renewal frequency, the first billing date and the steps required to cancel. Check whether cancelling immediately ends access or simply prevents the next renewal; the answer depends on the service terms. If you decide to continue, make that an active choice rather than allowing the default to decide for you. A practical method is to set a reminder for two days before the trial ends. Put the reminder in a calendar you already check, and include the service name and renewal amount. If the service offers a confirmation email, save it so you can find the account and cancellation instructions later. You can also keep a simple list of trials with their end dates and payment methods. If this is helping you spot everyday money leaks, consider liking the video and subscribing to the channel. Do not rely only on deleting an app, because removing an app may not cancel the underlying subscription. Use the account settings or the official subscription-management route for the platform through which you signed up. After cancelling, look for a confirmation message or status showing that renewal has been stopped. Keep that confirmation until you are sure no further payment is due. If a charge appears after cancellation, compare the date with your confirmation and contact the provider through official channels. Review bank statements periodically and search for unfamiliar recurring payments, including names that differ from the brand you remember. A household can save money simply by identifying services that are unused, duplicated or no longer worth their price. But cancelling everything is not the goal; a service that genuinely earns its place may be good value. Lena checks her account, finds the cancellation page and turns off renewal before another payment is taken. She adds a reminder whenever she starts a future trial, so the decision has a date attached to it. A free trial is safest when you know its ending, its next price and the exact way to stop it. A quick monthly subscription review can also reveal duplicate services shared across family accounts or forgotten memberships from older devices. Which subscription have you forgotten about, or which reminder system works for you? Share your experience in the comments. Next time, we will look at why paying in small instalments can hide the real cost of a purchase.",
+    "description": "Free trials can be useful, but a forgotten renewal can turn a temporary offer into a recurring expense. This video follows a familiar sign-up and explains renewal dates, payment reminders, cancellation steps and a simple tracking habit. Consumer rules differ by country, so check the terms that apply where you live.",
+    "tags": [
+      "free trials",
+      "subscriptions",
+      "recurring payments",
+      "consumer finance",
+      "budgeting",
+      "money explained"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "At 10:42 on Sunday night, Lena starts a seven-day video service trial because one documentary is available only to members.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a phone reminder",
+          "expression": "confused",
+          "background": "home",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "The sign-up screen says the first week costs nothing, and the monthly price appears in smaller text underneath.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a calendar",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "clock",
+            "wallet"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Lena plans to cancel before the trial ends, but the next week becomes busy and the reminder never arrives.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "reading a subscription document",
+          "expression": "shocked",
+          "background": "room",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "A month later, she notices a charge on her bank statement for a service she has barely used.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a phone with a worried expression",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "document",
+            "phone"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "The trial was free for a limited period, but the membership was designed to continue unless she cancelled.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "tapping a cancellation setting",
+          "expression": "worried",
+          "background": "desk",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "That arrangement is common across digital services, software, entertainment platforms and some physical product memberships.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a phone reminder",
+          "expression": "confused",
+          "background": "room",
+          "objects": [
+            "clock",
+            "wallet"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "The key detail is not only the trial length; it is what happens automatically when the trial finishes.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a calendar",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Some offers convert to a monthly plan, while others renew annually or begin charging after a discounted introductory period.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "reading a subscription document",
+          "expression": "shocked",
+          "background": "desk",
+          "objects": [
+            "document",
+            "phone"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "The payment date may be easy to overlook because it arrives long after the original decision.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a phone with a worried expression",
+          "expression": "happy",
+          "background": "room",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "People also forget because the service is not a physical item sitting in front of them.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "tapping a cancellation setting",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "clock",
+            "wallet"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "A streaming subscription can disappear from daily attention while its payment continues in the background.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a phone reminder",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "The charge may be small enough to escape notice, especially when several services renew at different times.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a calendar",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "document",
+            "phone"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "The first defence is to read the renewal terms before entering payment details.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "reading a subscription document",
+          "expression": "shocked",
+          "background": "home",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Find the regular price, the renewal frequency, the first billing date and the steps required to cancel.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a phone with a worried expression",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "clock",
+            "wallet"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Check whether cancelling immediately ends access or simply prevents the next renewal; the answer depends on the service terms.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "tapping a cancellation setting",
+          "expression": "worried",
+          "background": "room",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "If you decide to continue, make that an active choice rather than allowing the default to decide for you.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a phone reminder",
+          "expression": "confused",
+          "background": "home",
+          "objects": [
+            "document",
+            "phone"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "A practical method is to set a reminder for two days before the trial ends.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a calendar",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Put the reminder in a calendar you already check, and include the service name and renewal amount.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "reading a subscription document",
+          "expression": "shocked",
+          "background": "room",
+          "objects": [
+            "clock",
+            "wallet"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "If the service offers a confirmation email, save it so you can find the account and cancellation instructions later.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a phone with a worried expression",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "You can also keep a simple list of trials with their end dates and payment methods.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "tapping a cancellation setting",
+          "expression": "worried",
+          "background": "desk",
+          "objects": [
+            "document",
+            "phone"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "If this is helping you spot everyday money leaks, consider liking the video and subscribing to the channel.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a phone reminder",
+          "expression": "confused",
+          "background": "room",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Do not rely only on deleting an app, because removing an app may not cancel the underlying subscription.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a calendar",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "clock",
+            "wallet"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Use the account settings or the official subscription-management route for the platform through which you signed up.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "reading a subscription document",
+          "expression": "shocked",
+          "background": "desk",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "After cancelling, look for a confirmation message or status showing that renewal has been stopped.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a phone with a worried expression",
+          "expression": "happy",
+          "background": "room",
+          "objects": [
+            "document",
+            "phone"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Keep that confirmation until you are sure no further payment is due.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "tapping a cancellation setting",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "If a charge appears after cancellation, compare the date with your confirmation and contact the provider through official channels.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a phone reminder",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "clock",
+            "wallet"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Review bank statements periodically and search for unfamiliar recurring payments, including names that differ from the brand you remember.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a calendar",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "A household can save money simply by identifying services that are unused, duplicated or no longer worth their price.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "reading a subscription document",
+          "expression": "shocked",
+          "background": "home",
+          "objects": [
+            "document",
+            "phone"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "But cancelling everything is not the goal; a service that genuinely earns its place may be good value.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a phone with a worried expression",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Lena checks her account, finds the cancellation page and turns off renewal before another payment is taken.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "tapping a cancellation setting",
+          "expression": "worried",
+          "background": "room",
+          "objects": [
+            "clock",
+            "wallet"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "She adds a reminder whenever she starts a future trial, so the decision has a date attached to it.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a phone reminder",
+          "expression": "confused",
+          "background": "home",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "A free trial is safest when you know its ending, its next price and the exact way to stop it.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a calendar",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "document",
+            "phone"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "A quick monthly subscription review can also reveal duplicate services shared across family accounts or forgotten memberships from older devices.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a calendar",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "document",
+            "phone"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Which subscription have you forgotten about, or which reminder system works for you? Share your experience in the comments.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "reading a subscription document",
+          "expression": "shocked",
+          "background": "room",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Next time, we will look at why paying in small instalments can hide the real cost of a purchase.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a phone with a worried expression",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "clock",
+            "wallet"
+          ],
+          "metaphor": "choice"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "looking at a phone reminder",
+      "expression": "shocked",
+      "background": "plain",
+      "objects": [
+        "phone",
+        "clock"
+      ]
+    }
+  },
+  "short": {
+    "title": "The Seven-Day Trial That Became a Monthly Bill",
+    "narration": "A seven-day free trial can quietly become a monthly bill. The important detail is what happens when the trial ends. Check the regular price, renewal date and cancellation steps before entering your payment details. Then set a reminder two days before the trial expires. Deleting the app may not cancel the subscription, so use the official account settings and look for confirmation. Keep the confirmation until the next billing date has passed. Put the renewal date in a calendar you already use, and include the amount that will be charged. After cancelling, look for written confirmation; deleting the app alone may leave the subscription active. The full explanation is on this channel; follow for more practical money lessons.",
+    "description": "A free trial can become a recurring payment if the renewal date slips your mind. Here is one simple way to stay in control. Watch the full video on the channel.",
+    "tags": [
+      "free trial",
+      "subscription tips",
+      "save money",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "A seven-day free trial can quietly become a monthly bill.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a phone reminder",
+          "expression": "confused",
+          "background": "home",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "The important detail is what happens when the trial ends.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a calendar",
+          "expression": "neutral",
+          "background": "desk",
+          "objects": [
+            "clock",
+            "wallet"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Check the regular price, renewal date and cancellation steps before entering your payment details.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "reading a subscription document",
+          "expression": "shocked",
+          "background": "room",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Then set a reminder two days before the trial expires.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a phone with a worried expression",
+          "expression": "happy",
+          "background": "home",
+          "objects": [
+            "document",
+            "phone"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Deleting the app may not cancel the subscription, so use the official account settings and look for confirmation.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "tapping a cancellation setting",
+          "expression": "worried",
+          "background": "desk",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Keep the confirmation until the next billing date has passed.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a phone reminder",
+          "expression": "confused",
+          "background": "room",
+          "objects": [
+            "clock",
+            "wallet"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Put the renewal date in a calendar you already use, and include the amount that will be charged.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a phone reminder",
+          "expression": "confused",
+          "background": "room",
+          "objects": [
+            "clock",
+            "wallet"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "After cancelling, look for written confirmation; deleting the app alone may leave the subscription active.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a calendar",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "The full explanation is on this channel; follow for more practical money lessons.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a calendar",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "choice"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "checking a calendar",
+      "expression": "worried",
+      "background": "plain",
+      "objects": [
+        "phone",
+        "clock"
+      ]
+    }
+  }
+}
