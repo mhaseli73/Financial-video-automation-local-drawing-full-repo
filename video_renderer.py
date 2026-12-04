@@ -104,23 +104,51 @@ def build_title_clip(text, is_vertical, color=(255, 235, 0), y_frac=0.5):
     return clip.crossfadein(0.5).crossfadeout(1)
 
 
-def pick_music(output_dir, style_id):
-    """All tracks output/bgm*.mp3. The style chooses the first one to try; the others are the backup."""
-    tracks = sorted(output_dir.glob("bgm*.mp3"))
+# ==================== MUSIC SELECTION ====================
+# Cycles through every bgm*.mp3 in NUMERIC order, keyed by the package's number.
+# Adding a new bgm file to output/ automatically extends the cycle. No code change needed.
+
+def _package_number(package_id):
+    """Extract the numeric suffix from 'finance_003' → 3. Returns 1 if no number found."""
+    match = re.search(r"(\d+)$", package_id or "")
+    return int(match.group(1)) if match else 1
+
+
+def _natural_music_sort_key(path):
+    """Numeric-aware sort key for bgm files.
+
+    Guarantees bgm1.mp3 < bgm2.mp3 < bgm3.mp3 < ... < bgm10.mp3 < bgm11.mp3
+    Files with no number (bgm.mp3) sort AFTER numbered files.
+    """
+    parts = re.split(r"(\d+)", path.stem)
+    numbers = [int(p) for p in parts if p.isdigit()]
+    if numbers:
+        return (0, numbers[0], path.name)   # numbered: sort by first number, then filename
+    return (1, 0, path.name)                # unnumbered: always after numbered
+
+
+def pick_music(output_dir, package_id=""):
+    """Cycle through every bgm*.mp3 in numeric order.
+
+    finance_001 → bgm1.mp3
+    finance_002 → bgm2.mp3
+    ...
+    finance_NNN → bgm[((NNN-1) mod track_count) + 1].mp3
+    """
+    tracks = sorted(output_dir.glob("bgm*.mp3"), key=_natural_music_sort_key)
     if not tracks:
         return []
-    # One track per video style (6 styles = 6 different tracks when you have 6 files).
-    styles = list(STYLES)
-    start = (styles.index(style_id) if style_id in styles else sum(map(ord, style_id or ""))) % len(tracks)
+    start = (_package_number(package_id) - 1) % len(tracks)
     return tracks[start:] + tracks[:start]
 
 
-def load_music(output_dir, style_id):
-    """First music file that can really be read. A broken file (wrong format, empty, damaged) is skipped."""
-    for path in pick_music(output_dir, style_id):
+def load_music(output_dir, package_id=""):
+    """Pick the track for this package; fall back to the next if unreadable."""
+    for path in pick_music(output_dir, package_id):
         try:
             clip = AudioFileClip(str(path))
             if clip.duration and clip.duration > 1:
+                print(f"  Background music: {path.name}", flush=True)
                 return clip
             clip.close()
         except Exception as error:  # noqa: BLE001
@@ -128,8 +156,8 @@ def load_music(output_dir, style_id):
     return None
 
 
-def build_audio(narration, output_dir, total, style_id=""):
-    music = load_music(output_dir, style_id)
+def build_audio(narration, output_dir, total, package_id=""):
+    music = load_music(output_dir, package_id)
     if music is None:
         print("  No usable music file. Rendering with the voice only.", flush=True)
         return CompositeAudioClip([narration]).set_duration(total)
@@ -138,6 +166,7 @@ def build_audio(narration, output_dir, total, style_id=""):
     loops = math.ceil(total / music.duration)
     bgm = concatenate_audioclips([bgm] * loops).subclip(0, total).audio_fadeout(1.5)
     return CompositeAudioClip([narration, bgm]).set_duration(total)
+# ========================================================
 
 
 def main():
@@ -148,6 +177,7 @@ def main():
     plans = load_json(output_dir / "video_plan.json")
     topic_name = headline(plans[0].get("destination", "Money Explained"), max_chars=60)
     style_id = plans[0].get("style", "")
+    package_id = plans[0].get("package_id", "")
     style = get_style(style_id)
 
     audio_files = sorted(audio_dir.glob("*_narration.mp3"))
@@ -192,7 +222,8 @@ def main():
             title = build_title_clip(topic_name, is_vertical, style["title_color"], style["title_y"]).set_start(0)
             visual_track = CompositeVideoClip([visual_track, title]).set_duration(total)
 
-        final_video = visual_track.set_audio(build_audio(narration, output_dir, total, style_id))
+        # CHANGED: pass package_id instead of style_id
+        final_video = visual_track.set_audio(build_audio(narration, output_dir, total, package_id))
         output_video_path = output_dir / f"{video_type}_final_video.mp4"
 
         final_video.write_videofile(
