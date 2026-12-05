@@ -24,7 +24,7 @@ def make_title(title, is_short):
     title = re.sub(r"#shorts", "", clean_text(title), flags=re.I)
     title = re.sub(r"\s+", " ", title).strip()
     suffix = " #Shorts" if is_short else ""
-    limit = 100 - len(suffix)  # the old code added '#Shorts' AFTER cutting to 100 -> 108 chars -> API error
+    limit = 100 - len(suffix)
     if len(title) > limit:
         title = title[:limit].rsplit(" ", 1)[0]
     return title + suffix
@@ -70,8 +70,6 @@ def get_youtube_client():
 
 
 def check_credentials():
-    """Quick login test. The workflow runs this FIRST, so an expired token is found in
-    seconds and not after 40 minutes of rendering."""
     from google.auth.exceptions import RefreshError
     from google.auth.transport.requests import Request
 
@@ -113,7 +111,7 @@ def upload_video(youtube, file_path, title, description, tags, thumbnail_path, i
 
     response = None
     while response is None:
-        status, response = request.next_chunk(num_retries=5)  # retries short network/server errors
+        status, response = request.next_chunk(num_retries=5)
         if status:
             print(f"Upload progress: {int(status.progress() * 100)}%")
 
@@ -127,7 +125,7 @@ def upload_video(youtube, file_path, title, description, tags, thumbnail_path, i
                 media_body=MediaFileUpload(str(thumbnail_path), mimetype="image/jpeg"),
             ).execute()
             print("Thumbnail set successfully!")
-        except Exception as error:  # noqa: BLE001  (channel may not be verified for thumbnails)
+        except Exception as error:
             print(f"Warning: failed to upload thumbnail: {error}")
 
     return video_id
@@ -154,15 +152,25 @@ def main():
     # --- LONG VIDEO ---
     long_video = output_dir / "long_final_video.mp4"
     if "long" not in state and long_video.exists():
-        # The old code ignored the SEO title/description/tags that Gemini wrote and used
-        # "<whole topic> Explained", which was often over 100 characters.
         script = read_script(output_dir, "long")
         title = script.get("title") or f"{topic} Explained"
+        
+        # 1. Extract AI tags and create dynamic hashtags
+        ai_tags = script.get("tags") or []
+        hashtags = " ".join([f"#{t.replace(' ', '').replace('-', '')}" for t in ai_tags[:3]])
+        if not hashtags:
+            hashtags = "#finance #money #explained"
+            
+        # 2. Put HASHTAGS at the TOP so YouTube doesn't slice them
         description = (
-            (script.get("description") or f"In this video, we explore {angle}.")
-            + f"\n\n{DISCLAIMER}\n\n#finance #money #explained"
+            f"{hashtags}\n\n"
+            + (script.get("description") or f"In this video, we explore {angle}.")
+            + f"\n\n{DISCLAIMER}"
         )
-        tags = (script.get("tags") or []) + ["finance", "money", "explained", "personal finance"]
+        
+        # 3. Combine AI tags with Finance base tags for backend SEO
+        tags = ai_tags + ["finance", "money", "explained", "personal finance"]
+        
         state["long"] = upload_video(youtube, str(long_video), title, description, tags,
                                      output_dir / "long_thumbnail.jpg", is_short=False)
         save_json(STATE_FILE, state)
@@ -172,11 +180,25 @@ def main():
     if "short" not in state and short_video.exists():
         script = read_script(output_dir, "short")
         title = script.get("title") or "Don't make this money mistake!"
-        description = script.get("description") or f"A quick lesson on {topic}. {angle}"
+        
+        # 1. Extract AI tags and create dynamic hashtags
+        ai_tags = script.get("tags") or []
+        hashtags = " ".join([f"#{t.replace(' ', '').replace('-', '')}" for t in ai_tags[:3]])
+        if not hashtags:
+            hashtags = "#shorts #finance #money"
+            
+        # 2. Put HASHTAGS at the TOP
+        description = (
+            f"#shorts {hashtags}\n\n"
+            + (script.get("description") or f"A quick lesson on {topic}. {angle}")
+        )
         if state.get("long"):
             description += f"\n\nFull video: https://youtu.be/{state['long']}"
-        description += f"\n\n{DISCLAIMER}\n\n#shorts #finance #money"
-        tags = (script.get("tags") or []) + ["shorts", "finance", "money"]
+        description += f"\n\n{DISCLAIMER}"
+        
+        # 3. Combine AI tags with Finance base tags
+        tags = ai_tags + ["shorts", "finance", "money"]
+        
         state["short"] = upload_video(youtube, str(short_video), title, description, tags,
                                       output_dir / "short_thumbnail.jpg", is_short=True)
         save_json(STATE_FILE, state)
