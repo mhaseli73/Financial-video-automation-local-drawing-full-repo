@@ -1,0 +1,722 @@
+{
+  "id": "finance_004",
+  "enabled": true,
+  "title": "Why Your Shopping Basket Grows at the Checkout",
+  "theme": "Consumer psychology",
+  "topic_angle": "How checkout placement, limited-time prompts, add-ons, and frictionless payment encourage unplanned purchases.",
+  "style": "story",
+  "thumb_text": "CHECKOUT TRAP",
+  "thumb_highlight": "TRAP",
+  "long": {
+    "title": "Why You Buy More at Checkout Than You Planned",
+    "narration": "You enter a shop for toothpaste, spend ten minutes choosing it, and leave with snacks, batteries, and a product you never planned to buy. The extra items may seem random, but the final minutes of shopping are designed around convenience, attention, and quick decisions. Checkout areas place small products within reach while shoppers wait, making an additional purchase feel easy and almost automatic. Online stores use similar techniques through suggested add-ons, countdown messages, bundles, and prompts that appear just before payment. None of these features forces a purchase, but each can create another decision at the moment you are ready to finish. The original shopping goal becomes less visible as the screen or counter introduces new possibilities. A low-priced item can feel harmless because attention shifts from the total basket to the small extra amount. Yet several small additions can change the final total, particularly when they happen on every shopping trip. Imagine adding a three-unit snack, a five-unit accessory, and a discounted item to a weekly basket. Those extras total eight units before the snack, and repeating the habit each week makes the annual amount much larger. The point is not that small treats are wrong; it is that repeated unplanned spending should be a conscious choice. Checkout pressure also uses urgency, with messages suggesting that an offer will disappear or a product is nearly gone. Sometimes a promotion is genuine, but urgency alone does not prove that the price is good or the item is needed. A discount on something unwanted is still money spent, not money saved. Bundles create a similar problem by presenting several products together, even when the shopper needs only one. Compare the bundle price with the cost of the item you actually came to buy. Online subscriptions can also appear as optional boxes or trial offers during checkout, so read every selection before confirming. If this explanation is useful, consider liking the video and subscribing for more practical lessons about everyday money. A free trial may later renew at a paid rate, and cancellation conditions can be easy to overlook. Look for preselected extras, delivery upgrades, warranties, donations, or recurring plans that have been added to the order. Pause before the final button and inspect the complete total, not only the highlighted price or monthly amount. One useful technique is to write a short shopping list before entering the store or opening the shopping app. Separate essentials from optional items, and decide in advance how much room the budget allows for extras. If something unexpected looks appealing, place it on a later list rather than adding it immediately. A delay creates space for a more deliberate decision, especially when the product is not urgent. You can also reduce exposure by using a basket instead of a large trolley for a short trip. Online, remove saved payment details if one-click buying repeatedly leads to purchases you later regret. Turning off promotional notifications can reduce interruptions, while unsubscribing from sales emails can make browsing less tempting. These changes do not require avoiding every shop or treating every promotion as manipulation. The aim is to notice when the shopping environment is making the decision easier than your own plan. Ask whether you would have searched for the extra item if it had not been placed beside the checkout. Ask whether the discount matters if you would not have bought the product at its ordinary price. Then check the receipt after shopping and identify which purchases were planned and which appeared at the last moment. That small review can reveal a pattern without turning ordinary shopping into a source of guilt. Leave a comment: what is the one item that most often finds its way into your basket at checkout? Next time, we will look at emergency savings and how to build a financial buffer when spare money feels limited.",
+    "description": "Why You Buy More at Checkout Than You Planned is easier to understand when the costs and decisions are separated instead of viewed as one confusing total. This video follows a familiar household situation and explains the factors that can change the outcome, the details worth checking, and the practical questions to ask before spending or committing money.\n\nThe aim is to make an everyday financial decision clearer without assuming that rules, prices, or services are identical in every country. Use the examples as a framework, then check the terms and local requirements that apply where you live.",
+    "tags": [
+      "impulse buying",
+      "checkout spending",
+      "consumer psychology",
+      "online shopping",
+      "shopping habits",
+      "retail tricks",
+      "spending control"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "You enter a shop for toothpaste, spend ten minutes choosing it, and leave with snacks, batteries, and a product you never planned to buy.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "The extra items may seem random, but the final minutes of shopping are designed around convenience, attention, and quick decisions.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "phone",
+            "shopping_bag"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Checkout areas place small products within reach while shoppers wait, making an additional purchase feel easy and almost automatic.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "shopping_bag",
+            "coin"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Online stores use similar techniques through suggested add-ons, countdown messages, bundles, and prompts that appear just before payment.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "None of these features forces a purchase, but each can create another decision at the moment you are ready to finish.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "The original shopping goal becomes less visible as the screen or counter introduces new possibilities.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "wallet",
+            "receipt"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "A low-priced item can feel harmless because attention shifts from the total basket to the small extra amount.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "shopping_bag",
+            "document"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Yet several small additions can change the final total, particularly when they happen on every shopping trip.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "phone",
+            "credit_card"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "Imagine adding a three-unit snack, a five-unit accessory, and a discounted item to a weekly basket.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Those extras total eight units before the snack, and repeating the habit each week makes the annual amount much larger.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "phone",
+            "shopping_bag"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "The point is not that small treats are wrong; it is that repeated unplanned spending should be a conscious choice.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "shopping_bag",
+            "coin"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Checkout pressure also uses urgency, with messages suggesting that an offer will disappear or a product is nearly gone.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "Sometimes a promotion is genuine, but urgency alone does not prove that the price is good or the item is needed.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "A discount on something unwanted is still money spent, not money saved.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "wallet",
+            "receipt"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Bundles create a similar problem by presenting several products together, even when the shopper needs only one.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "shopping_bag",
+            "document"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Compare the bundle price with the cost of the item you actually came to buy.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "phone",
+            "credit_card"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "Online subscriptions can also appear as optional boxes or trial offers during checkout, so read every selection before confirming.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "If this explanation is useful, consider liking the video and subscribing for more practical lessons about everyday money.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "phone",
+            "shopping_bag"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "A free trial may later renew at a paid rate, and cancellation conditions can be easy to overlook.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "shopping_bag",
+            "coin"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Look for preselected extras, delivery upgrades, warranties, donations, or recurring plans that have been added to the order.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "Pause before the final button and inspect the complete total, not only the highlighted price or monthly amount.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "One useful technique is to write a short shopping list before entering the store or opening the shopping app.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "wallet",
+            "receipt"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Separate essentials from optional items, and decide in advance how much room the budget allows for extras.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "shopping_bag",
+            "document"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "If something unexpected looks appealing, place it on a later list rather than adding it immediately.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "phone",
+            "credit_card"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "A delay creates space for a more deliberate decision, especially when the product is not urgent.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "You can also reduce exposure by using a basket instead of a large trolley for a short trip.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "phone",
+            "shopping_bag"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Online, remove saved payment details if one-click buying repeatedly leads to purchases you later regret.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "shopping_bag",
+            "coin"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Turning off promotional notifications can reduce interruptions, while unsubscribing from sales emails can make browsing less tempting.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "These changes do not require avoiding every shop or treating every promotion as manipulation.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "The aim is to notice when the shopping environment is making the decision easier than your own plan.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "wallet",
+            "receipt"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Ask whether you would have searched for the extra item if it had not been placed beside the checkout.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "shopping_bag",
+            "document"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Ask whether the discount matters if you would not have bought the product at its ordinary price.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "phone",
+            "credit_card"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "Then check the receipt after shopping and identify which purchases were planned and which appeared at the last moment.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "That small review can reveal a pattern without turning ordinary shopping into a source of guilt.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "phone",
+            "shopping_bag"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Leave a comment: what is the one item that most often finds its way into your basket at checkout?",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "shopping_bag",
+            "coin"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Next time, we will look at emergency savings and how to build a financial buffer when spare money feels limited.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "comparison"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "standing beside a large clear symbol of the topic with one relevant object",
+      "expression": "shocked",
+      "background": "plain",
+      "objects": [
+        "shopping_bag",
+        "receipt"
+      ]
+    }
+  },
+  "short": {
+    "title": "The Checkout Trick That Adds Items to Your Basket",
+    "narration": "You went in for toothpaste and left with snacks, batteries, and something you never planned to buy. Checkout areas and online payment pages put extra products in front of you when the original goal is almost finished. A small add-on feels harmless, but several extras repeated every week can change your spending. Discounts and countdowns create urgency. Yet a cheaper unwanted item is still an unnecessary purchase. Before paying, inspect the full basket for subscriptions, upgrades, warranties, and preselected extras. Use a list, pause on unexpected products, and compare bundles with the item you actually need. The goal is not to avoid treats; it is to make the decision deliberately rather than automatically. Watch the full checkout-spending video on my channel, and follow for more practical money lessons.",
+    "description": "A quick, practical explanation of how checkout placement, limited-time prompts, add-ons, and frictionless payment encourage unplanned purchases. with a familiar everyday example. This Short highlights one useful idea, but the full discussion includes the context, trade-offs, and practical checks that matter before making a money decision. Watch the related long-form video on the Money Explained channel for the complete breakdown.",
+    "tags": [
+      "impulse buying",
+      "checkout",
+      "shopping habits",
+      "spending tips",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "You went in for toothpaste and left with snacks, batteries, and something you never planned to buy.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at the key cost",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "shopping_bag",
+            "receipt"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Checkout areas and online payment pages put extra products in front of you when the original goal is almost finished.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "phone",
+            "shopping_bag"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "A small add-on feels harmless, but several extras repeated every week can change your spending.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two amounts",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "shopping_bag",
+            "coin"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Discounts and countdowns create urgency. Yet a cheaper unwanted item is still an unnecessary purchase.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "pausing before a decision",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "receipt",
+            "calculator"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "Before paying, inspect the full basket for subscriptions, upgrades, warranties, and preselected extras.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "placing a coin in a piggy bank",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "phone",
+            "clock"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Use a list, pause on unexpected products, and compare bundles with the item you actually need.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "reading a bill",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "wallet",
+            "receipt"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "The goal is not to avoid treats; it is to make the decision deliberately rather than automatically.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "shopping_bag",
+            "document"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Watch the full checkout-spending video on my channel, and follow for more practical money lessons.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "explaining a simple chart",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "phone",
+            "credit_card"
+          ],
+          "metaphor": "awareness"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "showing the central money problem with a clear symbolic object",
+      "expression": "worried",
+      "background": "plain",
+      "objects": [
+        "phone",
+        "shopping_bag"
+      ]
+    }
+  }
+}

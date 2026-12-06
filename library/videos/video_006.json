@@ -1,0 +1,722 @@
+{
+  "id": "finance_006",
+  "enabled": true,
+  "title": "Why a Pay Rise Can Still Leave You Feeling Broke",
+  "theme": "Lifestyle inflation",
+  "topic_angle": "How gradual upgrades in housing, transport, convenience, and recurring commitments absorb income increases before savings improve.",
+  "style": "story",
+  "thumb_text": "PAY RISE GONE",
+  "thumb_highlight": "GONE",
+  "long": {
+    "title": "Why You Can Earn More Money and Still Feel No Better Off",
+    "narration": "Your salary rises by three hundred a month, but six months later your bank balance looks almost exactly as it did before. The increase was real, yet daily life gradually became more expensive in ways that were easy to justify one at a time. This pattern is often called lifestyle inflation: spending rises as income rises, leaving less of the increase available for saving. It rarely begins with one dramatic purchase; it often arrives through several small upgrades that become the new normal. A slightly larger apartment, more frequent takeaway meals, a newer phone plan, and extra convenience purchases can all become regular commitments. Each choice may be reasonable on its own, but together they can absorb a pay rise before it creates financial breathing room. The important distinction is between a one-off purchase and a recurring expense that follows you into every future month. A new device bought once affects one budget period, while a more expensive contract continues until it is changed or ends. Recurring costs are powerful because they quietly reset what feels normal, even when the original reason for upgrading has disappeared. Imagine someone who receives an extra three hundred units each month and spends one hundred on a larger rent payment. Another sixty goes toward transport convenience, fifty toward eating out, and forty toward subscriptions and upgraded services. The remaining fifty can disappear through small purchases, leaving almost none of the increase visible in savings. This is an illustration, not a prediction; the numbers will differ, but the mechanism is familiar. Income growth can also bring genuine needs, such as childcare, commuting, supporting relatives, or moving closer to work. Not every increase in spending is careless, and the goal is not to freeze living standards forever. The useful question is whether each new cost improves life enough to justify the money it will continue to require. Before a pay rise arrives, decide what portion should improve current life and what portion should strengthen future security. If this explanation is useful, consider liking the video and subscribing for more practical lessons about money and everyday choices. That decision is easier before the extra money becomes part of the everyday account balance. One approach is to increase savings automatically when income rises, while leaving a deliberate amount available for lifestyle improvements. For example, a household might direct a chosen share of the net increase toward savings or debt reduction. The appropriate share depends on existing obligations, income stability, local costs, and financial priorities. Review recurring expenses first, because cancelling or changing one expensive contract can create room month after month. Check mobile plans, internet packages, memberships, streaming services, insurance options, and delivery subscriptions for services you no longer need. Then examine larger decisions such as housing and transport, where the financial effect may last much longer. Before upgrading, calculate the total annual cost, including fees, maintenance, fuel, interest, and other related expenses. A more expensive car, for instance, can affect insurance, servicing, parking, and fuel long after the purchase day. Try a thirty-day pause before adding a new recurring commitment, especially when the upgrade is driven by a temporary feeling. During that pause, compare the benefit with the total cost and consider a lower-cost option that solves the same problem. Track where the pay rise actually went by comparing a few months of spending before and after the increase. Use broad categories rather than judging every coffee or small pleasure; the purpose is to identify meaningful changes. If the increase has been absorbed by essential costs, that is useful information too, not evidence of personal failure. Financial progress can mean more comfort, less stress, lower debt, or greater savings; it does not have to mean refusing every upgrade. The aim is to make income growth visible in the parts of life that matter most to you. Leave a comment: after your last income increase, what expense grew faster than you expected? Next time, we will calculate the real cost of owning a car beyond the price shown on the windscreen.",
+    "description": "Why You Can Earn More Money and Still Feel No Better Off is easier to understand when the costs and decisions are separated instead of viewed as one confusing total. This video follows a familiar household situation and explains the factors that can change the outcome, the details worth checking, and the practical questions to ask before spending or committing money.\n\nThe aim is to make an everyday financial decision clearer without assuming that rules, prices, or services are identical in every country. Use the examples as a framework, then check the terms and local requirements that apply where you live.",
+    "tags": [
+      "lifestyle inflation",
+      "pay rise",
+      "income growth",
+      "spending habits",
+      "saving money",
+      "recurring expenses",
+      "personal finance"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "Your salary rises by three hundred a month, but six months later your bank balance looks almost exactly as it did before.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "The increase was real, yet daily life gradually became more expensive in ways that were easy to justify one at a time.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "house",
+            "phone"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "This pattern is often called lifestyle inflation: spending rises as income rises, leaving less of the increase available for saving.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "credit_card",
+            "shopping_bag"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "It rarely begins with one dramatic purchase; it often arrives through several small upgrades that become the new normal.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "chart"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "A slightly larger apartment, more frequent takeaway meals, a newer phone plan, and extra convenience purchases can all become regular commitments.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "wallet",
+            "coin"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Each choice may be reasonable on its own, but together they can absorb a pay rise before it creates financial breathing room.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "document",
+            "clock"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "The important distinction is between a one-off purchase and a recurring expense that follows you into every future month.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "car",
+            "bill"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "A new device bought once affects one budget period, while a more expensive contract continues until it is changed or ends.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "piggy_bank",
+            "wallet"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "Recurring costs are powerful because they quietly reset what feels normal, even when the original reason for upgrading has disappeared.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Imagine someone who receives an extra three hundred units each month and spends one hundred on a larger rent payment.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "house",
+            "phone"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Another sixty goes toward transport convenience, fifty toward eating out, and forty toward subscriptions and upgraded services.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "credit_card",
+            "shopping_bag"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "The remaining fifty can disappear through small purchases, leaving almost none of the increase visible in savings.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "chart"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "This is an illustration, not a prediction; the numbers will differ, but the mechanism is familiar.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "wallet",
+            "coin"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Income growth can also bring genuine needs, such as childcare, commuting, supporting relatives, or moving closer to work.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "document",
+            "clock"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Not every increase in spending is careless, and the goal is not to freeze living standards forever.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "car",
+            "bill"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "The useful question is whether each new cost improves life enough to justify the money it will continue to require.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "piggy_bank",
+            "wallet"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "Before a pay rise arrives, decide what portion should improve current life and what portion should strengthen future security.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "If this explanation is useful, consider liking the video and subscribing for more practical lessons about money and everyday choices.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "house",
+            "phone"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "That decision is easier before the extra money becomes part of the everyday account balance.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "credit_card",
+            "shopping_bag"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "One approach is to increase savings automatically when income rises, while leaving a deliberate amount available for lifestyle improvements.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "chart"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "For example, a household might direct a chosen share of the net increase toward savings or debt reduction.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "wallet",
+            "coin"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "The appropriate share depends on existing obligations, income stability, local costs, and financial priorities.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "document",
+            "clock"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Review recurring expenses first, because cancelling or changing one expensive contract can create room month after month.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "car",
+            "bill"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Check mobile plans, internet packages, memberships, streaming services, insurance options, and delivery subscriptions for services you no longer need.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "piggy_bank",
+            "wallet"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "Then examine larger decisions such as housing and transport, where the financial effect may last much longer.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Before upgrading, calculate the total annual cost, including fees, maintenance, fuel, interest, and other related expenses.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "house",
+            "phone"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "A more expensive car, for instance, can affect insurance, servicing, parking, and fuel long after the purchase day.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "credit_card",
+            "shopping_bag"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Try a thirty-day pause before adding a new recurring commitment, especially when the upgrade is driven by a temporary feeling.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "chart"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "During that pause, compare the benefit with the total cost and consider a lower-cost option that solves the same problem.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "wallet",
+            "coin"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Track where the pay rise actually went by comparing a few months of spending before and after the increase.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "document",
+            "clock"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Use broad categories rather than judging every coffee or small pleasure; the purpose is to identify meaningful changes.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "car",
+            "bill"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "If the increase has been absorbed by essential costs, that is useful information too, not evidence of personal failure.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "piggy_bank",
+            "wallet"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "Financial progress can mean more comfort, less stress, lower debt, or greater savings; it does not have to mean refusing every upgrade.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "The aim is to make income growth visible in the parts of life that matter most to you.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "house",
+            "phone"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Leave a comment: after your last income increase, what expense grew faster than you expected?",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "credit_card",
+            "shopping_bag"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Next time, we will calculate the real cost of owning a car beyond the price shown on the windscreen.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "chart"
+          ],
+          "metaphor": "comparison"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "standing beside a large clear symbol of the topic with one relevant object",
+      "expression": "shocked",
+      "background": "plain",
+      "objects": [
+        "wallet",
+        "document"
+      ]
+    }
+  },
+  "short": {
+    "title": "The Pay Rise That Disappears Without You Noticing",
+    "narration": "Your pay rises by three hundred a month, but six months later your savings have barely changed. That can happen when small upgrades become permanent: a pricier contract, more takeaway meals, or extra convenience spending. This is lifestyle inflation. Spending rises alongside income, so the increase never becomes financial breathing room. Recurring costs matter most because they repeat every month after the original decision is forgotten. Before a pay rise arrives, decide how much will go toward savings, debt, and lifestyle improvements. Review contracts and larger commitments using their annual cost, not just the monthly payment. Not every upgrade is wasteful. The goal is to choose improvements deliberately rather than letting every extra pound or dollar disappear. Watch the full lifestyle-inflation video on my channel, and follow for more practical money lessons.",
+    "description": "A quick, practical explanation of how gradual upgrades in housing, transport, convenience, and recurring commitments absorb income increases before savings improve. with a familiar everyday example. This Short highlights one useful idea, but the full discussion includes the context, trade-offs, and practical checks that matter before making a money decision. Watch the related long-form video on the Money Explained channel for the complete breakdown.",
+    "tags": [
+      "lifestyle inflation",
+      "pay rise",
+      "saving money",
+      "spending habits",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "Your pay rises by three hundred a month, but six months later your savings have barely changed.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at the key cost",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "wallet",
+            "document"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "That can happen when small upgrades become permanent: a pricier contract, more takeaway meals, or extra convenience spending.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "house",
+            "phone"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "This is lifestyle inflation. Spending rises alongside income, so the increase never becomes financial breathing room.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two amounts",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "credit_card",
+            "shopping_bag"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Recurring costs matter most because they repeat every month after the original decision is forgotten.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "pausing before a decision",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "chart"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "Before a pay rise arrives, decide how much will go toward savings, debt, and lifestyle improvements.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "placing a coin in a piggy bank",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "wallet",
+            "coin"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Review contracts and larger commitments using their annual cost, not just the monthly payment.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "reading a bill",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "document",
+            "clock"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Not every upgrade is wasteful. The goal is to choose improvements deliberately rather than letting every extra pound or dollar disappear.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "car",
+            "bill"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Watch the full lifestyle-inflation video on my channel, and follow for more practical money lessons.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "explaining a simple chart",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "piggy_bank",
+            "wallet"
+          ],
+          "metaphor": "awareness"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "showing the central money problem with a clear symbolic object",
+      "expression": "worried",
+      "background": "plain",
+      "objects": [
+        "house",
+        "phone"
+      ]
+    }
+  }
+}

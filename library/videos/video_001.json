@@ -1,0 +1,707 @@
+{
+  "id": "finance_001",
+  "enabled": true,
+  "title": "The Heating Bill That Keeps Rising: Where Does the Energy Go?",
+  "theme": "Household energy costs",
+  "topic_angle": "How everyday heating and electricity habits, building conditions, and billing structures combine to shape household energy costs.",
+  "style": "problem_solution",
+  "thumb_text": "HEAT COSTS",
+  "thumb_highlight": "COSTS",
+  "long": {
+    "title": "Why Your Home Energy Bill Keeps Rising — And What You Can Actually Control",
+    "narration": "On a cold evening, the thermostat says twenty degrees, the lights are on, and another energy bill arrives showing a surprisingly high total. The first reaction is often to blame one appliance, but household energy use is usually the result of several small demands working together. Heating and cooling can be major parts of household energy consumption, especially when outdoor temperatures remain uncomfortable for weeks. But the amount you pay is not determined by temperature alone; the home, the equipment, the tariff, and usage all matter. Imagine two neighbours keeping their homes equally warm, yet receiving very different bills because their buildings lose heat at different rates. Poor insulation allows warmth to escape through roofs, walls, floors, and gaps around doors or windows, so heating systems must work longer. A draught near a window may feel minor, but repeated heat loss across an entire home can add up over a season. That does not mean every expensive bill has one obvious fault, or that every household can afford major improvements. Start by separating the amount of energy used from the price charged for each unit, because those are different problems. Your bill may show consumption in kilowatt-hours, a unit that measures energy, alongside a rate and possibly a standing or service charge. If consumption has risen, investigate usage; if consumption is similar but the total is higher, compare the unit rate and fixed charges. Billing periods also matter: a statement covering forty days cannot be compared fairly with one covering thirty days without adjustment. Estimated readings can create confusion too, because a later actual reading may correct earlier estimates and make one bill look unusually large. Check whether the bill is based on an actual meter reading, an estimate, or a correction from a previous period. Next, look at heating controls rather than simply turning everything down and hoping the household remains comfortable. A programmable schedule can reduce heating when rooms are empty, while still allowing warmth before people return or wake up. Different rooms may have different needs, so heating unused spaces less can sometimes help without making the whole home uncomfortable. If this breakdown is useful, consider liking the video and subscribing for more practical explanations of everyday money decisions. Thermostat settings are not magic savings buttons; the result depends on insulation, heating technology, climate, and how the system operates. Hot water is another regular demand, particularly when showers, baths, and water heating happen repeatedly throughout the day. Shorter showers, sensible hot-water settings, and repairing leaks can reduce waste, although safe temperatures and local guidance still matter. Appliances matter as well, but switching off every device is rarely the complete answer to a large heating bill. Pay attention to high-use equipment such as tumble dryers, electric heaters, older refrigerators, and devices that run for long periods. An appliance label or manufacturer information can help compare efficiency, but replacement only makes financial sense when purchase cost is considered. If you rent, you may not control insulation or heating equipment, so focus first on settings, meter readings, and reporting defects. Tenants can document persistent draughts, dampness, broken controls, or faulty heating and ask the landlord or property manager to investigate. Homeowners may consider insulation or equipment upgrades, but should compare quotes, expected savings, available support, and how long they plan to stay. Before making a large change, review several bills and note weather conditions, household occupancy, and any changes in daily routines. Then compare the same season across years where possible, remembering that weather and household size can make comparisons imperfect. Ask your energy provider about the tariff, meter readings, payment method, and whether a different plan is available in your region. Do not assume the cheapest advertised rate is automatically best; check contract length, exit conditions, fixed charges, and eligibility. The practical goal is not to live in an uncomfortable home, but to understand which costs are avoidable and which are unavoidable. Once you know whether the pressure comes from usage, heat loss, billing, or price, your next step becomes much clearer. Tell me in the comments which part of your energy bill is hardest to understand, and what you have tried so far. Next time, we will examine the small instalments that make a purchase feel affordable: Buy Now, Pay Later and the real cost of splitting payments.",
+    "description": "Why Your Home Energy Bill Keeps Rising — And What You Can Actually Control is easier to understand when the costs and decisions are separated instead of viewed as one confusing total. This video follows a familiar household situation and explains the factors that can change the outcome, the details worth checking, and the practical questions to ask before spending or committing money.\n\nThe aim is to make an everyday financial decision clearer without assuming that rules, prices, or services are identical in every country. Use the examples as a framework, then check the terms and local requirements that apply where you live.",
+    "tags": [
+      "energy bills",
+      "home heating costs",
+      "electricity bill",
+      "household energy",
+      "energy saving",
+      "utility costs",
+      "home insulation"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "On a cold evening, the thermostat says twenty degrees, the lights are on, and another energy bill arrives showing a surprisingly high total.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "bill",
+            "house"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "The first reaction is often to blame one appliance, but household energy use is usually the result of several small demands working together.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "chart",
+            "document"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Heating and cooling can be major parts of household energy consumption, especially when outdoor temperatures remain uncomfortable for weeks.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "house",
+            "bill"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "But the amount you pay is not determined by temperature alone; the home, the equipment, the tariff, and usage all matter.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "bill"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "Imagine two neighbours keeping their homes equally warm, yet receiving very different bills because their buildings lose heat at different rates.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "house",
+            "house"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Poor insulation allows warmth to escape through roofs, walls, floors, and gaps around doors or windows, so heating systems must work longer.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "house",
+            "document"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "A draught near a window may feel minor, but repeated heat loss across an entire home can add up over a season.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "That does not mean every expensive bill has one obvious fault, or that every household can afford major improvements.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "wallet",
+            "bill"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "Start by separating the amount of energy used from the price charged for each unit, because those are different problems.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "bill",
+            "house"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Your bill may show consumption in kilowatt-hours, a unit that measures energy, alongside a rate and possibly a standing or service charge.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "chart",
+            "document"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "If consumption has risen, investigate usage; if consumption is similar but the total is higher, compare the unit rate and fixed charges.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "house",
+            "bill"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Billing periods also matter: a statement covering forty days cannot be compared fairly with one covering thirty days without adjustment.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "bill"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "Estimated readings can create confusion too, because a later actual reading may correct earlier estimates and make one bill look unusually large.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "house",
+            "house"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Check whether the bill is based on an actual meter reading, an estimate, or a correction from a previous period.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "house",
+            "document"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Next, look at heating controls rather than simply turning everything down and hoping the household remains comfortable.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "A programmable schedule can reduce heating when rooms are empty, while still allowing warmth before people return or wake up.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "wallet",
+            "bill"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "Different rooms may have different needs, so heating unused spaces less can sometimes help without making the whole home uncomfortable.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "bill",
+            "house"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "If this breakdown is useful, consider liking the video and subscribing for more practical explanations of everyday money decisions.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "chart",
+            "document"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Thermostat settings are not magic savings buttons; the result depends on insulation, heating technology, climate, and how the system operates.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "house",
+            "bill"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Hot water is another regular demand, particularly when showers, baths, and water heating happen repeatedly throughout the day.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "bill"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "Shorter showers, sensible hot-water settings, and repairing leaks can reduce waste, although safe temperatures and local guidance still matter.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "house",
+            "house"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Appliances matter as well, but switching off every device is rarely the complete answer to a large heating bill.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "house",
+            "document"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Pay attention to high-use equipment such as tumble dryers, electric heaters, older refrigerators, and devices that run for long periods.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "An appliance label or manufacturer information can help compare efficiency, but replacement only makes financial sense when purchase cost is considered.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "wallet",
+            "bill"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "If you rent, you may not control insulation or heating equipment, so focus first on settings, meter readings, and reporting defects.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "bill",
+            "house"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Tenants can document persistent draughts, dampness, broken controls, or faulty heating and ask the landlord or property manager to investigate.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "chart",
+            "document"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Homeowners may consider insulation or equipment upgrades, but should compare quotes, expected savings, available support, and how long they plan to stay.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "house",
+            "bill"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Before making a large change, review several bills and note weather conditions, household occupancy, and any changes in daily routines.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "bill"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "Then compare the same season across years where possible, remembering that weather and household size can make comparisons imperfect.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "house",
+            "house"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Ask your energy provider about the tariff, meter readings, payment method, and whether a different plan is available in your region.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "house",
+            "document"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Do not assume the cheapest advertised rate is automatically best; check contract length, exit conditions, fixed charges, and eligibility.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "The practical goal is not to live in an uncomfortable home, but to understand which costs are avoidable and which are unavoidable.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "wallet",
+            "bill"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "Once you know whether the pressure comes from usage, heat loss, billing, or price, your next step becomes much clearer.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "bill",
+            "house"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Tell me in the comments which part of your energy bill is hardest to understand, and what you have tried so far.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "chart",
+            "document"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Next time, we will examine the small instalments that make a purchase feel affordable: Buy Now, Pay Later and the real cost of splitting payments.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "house",
+            "bill"
+          ],
+          "metaphor": "planning"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "standing beside a large clear symbol of the topic with one relevant object",
+      "expression": "shocked",
+      "background": "plain",
+      "objects": [
+        "bill",
+        "house"
+      ]
+    }
+  },
+  "short": {
+    "title": "The Energy Bill Detail Many Households Miss",
+    "narration": "Your home feels the same, but the energy bill is higher. Before blaming one appliance, check what actually changed. Separate energy used from the price charged. A higher total can come from more consumption, higher rates, or both. Look at the billing dates too. A forty-day bill will naturally differ from a thirty-day statement. Then check whether the meter reading is actual or estimated. A correction can make one month look unusually expensive. Heating losses matter: gaps, poor insulation, and unused heated rooms can keep a system running longer. Review schedules, hot water use, and high-use appliances, but keep comfort and safety in mind. Ask your provider to explain rates and fixed charges before switching plans. The advertised unit price is not the whole bill. For a deeper breakdown, watch the full energy-cost video on my channel, and follow for more practical money lessons.",
+    "description": "A quick, practical explanation of how everyday heating and electricity habits, building conditions, and billing structures combine to shape household energy costs. with a familiar everyday example. This Short highlights one useful idea, but the full discussion includes the context, trade-offs, and practical checks that matter before making a money decision. Watch the related long-form video on the Money Explained channel for the complete breakdown.",
+    "tags": [
+      "energy bill",
+      "heating costs",
+      "electricity",
+      "money tips",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "Your home feels the same, but the energy bill is higher. Before blaming one appliance, check what actually changed.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at the key cost",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "bill",
+            "house"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Separate energy used from the price charged. A higher total can come from more consumption, higher rates, or both.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "chart",
+            "document"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Look at the billing dates too. A forty-day bill will naturally differ from a thirty-day statement.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two amounts",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "house",
+            "bill"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Then check whether the meter reading is actual or estimated. A correction can make one month look unusually expensive.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "pausing before a decision",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "calculator",
+            "bill"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "Heating losses matter: gaps, poor insulation, and unused heated rooms can keep a system running longer.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "placing a coin in a piggy bank",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "house",
+            "house"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Review schedules, hot water use, and high-use appliances, but keep comfort and safety in mind.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "reading a bill",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "house",
+            "document"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Ask your provider to explain rates and fixed charges before switching plans. The advertised unit price is not the whole bill.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "clock",
+            "house"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "For a deeper breakdown, watch the full energy-cost video on my channel, and follow for more practical money lessons.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "explaining a simple chart",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "wallet",
+            "bill"
+          ],
+          "metaphor": "awareness"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "showing the central money problem with a clear symbolic object",
+      "expression": "worried",
+      "background": "plain",
+      "objects": [
+        "chart",
+        "document"
+      ]
+    }
+  }
+}

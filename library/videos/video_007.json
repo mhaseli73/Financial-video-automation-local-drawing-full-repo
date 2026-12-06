@@ -1,0 +1,707 @@
+{
+  "id": "finance_007",
+  "enabled": true,
+  "title": "The Real Cost of Owning a Car Is More Than the Price",
+  "theme": "Household transport costs",
+  "topic_angle": "How depreciation, insurance, fuel or charging, maintenance, parking, taxes, and financing shape the full cost of car ownership.",
+  "style": "question_answer",
+  "thumb_text": "CAR COSTS",
+  "thumb_highlight": "COSTS",
+  "long": {
+    "title": "The Real Cost of Owning a Car: Beyond the Purchase Price",
+    "narration": "A car advertised for fifteen thousand looks affordable, until the first year adds insurance, fuel, servicing, parking, and other bills. The purchase price is only the beginning; owning a vehicle creates a stream of costs that can continue for years. Some costs are obvious, such as fuel or electricity, while others arrive less frequently and are easier to forget. Start with the purchase itself: paying cash uses savings, while financing creates repayments and possibly interest or other charges. A monthly payment can make a vehicle seem affordable, but the total amount paid over the agreement may be much higher. Compare the full repayment schedule, fees, deposit, final payment, and contract conditions rather than focusing only on the monthly figure. Then consider depreciation, which is the reduction in a vehicle's market value as it ages and accumulates use. Depreciation is not a monthly invoice, but it affects how much money may be recovered when the car is sold. The rate varies with model, age, condition, mileage, market demand, and local conditions, so avoid assuming one universal figure. Insurance is another recurring cost, and premiums can depend on location, driver history, vehicle type, cover, and chosen excess or deductible. Compare policies carefully: a lower premium may come with different exclusions, limits, or out-of-pocket costs after a claim. Fuel or charging costs depend on distance travelled, vehicle efficiency, energy prices, driving conditions, and where the vehicle is powered. A car used for a long commute can have a very different running cost from one used mainly for occasional local trips. Maintenance is easy to underestimate because routine servicing, tyres, brakes, batteries, and repairs do not all happen every month. Setting aside money regularly for maintenance can make these irregular expenses less disruptive when they arrive. Parking, tolls, registration, road charges, inspections, and local taxes may also apply, depending on where the vehicle is used. These costs differ between countries and regions, so check the official local requirements rather than borrowing assumptions from another market. If this breakdown is useful, consider liking the video and subscribing for more practical explanations of household money decisions. Now combine the costs into one picture instead of judging each bill separately. Create a monthly estimate for finance or depreciation, insurance, energy, maintenance, parking, and other regular vehicle expenses. For annual bills, divide the amount by twelve so that the monthly comparison includes costs that arrive only once or twice yearly. Keep a separate line for unexpected repairs, because a budget with no allowance for them can look unrealistically cheap. Compare the total with alternatives such as public transport, cycling, car sharing, occasional rentals, or using a second household vehicle. Those alternatives are not equally practical everywhere, especially where services are limited or work requires a car. The point is to compare realistic options for your journey, not to assume that owning a car is always unnecessary. Before buying, estimate the distance you expect to drive and use realistic local prices for fuel, insurance, and parking. Also consider whether a less expensive model, a reliable used vehicle, or delaying the purchase would meet the same need. After buying, record actual spending for several months and update the estimate when insurance, energy prices, or maintenance costs change. If you already own a car, this calculation can help explain why transport takes a larger share of income than expected. Do not count every cost twice: if a loan payment already includes a particular charge, keep the budget categories clear. Likewise, distinguish cash leaving the account from depreciation, which is an economic cost rather than a separate payment. A complete estimate is not meant to make car ownership look frightening; it is meant to make the decision honest. When the full cost is visible, you can decide whether the convenience, independence, and time saved are worth the price. Leave a comment: which car expense surprised you most after you became an owner? This is the final video in this batch. Subscribe so you do not miss future practical explanations of everyday money.",
+    "description": "The Real Cost of Owning a Car: Beyond the Purchase Price is easier to understand when the costs and decisions are separated instead of viewed as one confusing total. This video follows a familiar household situation and explains the factors that can change the outcome, the details worth checking, and the practical questions to ask before spending or committing money.\n\nThe aim is to make an everyday financial decision clearer without assuming that rules, prices, or services are identical in every country. Use the examples as a framework, then check the terms and local requirements that apply where you live.",
+    "tags": [
+      "cost of car ownership",
+      "car expenses",
+      "vehicle running costs",
+      "car insurance",
+      "fuel costs",
+      "car maintenance",
+      "household budget"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "A car advertised for fifteen thousand looks affordable, until the first year adds insurance, fuel, servicing, parking, and other bills.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "car",
+            "document"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "The purchase price is only the beginning; owning a vehicle creates a stream of costs that can continue for years.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "wallet",
+            "credit_card"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Some costs are obvious, such as fuel or electricity, while others arrive less frequently and are easier to forget.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "calculator",
+            "document"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Start with the purchase itself: paying cash uses savings, while financing creates repayments and possibly interest or other charges.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "car",
+            "chart"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "A monthly payment can make a vehicle seem affordable, but the total amount paid over the agreement may be much higher.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "bill",
+            "phone"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Compare the full repayment schedule, fees, deposit, final payment, and contract conditions rather than focusing only on the monthly figure.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "car",
+            "coin"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Then consider depreciation, which is the reduction in a vehicle's market value as it ages and accumulates use.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "clock",
+            "document"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Depreciation is not a monthly invoice, but it affects how much money may be recovered when the car is sold.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "car",
+            "wallet"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "The rate varies with model, age, condition, mileage, market demand, and local conditions, so avoid assuming one universal figure.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "car",
+            "document"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Insurance is another recurring cost, and premiums can depend on location, driver history, vehicle type, cover, and chosen excess or deductible.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "wallet",
+            "credit_card"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Compare policies carefully: a lower premium may come with different exclusions, limits, or out-of-pocket costs after a claim.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "calculator",
+            "document"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Fuel or charging costs depend on distance travelled, vehicle efficiency, energy prices, driving conditions, and where the vehicle is powered.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "car",
+            "chart"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "A car used for a long commute can have a very different running cost from one used mainly for occasional local trips.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "bill",
+            "phone"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Maintenance is easy to underestimate because routine servicing, tyres, brakes, batteries, and repairs do not all happen every month.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "car",
+            "coin"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Setting aside money regularly for maintenance can make these irregular expenses less disruptive when they arrive.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "clock",
+            "document"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Parking, tolls, registration, road charges, inspections, and local taxes may also apply, depending on where the vehicle is used.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "car",
+            "wallet"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "These costs differ between countries and regions, so check the official local requirements rather than borrowing assumptions from another market.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "car",
+            "document"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "If this breakdown is useful, consider liking the video and subscribing for more practical explanations of household money decisions.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "wallet",
+            "credit_card"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Now combine the costs into one picture instead of judging each bill separately.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "calculator",
+            "document"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Create a monthly estimate for finance or depreciation, insurance, energy, maintenance, parking, and other regular vehicle expenses.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "car",
+            "chart"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "For annual bills, divide the amount by twelve so that the monthly comparison includes costs that arrive only once or twice yearly.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "bill",
+            "phone"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Keep a separate line for unexpected repairs, because a budget with no allowance for them can look unrealistically cheap.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "car",
+            "coin"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Compare the total with alternatives such as public transport, cycling, car sharing, occasional rentals, or using a second household vehicle.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "clock",
+            "document"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Those alternatives are not equally practical everywhere, especially where services are limited or work requires a car.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "car",
+            "wallet"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "The point is to compare realistic options for your journey, not to assume that owning a car is always unnecessary.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "car",
+            "document"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Before buying, estimate the distance you expect to drive and use realistic local prices for fuel, insurance, and parking.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "wallet",
+            "credit_card"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Also consider whether a less expensive model, a reliable used vehicle, or delaying the purchase would meet the same need.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "calculator",
+            "document"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "After buying, record actual spending for several months and update the estimate when insurance, energy prices, or maintenance costs change.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "car",
+            "chart"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "If you already own a car, this calculation can help explain why transport takes a larger share of income than expected.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "bill",
+            "phone"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Do not count every cost twice: if a loan payment already includes a particular charge, keep the budget categories clear.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "car",
+            "coin"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Likewise, distinguish cash leaving the account from depreciation, which is an economic cost rather than a separate payment.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "clock",
+            "document"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "A complete estimate is not meant to make car ownership look frightening; it is meant to make the decision honest.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "car",
+            "wallet"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "When the full cost is visible, you can decide whether the convenience, independence, and time saved are worth the price.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "car",
+            "document"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Leave a comment: which car expense surprised you most after you became an owner?",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "wallet",
+            "credit_card"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "This is the final video in this batch. Subscribe so you do not miss future practical explanations of everyday money.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "calculator",
+            "document"
+          ],
+          "metaphor": "planning"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "standing beside a large clear symbol of the topic with one relevant object",
+      "expression": "shocked",
+      "background": "plain",
+      "objects": [
+        "car",
+        "document"
+      ]
+    }
+  },
+  "short": {
+    "title": "The Car Expense People Forget to Count",
+    "narration": "A car costs fifteen thousand to buy, but that number does not tell you what ownership will cost. Insurance, fuel or charging, servicing, tyres, parking, registration, and repairs can continue long after purchase day. Financing adds another question: compare the full repayment amount and fees, not only the monthly payment. Depreciation is not a bill, but it affects the value you may recover when selling the vehicle. Add annual costs and divide them by twelve to see a more realistic monthly picture. Then compare that total with practical alternatives in your area, not imaginary transport options you cannot use. Owning a car may still be worth it; the important thing is knowing the full cost before deciding. Watch the complete car-ownership breakdown on my channel, and follow for more practical money lessons.",
+    "description": "A quick, practical explanation of how depreciation, insurance, fuel or charging, maintenance, parking, taxes, and financing shape the full cost of car ownership. with a familiar everyday example. This Short highlights one useful idea, but the full discussion includes the context, trade-offs, and practical checks that matter before making a money decision. Watch the related long-form video on the Money Explained channel for the complete breakdown.",
+    "tags": [
+      "car costs",
+      "car ownership",
+      "vehicle expenses",
+      "money tips",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "A car costs fifteen thousand to buy, but that number does not tell you what ownership will cost.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at the key cost",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "car",
+            "document"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Insurance, fuel or charging, servicing, tyres, parking, registration, and repairs can continue long after purchase day.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "wallet",
+            "credit_card"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Financing adds another question: compare the full repayment amount and fees, not only the monthly payment.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two amounts",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "calculator",
+            "document"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Depreciation is not a bill, but it affects the value you may recover when selling the vehicle.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "pausing before a decision",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "car",
+            "chart"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "Add annual costs and divide them by twelve to see a more realistic monthly picture.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "placing a coin in a piggy bank",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "bill",
+            "phone"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Then compare that total with practical alternatives in your area, not imaginary transport options you cannot use.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "reading a bill",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "car",
+            "coin"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Owning a car may still be worth it; the important thing is knowing the full cost before deciding.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "clock",
+            "document"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Watch the complete car-ownership breakdown on my channel, and follow for more practical money lessons.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "explaining a simple chart",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "car",
+            "wallet"
+          ],
+          "metaphor": "awareness"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "showing the central money problem with a clear symbolic object",
+      "expression": "worried",
+      "background": "plain",
+      "objects": [
+        "wallet",
+        "credit_card"
+      ]
+    }
+  }
+}

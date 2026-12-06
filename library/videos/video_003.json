@@ -1,0 +1,722 @@
+{
+  "id": "finance_003",
+  "enabled": true,
+  "title": "The Bank Account Fees You Stop Noticing",
+  "theme": "Banking costs",
+  "topic_angle": "How account maintenance, cash access, foreign transactions, overdrafts, and avoidable service charges accumulate unnoticed.",
+  "style": "problem_solution",
+  "thumb_text": "BANK FEES",
+  "thumb_highlight": "FEES",
+  "long": {
+    "title": "The Bank Fees You Barely Notice — Until You Add Them Up",
+    "narration": "A bank statement shows a small service charge, then another fee for cash access, and perhaps a payment charge you barely remember. Each amount looks too minor to investigate, but repeated charges can turn an ordinary account into a surprisingly expensive service. The first step is to stop treating bank fees as one single category, because different charges have different causes. An account maintenance fee may be charged for keeping an account open, unless a qualifying balance, deposit, or account type avoids it. Those conditions vary by bank and country, so check the actual fee schedule rather than relying on a friend's experience. Cash withdrawal fees can arise when using another bank's machine, an independent ATM, or a service outside the account network. Sometimes the ATM operator displays its own charge before confirmation, while the bank may apply a separate fee. Read the screen carefully and cancel if the cost is unclear or higher than expected. International transactions can also involve fees or exchange-rate markups, depending on the card, provider, currency, and location. A purchase made abroad may therefore cost more than the displayed local-currency price once conversion and charges are included. Overdraft costs deserve special attention because they are connected to timing, not necessarily to a large purchase. An account can fall below zero when a payment arrives before income, or when several scheduled deductions happen close together. Some banks charge interest, a fixed fee, or both; others offer different arrangements, and rules vary across markets. Do not assume that a declined payment is always free, or that every overdraft facility works in the same way. Look at the transaction history around the fee and identify which payment, withdrawal, or account condition triggered it. That investigation turns a vague feeling of being charged into a specific problem you can ask the bank to explain. Next, check whether the account is still appropriate for how you use it. If this breakdown is useful, consider liking the video and subscribing for more clear explanations of everyday financial decisions. A student account, basic account, premium package, or digital account may have different costs and eligibility requirements. A package with a monthly fee may include benefits, but those benefits are useful only if you actually use them. Paying for travel insurance or extra services through an account makes little sense if you already have equivalent cover elsewhere. Compare the total annual cost, not just the monthly headline price, and include fees that appear only when you use certain services. Also check whether free transfers, cash access, or card use are limited by amount, frequency, or destination. Some fees can be avoided by changing habits, such as using in-network cash machines or planning withdrawals less often. Others may require a different account, a different payment method, or a conversation with customer support. If a charge seems incorrect, ask the bank for the reason and the relevant terms, and keep the response. Do not assume a fee can always be refunded, but ask whether a one-time reversal or a more suitable account is available. Where local rules provide a formal complaint process, follow the regulator's or consumer authority's guidance for your country. A monthly review can be enough: scan the statement, highlight unfamiliar charges, and record fees that repeat. Then calculate the annual cost of each recurring fee by multiplying the monthly amount by twelve. A small charge of four units each month becomes forty-eight units across a year, before any other costs. That calculation does not mean every fee is unreasonable; banks provide services and some charges may be unavoidable. It does show which costs deserve attention and whether the service you receive is worth the amount you pay. Make the account work for your real habits, rather than paying for features or accepting charges without checking. Leave a comment describing the bank fee that surprised you most, or the question you wish you had asked earlier. Next time, we will explore why a shopping basket grows at checkout even when the original plan was small.",
+    "description": "The Bank Fees You Barely Notice — Until You Add Them Up is easier to understand when the costs and decisions are separated instead of viewed as one confusing total. This video follows a familiar household situation and explains the factors that can change the outcome, the details worth checking, and the practical questions to ask before spending or committing money.\n\nThe aim is to make an everyday financial decision clearer without assuming that rules, prices, or services are identical in every country. Use the examples as a framework, then check the terms and local requirements that apply where you live.",
+    "tags": [
+      "bank fees",
+      "bank account charges",
+      "overdraft fees",
+      "ATM fees",
+      "banking costs",
+      "money management",
+      "personal finance"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "A bank statement shows a small service charge, then another fee for cash access, and perhaps a payment charge you barely remember.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "document",
+            "coin"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Each amount looks too minor to investigate, but repeated charges can turn an ordinary account into a surprisingly expensive service.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "bank",
+            "wallet"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "The first step is to stop treating bank fees as one single category, because different charges have different causes.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "document",
+            "calculator"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "An account maintenance fee may be charged for keeping an account open, unless a qualifying balance, deposit, or account type avoids it.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "bank",
+            "bill"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "Those conditions vary by bank and country, so check the actual fee schedule rather than relying on a friend's experience.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "phone",
+            "document"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Cash withdrawal fees can arise when using another bank's machine, an independent ATM, or a service outside the account network.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "cash",
+            "bank"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Sometimes the ATM operator displays its own charge before confirmation, while the bank may apply a separate fee.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "credit_card",
+            "phone"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Read the screen carefully and cancel if the cost is unclear or higher than expected.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "calculator",
+            "wallet"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "International transactions can also involve fees or exchange-rate markups, depending on the card, provider, currency, and location.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "document",
+            "coin"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "A purchase made abroad may therefore cost more than the displayed local-currency price once conversion and charges are included.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "bank",
+            "wallet"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Overdraft costs deserve special attention because they are connected to timing, not necessarily to a large purchase.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "document",
+            "calculator"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "An account can fall below zero when a payment arrives before income, or when several scheduled deductions happen close together.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "bank",
+            "bill"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "Some banks charge interest, a fixed fee, or both; others offer different arrangements, and rules vary across markets.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "phone",
+            "document"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Do not assume that a declined payment is always free, or that every overdraft facility works in the same way.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "cash",
+            "bank"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Look at the transaction history around the fee and identify which payment, withdrawal, or account condition triggered it.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "credit_card",
+            "phone"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "That investigation turns a vague feeling of being charged into a specific problem you can ask the bank to explain.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "calculator",
+            "wallet"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "Next, check whether the account is still appropriate for how you use it.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "document",
+            "coin"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "If this breakdown is useful, consider liking the video and subscribing for more clear explanations of everyday financial decisions.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "bank",
+            "wallet"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "A student account, basic account, premium package, or digital account may have different costs and eligibility requirements.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "document",
+            "calculator"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "A package with a monthly fee may include benefits, but those benefits are useful only if you actually use them.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "bank",
+            "bill"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "Paying for travel insurance or extra services through an account makes little sense if you already have equivalent cover elsewhere.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "phone",
+            "document"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Compare the total annual cost, not just the monthly headline price, and include fees that appear only when you use certain services.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "cash",
+            "bank"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Also check whether free transfers, cash access, or card use are limited by amount, frequency, or destination.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "credit_card",
+            "phone"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Some fees can be avoided by changing habits, such as using in-network cash machines or planning withdrawals less often.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "calculator",
+            "wallet"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "Others may require a different account, a different payment method, or a conversation with customer support.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "document",
+            "coin"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "If a charge seems incorrect, ask the bank for the reason and the relevant terms, and keep the response.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "bank",
+            "wallet"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Do not assume a fee can always be refunded, but ask whether a one-time reversal or a more suitable account is available.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "document",
+            "calculator"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Where local rules provide a formal complaint process, follow the regulator's or consumer authority's guidance for your country.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "bank",
+            "bill"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "A monthly review can be enough: scan the statement, highlight unfamiliar charges, and record fees that repeat.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "phone",
+            "document"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Then calculate the annual cost of each recurring fee by multiplying the monthly amount by twelve.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "cash",
+            "bank"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "A small charge of four units each month becomes forty-eight units across a year, before any other costs.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "credit_card",
+            "phone"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "That calculation does not mean every fee is unreasonable; banks provide services and some charges may be unavoidable.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "calculator",
+            "wallet"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "It does show which costs deserve attention and whether the service you receive is worth the amount you pay.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "document",
+            "coin"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Make the account work for your real habits, rather than paying for features or accepting charges without checking.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "bank",
+            "wallet"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Leave a comment describing the bank fee that surprised you most, or the question you wish you had asked earlier.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "document",
+            "calculator"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Next time, we will explore why a shopping basket grows at checkout even when the original plan was small.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "bank",
+            "bill"
+          ],
+          "metaphor": "comparison"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "standing beside a large clear symbol of the topic with one relevant object",
+      "expression": "shocked",
+      "background": "plain",
+      "objects": [
+        "document",
+        "coin"
+      ]
+    }
+  },
+  "short": {
+    "title": "A Small Bank Fee Can Cost More Than You Think",
+    "narration": "A statement shows a small monthly fee. Another charge appears after a cash withdrawal. Neither looks serious alone. But repeated charges can become a meaningful yearly cost, especially when you do not know what triggers them. Separate maintenance fees, ATM charges, foreign transaction costs, and overdraft charges. Then check the bank's fee schedule. Conditions differ by account, provider, and country. Review the transaction that triggered each unfamiliar charge, and ask the bank to explain unclear fees. Compare annual costs with the services you actually use. A premium account is not automatically better value. Check your statement monthly; recurring small charges are easier to challenge when you notice them early. For the full breakdown, watch the bank-fees video on my channel, and follow for more practical money lessons.",
+    "description": "A quick, practical explanation of how account maintenance, cash access, foreign transactions, overdrafts, and avoidable service charges accumulate unnoticed. with a familiar everyday example. This Short highlights one useful idea, but the full discussion includes the context, trade-offs, and practical checks that matter before making a money decision. Watch the related long-form video on the Money Explained channel for the complete breakdown.",
+    "tags": [
+      "bank fees",
+      "ATM fees",
+      "overdraft",
+      "money tips",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "A statement shows a small monthly fee. Another charge appears after a cash withdrawal. Neither looks serious alone.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at the key cost",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "document",
+            "coin"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "But repeated charges can become a meaningful yearly cost, especially when you do not know what triggers them.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "bank",
+            "wallet"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Separate maintenance fees, ATM charges, foreign transaction costs, and overdraft charges.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two amounts",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "document",
+            "calculator"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Then check the bank's fee schedule. Conditions differ by account, provider, and country.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "pausing before a decision",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "bank",
+            "bill"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "Review the transaction that triggered each unfamiliar charge, and ask the bank to explain unclear fees.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "placing a coin in a piggy bank",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "phone",
+            "document"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Compare annual costs with the services you actually use. A premium account is not automatically better value.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "reading a bill",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "cash",
+            "bank"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Check your statement monthly; recurring small charges are easier to challenge when you notice them early.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "credit_card",
+            "phone"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "For the full breakdown, watch the bank-fees video on my channel, and follow for more practical money lessons.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "explaining a simple chart",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "calculator",
+            "wallet"
+          ],
+          "metaphor": "awareness"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "showing the central money problem with a clear symbolic object",
+      "expression": "worried",
+      "background": "plain",
+      "objects": [
+        "bank",
+        "wallet"
+      ]
+    }
+  }
+}

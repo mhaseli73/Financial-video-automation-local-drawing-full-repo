@@ -1,0 +1,707 @@
+{
+  "id": "finance_002",
+  "enabled": true,
+  "title": "Buy Now, Pay Later: The Instalments That Hide the Total",
+  "theme": "Consumer credit and payment choices",
+  "topic_angle": "How splitting a purchase into instalments changes spending perception, repayment timing, and the risk of overlapping commitments.",
+  "style": "myth_vs_fact",
+  "thumb_text": "PAY LATER?",
+  "thumb_highlight": "LATER",
+  "long": {
+    "title": "Buy Now, Pay Later: Why Small Instalments Can Become a Big Problem",
+    "narration": "A jacket costs one hundred and twenty dollars, but the checkout screen displays four payments of thirty, making the decision feel easy. The price has not changed; only the way it is presented has changed, and that difference can influence what a shopper chooses. Buy Now, Pay Later services divide a purchase into scheduled payments, sometimes with no interest when every payment is made on time. That can be useful for a planned purchase, but it does not make the item cheaper or remove the obligation to pay. The first trap is mental: people often judge the thirty-dollar instalment instead of asking whether the full one hundred and twenty fits. At checkout, the smaller number competes with the immediate desire for the product, while future payments feel distant and less demanding. This is a familiar feature of consumer psychology, not proof that every user will overspend or every provider is harmful. The second risk appears when several purchases are split at once, each with its own schedule and payment date. One pair of shoes, a household appliance, and a birthday gift can create separate deductions that arrive across the same month. Individually, each instalment may look manageable; together, they can reduce the money available for rent, food, transport, and other essentials. The calendar becomes important because a person may remember the purchase but forget exactly when the next payment is due. Automatic deductions can make payments convenient, yet they can also catch someone off guard when the account balance is lower than expected. A missed payment may lead to fees, restrictions, collection activity, or other consequences depending on the provider and the country. Terms differ between services and jurisdictions, so never assume that every plan has identical fees, protections, or credit-reporting practices. Read the agreement before confirming: check payment dates, late charges, refund handling, dispute procedures, and what happens if a payment fails. Also understand the return process, because returning an item does not always mean every scheduled payment stops immediately. Keep records of the return and confirmation, and contact the provider if the payment schedule does not update as expected. If this explanation is useful, consider liking the video and subscribing for clear, practical lessons about everyday money. Another common mistake is treating available instalment capacity as extra income, when it is simply another way to commit future money. Imagine receiving pay on Friday, with rent due Monday and three instalments scheduled on Tuesday, Thursday, and the following week. The balance may look healthy today, but much of it already has a destination, even if the money has not left the account. A simple payment calendar can reveal these commitments before they collide with bills or ordinary spending. Write down each remaining balance, the amount due, the date, and the account from which the payment will be taken. Then total all upcoming instalments and compare that figure with money left after essentials, not with the account balance alone. If the numbers are tight, pause new instalment purchases until existing commitments have been cleared. That is not a judgement about the product; it is a way to stop a temporary payment choice becoming a lasting budget problem. Before choosing instalments, ask the same question you would ask for any purchase: would I buy this at its full price today? If the answer is no, the payment schedule may be making the purchase feel affordable without changing the underlying decision. For essential items, compare the instalment plan with other available options, including saving first, buying a lower-cost version, or delaying the purchase. Do not use one payment service to cover another, and avoid borrowing simply to keep a chain of instalments moving. Check your bank account regularly and set reminders, even when payments are automatic, so that upcoming deductions do not become surprises. The healthiest use of instalments begins with a purchase already judged affordable, not with a payment offer that creates the desire. The central lesson is simple: four small payments are still one full-price purchase, plus the responsibility to meet every due date. Leave a comment: have instalments helped you manage a planned purchase, or made it easier to buy more than intended? Next time, we will look at bank fees and overdrafts, and how ordinary account activity can quietly become expensive.",
+    "description": "Buy Now, Pay Later: Why Small Instalments Can Become a Big Problem is easier to understand when the costs and decisions are separated instead of viewed as one confusing total. This video follows a familiar household situation and explains the factors that can change the outcome, the details worth checking, and the practical questions to ask before spending or committing money.\n\nThe aim is to make an everyday financial decision clearer without assuming that rules, prices, or services are identical in every country. Use the examples as a framework, then check the terms and local requirements that apply where you live.",
+    "tags": [
+      "buy now pay later",
+      "BNPL",
+      "instalment payments",
+      "consumer credit",
+      "spending habits",
+      "payment plans",
+      "personal finance"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "A jacket costs one hundred and twenty dollars, but the checkout screen displays four payments of thirty, making the decision feel easy.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "shopping_bag",
+            "credit_card"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "The price has not changed; only the way it is presented has changed, and that difference can influence what a shopper chooses.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "document"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Buy Now, Pay Later services divide a purchase into scheduled payments, sometimes with no interest when every payment is made on time.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "phone",
+            "credit_card"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "That can be useful for a planned purchase, but it does not make the item cheaper or remove the obligation to pay.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "wallet",
+            "receipt"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "The first trap is mental: people often judge the thirty-dollar instalment instead of asking whether the full one hundred and twenty fits.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "shopping_bag",
+            "phone"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "At checkout, the smaller number competes with the immediate desire for the product, while future payments feel distant and less demanding.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "clock",
+            "document"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "This is a familiar feature of consumer psychology, not proof that every user will overspend or every provider is harmful.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "bill",
+            "wallet"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "The second risk appears when several purchases are split at once, each with its own schedule and payment date.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "phone",
+            "document"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "One pair of shoes, a household appliance, and a birthday gift can create separate deductions that arrive across the same month.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "shopping_bag",
+            "credit_card"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Individually, each instalment may look manageable; together, they can reduce the money available for rent, food, transport, and other essentials.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "document"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "The calendar becomes important because a person may remember the purchase but forget exactly when the next payment is due.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "phone",
+            "credit_card"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Automatic deductions can make payments convenient, yet they can also catch someone off guard when the account balance is lower than expected.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "wallet",
+            "receipt"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "A missed payment may lead to fees, restrictions, collection activity, or other consequences depending on the provider and the country.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "shopping_bag",
+            "phone"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Terms differ between services and jurisdictions, so never assume that every plan has identical fees, protections, or credit-reporting practices.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "clock",
+            "document"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Read the agreement before confirming: check payment dates, late charges, refund handling, dispute procedures, and what happens if a payment fails.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "bill",
+            "wallet"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Also understand the return process, because returning an item does not always mean every scheduled payment stops immediately.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "phone",
+            "document"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "Keep records of the return and confirmation, and contact the provider if the payment schedule does not update as expected.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "shopping_bag",
+            "credit_card"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "If this explanation is useful, consider liking the video and subscribing for clear, practical lessons about everyday money.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "document"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Another common mistake is treating available instalment capacity as extra income, when it is simply another way to commit future money.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "phone",
+            "credit_card"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Imagine receiving pay on Friday, with rent due Monday and three instalments scheduled on Tuesday, Thursday, and the following week.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "wallet",
+            "receipt"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "The balance may look healthy today, but much of it already has a destination, even if the money has not left the account.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "shopping_bag",
+            "phone"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "A simple payment calendar can reveal these commitments before they collide with bills or ordinary spending.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "clock",
+            "document"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Write down each remaining balance, the amount due, the date, and the account from which the payment will be taken.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "bill",
+            "wallet"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Then total all upcoming instalments and compare that figure with money left after essentials, not with the account balance alone.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "phone",
+            "document"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "If the numbers are tight, pause new instalment purchases until existing commitments have been cleared.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "shopping_bag",
+            "credit_card"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "That is not a judgement about the product; it is a way to stop a temporary payment choice becoming a lasting budget problem.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "document"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Before choosing instalments, ask the same question you would ask for any purchase: would I buy this at its full price today?",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "phone",
+            "credit_card"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "If the answer is no, the payment schedule may be making the purchase feel affordable without changing the underlying decision.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "wallet",
+            "receipt"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "For essential items, compare the instalment plan with other available options, including saving first, buying a lower-cost version, or delaying the purchase.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "shopping_bag",
+            "phone"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Do not use one payment service to cover another, and avoid borrowing simply to keep a chain of instalments moving.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar and planning a payment",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "clock",
+            "document"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "Check your bank account regularly and set reminders, even when payments are automatic, so that upcoming deductions do not become surprises.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "studying the bill with a concerned expression",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "bill",
+            "wallet"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "The healthiest use of instalments begins with a purchase already judged affordable, not with a payment offer that creates the desire.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two costs at a desk",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "phone",
+            "document"
+          ],
+          "metaphor": "awareness"
+        }
+      },
+      {
+        "narration": "The central lesson is simple: four small payments are still one full-price purchase, plus the responsibility to meet every due date.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone beside a household object",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "shopping_bag",
+            "credit_card"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Leave a comment: have instalments helped you manage a planned purchase, or made it easier to buy more than intended?",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "placing coins beside a wallet",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "document"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Next time, we will look at bank fees and overdrafts, and how ordinary account activity can quietly become expensive.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a document carefully",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "phone",
+            "credit_card"
+          ],
+          "metaphor": "planning"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "standing beside a large clear symbol of the topic with one relevant object",
+      "expression": "shocked",
+      "background": "plain",
+      "objects": [
+        "shopping_bag",
+        "credit_card"
+      ]
+    }
+  },
+  "short": {
+    "title": "Four Small Payments Are Still One Purchase",
+    "narration": "A jacket costs one hundred and twenty dollars. The checkout offers four payments of thirty, and suddenly it feels cheaper. But the price has not fallen. The payment has only been divided into smaller pieces. Now imagine adding shoes, a household item, and a gift. Each creates another future payment date. Together, those deductions can compete with rent, groceries, transport, and other essentials. Before confirming, list every instalment, its due date, and the remaining balance. Check late fees, refund rules, and payment-failure terms because providers and countries differ. If you would not buy the item at its full price, pause before accepting the instalment offer. Watch the full Buy Now, Pay Later explanation on my channel, and follow for more practical money lessons.",
+    "description": "A quick, practical explanation of how splitting a purchase into instalments changes spending perception, repayment timing, and the risk of overlapping commitments. with a familiar everyday example. This Short highlights one useful idea, but the full discussion includes the context, trade-offs, and practical checks that matter before making a money decision. Watch the related long-form video on the Money Explained channel for the complete breakdown.",
+    "tags": [
+      "buy now pay later",
+      "BNPL",
+      "instalments",
+      "spending tips",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "A jacket costs one hundred and twenty dollars. The checkout offers four payments of thirty, and suddenly it feels cheaper.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at the key cost",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "shopping_bag",
+            "credit_card"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "But the price has not fallen. The payment has only been divided into smaller pieces.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a phone",
+          "expression": "confused",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "document"
+          ],
+          "metaphor": "hidden_cost"
+        }
+      },
+      {
+        "narration": "Now imagine adding shoes, a household item, and a gift. Each creates another future payment date.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing two amounts",
+          "expression": "neutral",
+          "background": "plain",
+          "objects": [
+            "phone",
+            "credit_card"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Together, those deductions can compete with rent, groceries, transport, and other essentials.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "pausing before a decision",
+          "expression": "shocked",
+          "background": "store",
+          "objects": [
+            "wallet",
+            "receipt"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "Before confirming, list every instalment, its due date, and the remaining balance.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "placing a coin in a piggy bank",
+          "expression": "happy",
+          "background": "office",
+          "objects": [
+            "shopping_bag",
+            "phone"
+          ],
+          "metaphor": "budget_pressure"
+        }
+      },
+      {
+        "narration": "Check late fees, refund rules, and payment-failure terms because providers and countries differ.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "reading a bill",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "clock",
+            "document"
+          ],
+          "metaphor": "future_commitment"
+        }
+      },
+      {
+        "narration": "If you would not buy the item at its full price, pause before accepting the instalment offer.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "looking at a calendar",
+          "expression": "worried",
+          "background": "bank",
+          "objects": [
+            "bill",
+            "wallet"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Watch the full Buy Now, Pay Later explanation on my channel, and follow for more practical money lessons.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "explaining a simple chart",
+          "expression": "happy",
+          "background": "white",
+          "objects": [
+            "phone",
+            "document"
+          ],
+          "metaphor": "awareness"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "showing the central money problem with a clear symbolic object",
+      "expression": "worried",
+      "background": "plain",
+      "objects": [
+        "calculator",
+        "document"
+      ]
+    }
+  }
+}
