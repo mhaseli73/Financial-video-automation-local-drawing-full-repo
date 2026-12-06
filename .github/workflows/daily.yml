@@ -54,7 +54,7 @@ jobs:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           # Optional: private (default), unlisted, or public.
-          # YT_PRIVACY_STATUS: private
+          # YT_PRIVACY_STATUS: public
 
       - name: Commit package usage and history
         if: success()
