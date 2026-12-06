@@ -10,6 +10,7 @@ from googleapiclient.http import MediaFileUpload
 from common import load_json, save_json
 
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+# FINANCE DISCLAIMER
 DISCLAIMER = ("Disclaimer: This video is for educational purposes only and is not "
               "financial, investment, tax or legal advice.")
 STATE_FILE = Path("output/uploaded.json")
@@ -161,14 +162,19 @@ def main():
         if not hashtags:
             hashtags = "#finance #money #explained"
             
-        # 2. Put HASHTAGS at the TOP so YouTube doesn't slice them
+        # 2. Get AI description and CUT IT at 4000 chars to protect the disclaimer
+        ai_desc = script.get("description") or f"In this video, we explore {angle}."
+        if len(ai_desc) > 4000:
+            ai_desc = ai_desc[:4000].rsplit(" ", 1)[0] + "..."
+
+        # 3. Put HASHTAGS at the TOP, safe description in middle, DISCLAIMER at bottom
         description = (
             f"{hashtags}\n\n"
-            + (script.get("description") or f"In this video, we explore {angle}.")
+            + ai_desc
             + f"\n\n{DISCLAIMER}"
         )
         
-        # 3. Combine AI tags with Finance base tags for backend SEO
+        # 4. Combine AI tags with Finance base tags for backend SEO
         tags = ai_tags + ["finance", "money", "explained", "personal finance"]
         
         state["long"] = upload_video(youtube, str(long_video), title, description, tags,
@@ -187,16 +193,21 @@ def main():
         if not hashtags:
             hashtags = "#shorts #finance #money"
             
-        # 2. Put HASHTAGS at the TOP
+        # 2. Get AI description and CUT IT at 4000 chars
+        ai_desc = script.get("description") or f"A quick lesson on {topic}. {angle}"
+        if len(ai_desc) > 4000:
+            ai_desc = ai_desc[:4000].rsplit(" ", 1)[0] + "..."
+
+        # 3. Put HASHTAGS at the TOP, safe description in middle
         description = (
             f"#shorts {hashtags}\n\n"
-            + (script.get("description") or f"A quick lesson on {topic}. {angle}")
+            + ai_desc
         )
         if state.get("long"):
             description += f"\n\nFull video: https://youtu.be/{state['long']}"
         description += f"\n\n{DISCLAIMER}"
         
-        # 3. Combine AI tags with Finance base tags
+        # 4. Combine AI tags with Finance base tags
         tags = ai_tags + ["shorts", "finance", "money"]
         
         state["short"] = upload_video(youtube, str(short_video), title, description, tags,
