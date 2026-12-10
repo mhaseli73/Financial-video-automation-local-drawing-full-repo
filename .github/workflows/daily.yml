@@ -3,7 +3,7 @@ name: Money Explained Prepared Video Pipeline
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 9 * * *" # 09:00 UTC = 12:30 Iran time
+    - cron: "17 9 * * *" # 09:17 UTC = 12:47 Iran time
 
 permissions:
   contents: write
