@@ -1,0 +1,692 @@
+{
+  "id": "finance_008",
+  "enabled": true,
+  "title": "Your Rent Is Going Up: What Can You Actually Do?",
+  "theme": "Household finances",
+  "topic_angle": "How to understand a rent increase, prepare a calm negotiation, compare the true cost of moving, and protect housing affordability without assuming one country’s rental laws.",
+  "style": "problem_solution",
+  "thumb_text": "RENT JUMP",
+  "thumb_highlight": "JUMP",
+  "long": {
+    "title": "Your Rent Is Going Up: What Can You Actually Do?",
+    "narration": "The email arrives on Tuesday: your monthly rent will rise by 120 units of your currency, starting in three months. You read it twice, then look around your home and wonder whether staying has suddenly become unaffordable. For many households, rent is the largest regular expense, so even a modest increase can change the entire monthly budget. But the first useful step is not panic, and it is not immediately searching for another apartment. It is understanding exactly what is changing, when it begins, and which parts of the notice need checking. Start by comparing the proposed amount with your current rent, using the same payment period and currency. A rise of 120 each month means 1,440 more over a full year, before any other housing costs change. That annual figure makes the decision easier to see than a single monthly number on a screen. Next, read the agreement and the notice carefully, including dates, service charges, included utilities, and any stated conditions. Rent rules differ between countries and sometimes between regions, so never assume a rule from another place applies. Check an official housing authority, tenants’ organisation, or qualified local adviser for the rules where the property is located. You are looking for practical answers: how much notice is required, whether increases are limited, and how disputes are handled. Keep the notice, agreement, payment records, and relevant messages together so the details are easy to verify. Now compare the new rent with similar homes nearby, but compare like with like rather than headline prices. Consider location, size, condition, transport access, heating costs, and whether the advertised price excludes additional charges. A cheaper apartment farther away may cost more once commuting, parking, childcare arrangements, or extra energy use are included. Make a realistic moving estimate before deciding that leaving is automatically the cheaper option. If you are finding this useful, consider liking the video and subscribing for more practical explanations of everyday money decisions. Include a deposit, moving transport, possible overlap between leases, connection fees, and time away from work. If the numbers suggest staying could work, prepare a respectful conversation with the landlord or property manager. Explain your payment history, the increase’s effect on your budget, and the local alternatives you have researched. You might ask whether the increase can be smaller, delayed, phased in, or exchanged for a longer predictable agreement. No particular outcome is guaranteed, but a specific request is easier to discuss than a general complaint. Before agreeing, calculate the revised housing share of your take-home income and check what remains for essentials. Include utilities, internet, transport, food, insurance, debt payments, and a realistic allowance for irregular expenses. If the budget only works when nothing unexpected happens, the new rent may be more fragile than it first appears. Look for adjustments that do not simply move the problem elsewhere, such as taking on costly debt to cover rent. If the increase seems unlawful or you feel pressured, seek local tenant support before signing a change or leaving. Keep communication factual and written, and note any agreed amount, start date, and conditions for future reference. The best decision is not always staying or moving; it is choosing with the full cost and your rights in view. A rent increase is stressful, but a clear comparison can turn one frightening email into several manageable questions. A short review of the details can make the next decision calmer, clearer, and less expensive. If you have faced a rent increase, leave a comment about what helped you decide whether to stay or move. And stick around: next time we are looking at The Mobile Phone Plan You Barely Use.",
+    "description": "A rent increase can make an otherwise manageable household budget feel suddenly uncertain. But the amount in the notice is only the beginning of the decision. This video walks through how to calculate the annual impact, check the rental notice and local rules, compare similar homes, and estimate the real cost of moving. It also explains how to prepare a calm, specific conversation with a landlord or property manager, including possible requests for a smaller increase, a later start date, or a phased change.\n\nRental protections and procedures differ across countries and regions, so this is a decision-making framework rather than a statement of legal rights in any particular location. The practical lesson is to compare the complete costs, preserve your records, and seek reliable local tenant guidance when something seems unclear. A better housing decision starts with facts, not panic. It also encourages viewers to distinguish a negotiable conversation from a legal entitlement, and to use local, authoritative information before making a housing decision.",
+    "tags": [
+      "rent increase",
+      "tenant budgeting",
+      "housing costs",
+      "moving costs",
+      "rent negotiation",
+      "household budget"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "The email arrives on Tuesday: your monthly rent will rise by 120 units of your currency, starting in three months.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a bill",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "You read it twice, then look around your home and wonder whether staying has suddenly become unaffordable.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking worried at a phone",
+          "expression": "confused",
+          "background": "office",
+          "objects": [
+            "document",
+            "wallet"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "For many households, rent is the largest regular expense, so even a modest increase can change the entire monthly budget.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing a document",
+          "expression": "neutral",
+          "background": "street",
+          "objects": [
+            "calculator",
+            "phone"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "But the first useful step is not panic, and it is not immediately searching for another apartment.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "wallet",
+            "house"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "It is understanding exactly what is changing, when it begins, and which parts of the notice need checking.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a wallet",
+          "expression": "shocked",
+          "background": "home",
+          "objects": [
+            "phone",
+            "document"
+          ],
+          "metaphor": "value"
+        }
+      },
+      {
+        "narration": "Start by comparing the proposed amount with your current rent, using the same payment period and currency.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "object_only",
+          "action": "reviewing a receipt",
+          "expression": "neutral",
+          "background": "office",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "clarity"
+        }
+      },
+      {
+        "narration": "A rise of 120 each month means 1,440 more over a full year, before any other housing costs change.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at a chart",
+          "expression": "worried",
+          "background": "street",
+          "objects": [
+            "document",
+            "wallet"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "That annual figure makes the decision easier to see than a single monthly number on a screen.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "sitting at a desk",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "phone"
+          ],
+          "metaphor": "control"
+        }
+      },
+      {
+        "narration": "Next, read the agreement and the notice carefully, including dates, service charges, included utilities, and any stated conditions.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a bill",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "wallet",
+            "house"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Rent rules differ between countries and sometimes between regions, so never assume a rule from another place applies.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking worried at a phone",
+          "expression": "confused",
+          "background": "office",
+          "objects": [
+            "phone",
+            "document"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Check an official housing authority, tenants’ organisation, or qualified local adviser for the rules where the property is located.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing a document",
+          "expression": "neutral",
+          "background": "street",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "You are looking for practical answers: how much notice is required, whether increases are limited, and how disputes are handled.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "object_only",
+          "action": "using a calculator",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "document",
+            "wallet"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Keep the notice, agreement, payment records, and relevant messages together so the details are easy to verify.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a wallet",
+          "expression": "shocked",
+          "background": "home",
+          "objects": [
+            "calculator",
+            "phone"
+          ],
+          "metaphor": "value"
+        }
+      },
+      {
+        "narration": "Now compare the new rent with similar homes nearby, but compare like with like rather than headline prices.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a receipt",
+          "expression": "neutral",
+          "background": "office",
+          "objects": [
+            "wallet",
+            "house"
+          ],
+          "metaphor": "clarity"
+        }
+      },
+      {
+        "narration": "Consider location, size, condition, transport access, heating costs, and whether the advertised price excludes additional charges.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at a chart",
+          "expression": "worried",
+          "background": "street",
+          "objects": [
+            "phone",
+            "document"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "A cheaper apartment farther away may cost more once commuting, parking, childcare arrangements, or extra energy use are included.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "sitting at a desk",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "control"
+        }
+      },
+      {
+        "narration": "Make a realistic moving estimate before deciding that leaving is automatically the cheaper option.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a bill",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "document",
+            "wallet"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "If you are finding this useful, consider liking the video and subscribing for more practical explanations of everyday money decisions.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "object_only",
+          "action": "looking worried at a phone",
+          "expression": "confused",
+          "background": "office",
+          "objects": [
+            "calculator",
+            "phone"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Include a deposit, moving transport, possible overlap between leases, connection fees, and time away from work.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing a document",
+          "expression": "neutral",
+          "background": "street",
+          "objects": [
+            "wallet",
+            "house"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "If the numbers suggest staying could work, prepare a respectful conversation with the landlord or property manager.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "phone",
+            "document"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Explain your payment history, the increase’s effect on your budget, and the local alternatives you have researched.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a wallet",
+          "expression": "shocked",
+          "background": "home",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "value"
+        }
+      },
+      {
+        "narration": "You might ask whether the increase can be smaller, delayed, phased in, or exchanged for a longer predictable agreement.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a receipt",
+          "expression": "neutral",
+          "background": "office",
+          "objects": [
+            "document",
+            "wallet"
+          ],
+          "metaphor": "clarity"
+        }
+      },
+      {
+        "narration": "No particular outcome is guaranteed, but a specific request is easier to discuss than a general complaint.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at a chart",
+          "expression": "worried",
+          "background": "street",
+          "objects": [
+            "calculator",
+            "phone"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "Before agreeing, calculate the revised housing share of your take-home income and check what remains for essentials.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "object_only",
+          "action": "sitting at a desk",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "wallet",
+            "house"
+          ],
+          "metaphor": "control"
+        }
+      },
+      {
+        "narration": "Include utilities, internet, transport, food, insurance, debt payments, and a realistic allowance for irregular expenses.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a bill",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "phone",
+            "document"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "If the budget only works when nothing unexpected happens, the new rent may be more fragile than it first appears.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking worried at a phone",
+          "expression": "confused",
+          "background": "office",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "cost"
+        }
+      },
+      {
+        "narration": "Look for adjustments that do not simply move the problem elsewhere, such as taking on costly debt to cover rent.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing a document",
+          "expression": "neutral",
+          "background": "street",
+          "objects": [
+            "document",
+            "wallet"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "If the increase seems unlawful or you feel pressured, seek local tenant support before signing a change or leaving.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "phone"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Keep communication factual and written, and note any agreed amount, start date, and conditions for future reference.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a wallet",
+          "expression": "shocked",
+          "background": "home",
+          "objects": [
+            "wallet",
+            "house"
+          ],
+          "metaphor": "value"
+        }
+      },
+      {
+        "narration": "The best decision is not always staying or moving; it is choosing with the full cost and your rights in view.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "object_only",
+          "action": "reviewing a receipt",
+          "expression": "neutral",
+          "background": "office",
+          "objects": [
+            "phone",
+            "document"
+          ],
+          "metaphor": "clarity"
+        }
+      },
+      {
+        "narration": "A rent increase is stressful, but a clear comparison can turn one frightening email into several manageable questions.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "pointing at a chart",
+          "expression": "worried",
+          "background": "street",
+          "objects": [
+            "house",
+            "calculator"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "A short review of the details can make the next decision calmer, clearer, and less expensive.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "sitting at a desk",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "document",
+            "wallet"
+          ],
+          "metaphor": "control"
+        }
+      },
+      {
+        "narration": "If you have faced a rent increase, leave a comment about what helped you decide whether to stay or move.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a bill",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "calculator",
+            "phone"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "And stick around: next time we are looking at The Mobile Phone Plan You Barely Use.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "looking worried at a phone",
+          "expression": "confused",
+          "background": "office",
+          "objects": [
+            "wallet",
+            "house"
+          ],
+          "metaphor": "cost"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "checking a bill",
+      "expression": "worried",
+      "background": "plain",
+      "objects": [
+        "house",
+        "document"
+      ]
+    }
+  },
+  "short": {
+    "title": "A Rent Increase? Do These Three Checks First",
+    "narration": "A rent increase lands in your inbox: 120 more every month. Before searching for a new home, pause. First, calculate the annual change. That monthly increase becomes 1,440 over a year. Second, check your local rental rules and the notice carefully. Housing laws differ by country and region. Third, compare the full cost of staying with the full cost of moving. A cheaper home can mean extra transport, deposits, moving costs, and overlapping rent. If staying may work, prepare a specific, respectful request and keep the discussion in writing. A quick check now can prevent a small, repeated cost from becoming a bigger problem later. For the complete decision-making guide, watch the long video on this channel. Follow for more practical money lessons.",
+    "description": "A rent increase does not automatically mean moving is the cheapest answer. Learn three checks that help you compare the annual increase, local rules, and the full cost of changing homes. Watch the full explanation on the channel.",
+    "tags": [
+      "money tips",
+      "household finances",
+      "personal finance",
+      "everyday money",
+      "financial habits",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "A rent increase lands in your inbox: 120 more every month. Before searching for a new home, pause.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "stickman",
+          "action": "comparing a document",
+          "expression": "confused",
+          "background": "office",
+          "objects": [
+            "house",
+            "document"
+          ],
+          "metaphor": "comparison"
+        }
+      },
+      {
+        "narration": "First, calculate the annual change. That monthly increase becomes 1,440 over a year.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "stickman",
+          "action": "using a calculator",
+          "expression": "neutral",
+          "background": "street",
+          "objects": [
+            "document",
+            "calculator"
+          ],
+          "metaphor": "planning"
+        }
+      },
+      {
+        "narration": "Second, check your local rental rules and the notice carefully. Housing laws differ by country and region.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "holding a wallet",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "calculator",
+            "wallet"
+          ],
+          "metaphor": "value"
+        }
+      },
+      {
+        "narration": "Third, compare the full cost of staying with the full cost of moving.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "stickman",
+          "action": "reviewing a receipt",
+          "expression": "shocked",
+          "background": "home",
+          "objects": [
+            "wallet",
+            "phone"
+          ],
+          "metaphor": "clarity"
+        }
+      },
+      {
+        "narration": "A cheaper home can mean extra transport, deposits, moving costs, and overlapping rent.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "object_only",
+          "action": "pointing at a chart",
+          "expression": "neutral",
+          "background": "office",
+          "objects": [
+            "phone",
+            "house"
+          ],
+          "metaphor": "trade_off"
+        }
+      },
+      {
+        "narration": "If staying may work, prepare a specific, respectful request and keep the discussion in writing. A quick check now can prevent a small, repeated cost from becoming a bigger problem later.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "stickman",
+          "action": "sitting at a desk",
+          "expression": "worried",
+          "background": "street",
+          "objects": [
+            "house",
+            "document"
+          ],
+          "metaphor": "control"
+        }
+      },
+      {
+        "narration": "For the complete decision-making guide, watch the long video on this channel.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "stickman",
+          "action": "checking a bill",
+          "expression": "happy",
+          "background": "desk",
+          "objects": [
+            "document",
+            "calculator"
+          ],
+          "metaphor": "choice"
+        }
+      },
+      {
+        "narration": "Follow for more practical money lessons.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "stickman",
+          "action": "looking worried at a phone",
+          "expression": "worried",
+          "background": "home",
+          "objects": [
+            "calculator",
+            "wallet"
+          ],
+          "metaphor": "cost"
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "stickman",
+      "action": "using a calculator",
+      "expression": "shocked",
+      "background": "plain",
+      "objects": [
+        "house",
+        "document"
+      ]
+    }
+  }
+}
