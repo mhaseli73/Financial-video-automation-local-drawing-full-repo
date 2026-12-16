@@ -1,9 +1,12 @@
-"""Generate scene illustrations via Cloudflare Workers AI (FLUX.1 Schnell).
+"""Generate survival scene illustrations via Cloudflare Workers AI (FLUX.1 Schnell).
 
 Reads output/scene_plans/*.json (created by library_runner), calls Cloudflare's
 FLUX.1 Schnell endpoint for each scene, and saves JPEGs at the exact sizes the
 video renderer expects. Images already on disk are skipped (cached) unless
-FORCE_REGENERATE=1 is set, so retries don't waste Neurons.
+FORCE_REGENERATE=1 is set.
+
+Style: Cinematic, photorealistic, non-violent wilderness documentary photography.
+No cartoons. No close-ups. Both male and female survivors. No blood or gore.
 """
 import base64
 import os
@@ -25,16 +28,19 @@ ENDPOINT = (
 )
 FORCE = os.getenv("FORCE_REGENERATE", "0") == "1"
 
-# Consistent style = consistent look across all 30 packages. Do not change lightly.
+# Survival Channel Style: Cinematic, realistic, non-violent, environmental shots.
 STYLE_PREFIX = (
-    "Flat 2D vector illustration, clean modern cartoon style, "
-    "solid colors, minimal shading, high contrast, "
-    "finance education channel illustration, friendly and professional, "
+    "Cinematic documentary photography, ultra-realistic, "
+    "medium-wide environmental shot, showing the subject and surrounding terrain, "
+    "natural dramatic outdoor lighting, 35mm lens, "
+    "tense, authentic, raw and realistic, "
 )
 STYLE_SUFFIX = (
-    ", simple composition, clear focal point, "
+    ", clear environmental focal point, "
     "absolutely no text, no letters, no numbers, no words, "
-    "no signature, no watermark, no logo"
+    "no signature, no watermark, no logo, "
+    "no blood, no wounds, no injuries, no gore, no violence, "
+    "no weapons, no physical contact between human and animal"
 )
 
 
@@ -47,32 +53,50 @@ def _as_list(value):
 
 
 def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
-    """Convert a scene's visual dict into a natural-language image prompt."""
-    character = str(visual.get("character", "stickman")).lower()
+    """Convert a scene's visual dict into a cinematic survival image prompt."""
+    character = str(visual.get("character", "survivor_man")).lower()
     action = str(visual.get("action", "")).strip()
-    expression = str(visual.get("expression", "neutral")).strip()
-    background = str(visual.get("background", "plain")).strip()
+    expression = str(visual.get("expression", "alert")).strip()
+    background = str(visual.get("background", "forest")).strip()
     objects = _as_list(visual.get("objects"))
 
     parts = [STYLE_PREFIX]
 
     if for_thumbnail:
         parts.append(
-            "Wide cinematic composition. Main character positioned on the RIGHT third "
-            "of the frame, filling roughly 45% of the frame height. "
-            "The LEFT two-thirds is mostly open, uncluttered background. "
-            "Bold, dramatic, exaggerated expression. High color contrast. "
+            "Wide cinematic composition. Main subject positioned on the RIGHT third "
+            "of the frame, medium-wide shot showing the person and surrounding environment "
+            "at a safe distance, filling roughly 45% of the frame height. "
+            "The LEFT two-thirds is mostly open, uncluttered background for text overlay. "
+            "Tense, focused expression. Dramatic natural lighting. "
+            "Non-violent, no blood, no injuries, no close-up. "
         )
 
     if character in ("none", "object_only", "no_character"):
         if action:
-            parts.append(f"Still-life composition: {action}. ")
+            parts.append(f"Environmental still-life composition: {action}. ")
         if objects:
             parts.append(f"Showing {', '.join(objects)}. ")
     else:
-        subject = action or "standing"
-        parts.append(f"A simple stylized human character {subject}. ")
-        parts.append(f"The character has a {expression} expression. ")
+        subject = action or "standing in the environment"
+        if character == "survivor_man":
+            parts.append(
+                f"A photorealistic adult man hiker in an olive-green outdoor jacket, "
+                f"dark backpack, and grey beanie {subject}. "
+            )
+        elif character == "survivor_woman":
+            parts.append(
+                f"A photorealistic adult woman hiker in a rust-orange rain jacket, "
+                f"black backpack, and dark ponytail {subject}. "
+            )
+        else:
+            parts.append(f"A photorealistic adult hiker {subject}. ")
+
+        parts.append(
+            f"The person is uninjured, alert, and has a {expression} expression. "
+            "Medium-wide environmental shot with full or upper body visible in the terrain, "
+            "not a close-up. "
+        )
         if objects:
             parts.append(f"Including {', '.join(objects)}. ")
 
@@ -84,15 +108,14 @@ def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
 def generate_image(prompt: str) -> bytes:
     """POST to Cloudflare and return raw image bytes.
 
-    Cloudflare's flux-1-schnell does NOT accept width/height — only prompt and
-    steps (max 8). Sending width/height causes HTTP 400. The model returns a
-    default-size image (usually 1024x1024) which we resize locally.
+    Handles 429 rate limiting and specific Error 4006 (Daily Quota Exhausted).
+    Cloudflare flux-1-schnell accepts only prompt and steps (max 8).
     """
-    # Note: steps is optional (max 8). 4 is the documented default.
     payload = {"prompt": prompt, "steps": 4}
     headers = {"Authorization": f"Bearer {CF_API_TOKEN}"}
 
-    for attempt in range(1, 5):
+    max_attempts = 5
+    for attempt in range(1, max_attempts + 1):
         try:
             r = requests.post(ENDPOINT, headers=headers, json=payload, timeout=90)
 
@@ -104,30 +127,36 @@ def generate_image(prompt: str) -> bytes:
                 b64 = result.get("image") if isinstance(result, dict) else None
                 if not b64:
                     raise RuntimeError(f"No image in response: {str(data)[:300]}")
+                time.sleep(2)  # Prevent rapid-fire blocks
                 return base64.b64decode(b64)
 
             if r.status_code == 429:
-                wait = 15 * attempt
-                print(f"  Rate limited (429). Waiting {wait}s before retry {attempt}/4...")
+                try:
+                    error_code = r.json().get("errors", [{}])[0].get("code")
+                    if error_code == 4006:
+                        raise RuntimeError(
+                            "Cloudflare Daily Quota Exhausted (Error 4006). "
+                            "Wait for the quota to reset at 00:00 UTC (03:30 Iran time)."
+                        )
+                except (ValueError, IndexError, KeyError):
+                    pass
+
+                wait = 30 * attempt
+                print(f"  Rate limited (429). Waiting {wait}s before retry {attempt}/{max_attempts}...")
                 time.sleep(wait)
                 continue
 
             raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]}")
 
         except (requests.RequestException, RuntimeError) as error:
-            print(f"  Attempt {attempt}/4 failed: {error}")
-            if attempt == 4:
-                raise
-            time.sleep(5 * attempt)
+            print(f"  Attempt {attempt}/{max_attempts} failed: {error}")
+            if attempt == max_attempts:
+                raise RuntimeError(f"Failed to generate image after {max_attempts} attempts.")
+            time.sleep(10 * attempt)
 
 
 def save_jpeg(raw: bytes, path: Path, target_size: tuple[int, int]) -> None:
-    """Decode, crop to the target aspect ratio, resize with LANCZOS, save as JPEG.
-
-    The model returns a default square-ish image. We center-crop to the
-    requested aspect ratio first, then resize to the exact video dimensions.
-    This guarantees the output can never be 'bigger than the frame'.
-    """
+    """Decode, crop to target aspect ratio, resize with LANCZOS, save as JPEG."""
     img = Image.open(BytesIO(raw)).convert("RGB")
     target_w, target_h = target_size
     target_ratio = target_w / target_h
@@ -135,14 +164,11 @@ def save_jpeg(raw: bytes, path: Path, target_size: tuple[int, int]) -> None:
     src_ratio = src_w / src_h
 
     if abs(src_ratio - target_ratio) > 0.01:
-        # Center-crop to the target aspect ratio before resizing.
         if src_ratio > target_ratio:
-            # Source is wider — crop left/right
             new_w = int(src_h * target_ratio)
             left = (src_w - new_w) // 2
             img = img.crop((left, 0, left + new_w, src_h))
         else:
-            # Source is taller — crop top/bottom
             new_h = int(src_w / target_ratio)
             top = (src_h - new_h) // 2
             img = img.crop((0, top, src_w, top + new_h))
@@ -184,8 +210,7 @@ def main():
         is_short = video_type == "short"
         final_size = (1080, 1920) if is_short else (1920, 1080)
 
-        scenes = data.get("scenes", [])
-        for scene in scenes:
+        for scene in data.get("scenes", []):
             path = images_dir / f"{video_type}_scene_{scene['scene_id']}.jpg"
             assets.append(str(path))
 
@@ -201,7 +226,6 @@ def main():
             print(f"    -> {path.name}")
             generated += 1
 
-        # Thumbnail art — same fixed-size approach.
         thumb_path = images_dir / f"{video_type}_thumb_art.jpg"
         assets.append(str(thumb_path))
         if _already_ok(thumb_path):
