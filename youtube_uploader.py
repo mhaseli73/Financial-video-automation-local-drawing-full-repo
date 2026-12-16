@@ -10,9 +10,13 @@ from googleapiclient.http import MediaFileUpload
 from common import load_json, save_json
 
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
-# FINANCE DISCLAIMER
-DISCLAIMER = ("Disclaimer: This video is for educational purposes only and is not "
-              "financial, investment, tax or legal advice.")
+
+# SURVIVAL CHANNEL DISCLAIMER (non-violent, safety-focused, educational only)
+DISCLAIMER = (
+    "Disclaimer: This video is for educational and informational purposes only. "
+    "It is not a substitute for professional survival training, medical advice, "
+    "or emergency services. Always follow local park, wildlife, and emergency guidance."
+)
 STATE_FILE = Path("output/uploaded.json")
 
 
@@ -154,14 +158,14 @@ def main():
     long_video = output_dir / "long_final_video.mp4"
     if "long" not in state and long_video.exists():
         script = read_script(output_dir, "long")
-        title = script.get("title") or f"{topic} Explained"
-        
+        title = script.get("title") or f"{topic} — What Would You Do?"
+
         # 1. Extract AI tags and create dynamic hashtags
         ai_tags = script.get("tags") or []
         hashtags = " ".join([f"#{t.replace(' ', '').replace('-', '')}" for t in ai_tags[:3]])
         if not hashtags:
-            hashtags = "#finance #money #explained"
-            
+            hashtags = "#survival #wilderness #outdoorsafety"
+
         # 2. Get AI description and CUT IT at 4000 chars to protect the disclaimer
         ai_desc = script.get("description") or f"In this video, we explore {angle}."
         if len(ai_desc) > 4000:
@@ -173,10 +177,15 @@ def main():
             + ai_desc
             + f"\n\n{DISCLAIMER}"
         )
-        
-        # 4. Combine AI tags with Finance base tags for backend SEO
-        tags = ai_tags + ["finance", "money", "explained", "personal finance"]
-        
+
+        # 4. Combine AI tags with Survival base tags for backend SEO
+        tags = ai_tags + [
+            "survival",
+            "wilderness survival",
+            "outdoor safety",
+            "emergency preparedness",
+        ]
+
         state["long"] = upload_video(youtube, str(long_video), title, description, tags,
                                      output_dir / "long_thumbnail.jpg", is_short=False)
         save_json(STATE_FILE, state)
@@ -185,16 +194,16 @@ def main():
     short_video = output_dir / "short_final_video.mp4"
     if "short" not in state and short_video.exists():
         script = read_script(output_dir, "short")
-        title = script.get("title") or "Don't make this money mistake!"
-        
+        title = script.get("title") or "What would you do in this survival moment?"
+
         # 1. Extract AI tags and create dynamic hashtags
         ai_tags = script.get("tags") or []
         hashtags = " ".join([f"#{t.replace(' ', '').replace('-', '')}" for t in ai_tags[:3]])
         if not hashtags:
-            hashtags = "#shorts #finance #money"
-            
+            hashtags = "#shorts #survival"
+
         # 2. Get AI description and CUT IT at 4000 chars
-        ai_desc = script.get("description") or f"A quick lesson on {topic}. {angle}"
+        ai_desc = script.get("description") or f"A quick survival decision on {topic}. {angle}"
         if len(ai_desc) > 4000:
             ai_desc = ai_desc[:4000].rsplit(" ", 1)[0] + "..."
 
@@ -206,10 +215,10 @@ def main():
         if state.get("long"):
             description += f"\n\nFull video: https://youtu.be/{state['long']}"
         description += f"\n\n{DISCLAIMER}"
-        
-        # 4. Combine AI tags with Finance base tags
-        tags = ai_tags + ["shorts", "finance", "money"]
-        
+
+        # 4. Combine AI tags with Survival base tags
+        tags = ai_tags + ["shorts", "survival", "outdoor safety"]
+
         state["short"] = upload_video(youtube, str(short_video), title, description, tags,
                                       output_dir / "short_thumbnail.jpg", is_short=True)
         save_json(STATE_FILE, state)
