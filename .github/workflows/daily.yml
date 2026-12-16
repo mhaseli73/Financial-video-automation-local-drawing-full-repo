@@ -1,4 +1,4 @@
-name: Money Explained Prepared Video Pipeline
+name: Survival Moments Video Pipeline
 
 on:
   workflow_dispatch:
@@ -7,7 +7,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: finance-video-pipeline
+  group: survival-video-pipeline
   cancel-in-progress: false
 
 jobs:
@@ -51,6 +51,7 @@ jobs:
           YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          TTS_VOICE: en-GB-RyanNeural
           YT_PRIVACY_STATUS: public
 
       - name: Commit package usage and history
@@ -63,7 +64,7 @@ jobs:
             echo "No package usage changes"
             exit 0
           fi
-          git commit -m "Record completed finance video package"
+          git commit -m "Record completed survival video package"
           echo "--- Working tree after commit ---"
           git status --short || true
           # --autostash: stash any leftover unstaged changes, rebase, then re-apply.
@@ -74,7 +75,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: finance-video-output
+          name: survival-video-output
           path: output/
           retention-days: 3
           if-no-files-found: warn
