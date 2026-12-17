@@ -63,7 +63,7 @@ def clean_generated_files():
 
 
 def run_pipeline():
-    print("Starting prepared-library Money Explained pipeline (no generative image/text APIs).", flush=True)
+    print("Starting prepared-library Survival Moments pipeline (Cloudflare FLUX illustrations).", flush=True)
     state = load_state()
     if state:
         print(f"Resuming unfinished run. Completed: {state['done']}", flush=True)
