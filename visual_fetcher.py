@@ -6,7 +6,10 @@ video renderer expects. Images already on disk are skipped (cached) unless
 FORCE_REGENERATE=1 is set.
 
 Style: Cinematic, photorealistic, non-violent wilderness documentary photography.
-No cartoons. No close-ups. Both male and female survivors. No blood or gore.
+No cartoons. No close-ups. Both male and female survivors.
+No blood, no gore, no physical contact.
+Emotional and postural coherence is enforced: tense/alarmed/cautious during danger,
+never smiling/laughing/relaxed while a threat is active.
 """
 import base64
 import os
@@ -28,15 +31,22 @@ ENDPOINT = (
 )
 FORCE = os.getenv("FORCE_REGENERATE", "0") == "1"
 
-# Survival Channel Style: Cinematic, realistic, non-violent, environmental shots.
+# Survival Channel Style:
+# Cinematic, realistic, non-violent, environmental shots.
+# Emotional coherence + no smiling in danger.
 STYLE_PREFIX = (
     "Cinematic documentary photography, ultra-realistic, "
-    "medium-wide environmental shot, showing the subject and surrounding terrain, "
+    "medium-wide environmental shot showing the subject and surrounding terrain, "
     "natural dramatic outdoor lighting, 35mm lens, "
     "tense, authentic, raw and realistic, "
+    "strong authentic emotional expression matching the emergency situation, "
+    "urgent or cautious body language, "
 )
 STYLE_SUFFIX = (
     ", clear environmental focal point, "
+    "strong authentic emotional expression matching the danger, "
+    "urgent, cautious, alert or tense body language, "
+    "no smiling, no laughing, no casual relaxed pose during danger, "
     "absolutely no text, no letters, no numbers, no words, "
     "no signature, no watermark, no logo, "
     "no blood, no wounds, no injuries, no gore, no violence, "
@@ -56,7 +66,7 @@ def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
     """Convert a scene's visual dict into a cinematic survival image prompt."""
     character = str(visual.get("character", "survivor_man")).lower()
     action = str(visual.get("action", "")).strip()
-    expression = str(visual.get("expression", "alert")).strip()
+    expression = str(visual.get("expression", "tense")).strip()
     background = str(visual.get("background", "forest")).strip()
     objects = _as_list(visual.get("objects"))
 
@@ -64,12 +74,16 @@ def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
 
     if for_thumbnail:
         parts.append(
-            "Wide cinematic composition. Main subject positioned on the RIGHT third "
-            "of the frame, medium-wide shot showing the person and surrounding environment "
-            "at a safe distance, filling roughly 45% of the frame height. "
-            "The LEFT two-thirds is mostly open, uncluttered background for text overlay. "
-            "Tense, focused expression. Dramatic natural lighting. "
-            "Non-violent, no blood, no injuries, no close-up. "
+            "Thumbnail composition: main person on the RIGHT side of the frame, "
+            "medium shot with face clearly visible and showing an alarmed, tense, "
+            "worried, serious, or cautious expression (NEVER smiling, NEVER laughing, "
+            "NEVER relaxed or casual), "
+            "and the dangerous threat clearly visible and recognizable on the LEFT "
+            "or in the background at a safe non-violent distance. "
+            "Strong visual contrast, dramatic natural lighting, "
+            "uncluttered open area on the left for text overlay. "
+            "No blood, no injuries, no physical contact between human and animal, "
+            "no close-up. "
         )
 
     if character in ("none", "object_only", "no_character"):
@@ -94,8 +108,13 @@ def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
 
         parts.append(
             f"The person is uninjured, alert, and has a {expression} expression. "
-            "Medium-wide environmental shot with full or upper body visible in the terrain, "
-            "not a close-up. "
+            "The person's face and body language clearly show the emotion and tension "
+            "matching the immediate danger in the scene. "
+            "Tense, cautious, serious, focused posture; never smiling, never laughing, "
+            "never relaxed or casual during danger. "
+            "The person is facing or angled appropriately toward the threat. "
+            "Medium-wide environmental shot with full or upper body visible in the "
+            "terrain, not a close-up. "
         )
         if objects:
             parts.append(f"Including {', '.join(objects)}. ")
