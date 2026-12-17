@@ -175,7 +175,7 @@ def main():
     images_dir = output_dir / "images"
 
     plans = load_json(output_dir / "video_plan.json")
-    topic_name = headline(plans[0].get("destination", "Money Explained"), max_chars=60)
+    topic_name = headline(plans[0].get("destination", "Survival Moments"), max_chars=60)
     style_id = plans[0].get("style", "")
     package_id = plans[0].get("package_id", "")
     style = get_style(style_id)
