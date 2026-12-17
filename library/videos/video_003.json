@@ -1,0 +1,510 @@
+{
+  "id": "finance_003",
+  "enabled": true,
+  "title": "You Just Fell Through the Ice: What Would You Do?",
+  "theme": "Wilderness Survival",
+  "topic_angle": "Self-rescue from a frozen lake: breathing, position and escape",
+  "style": "what_if",
+  "thumb_text": "ICE BREAKS. BREATHE",
+  "thumb_highlight": "BREATHE",
+  "long": {
+    "title": "You Just Fell Through the Ice: What Would You Do?",
+    "narration": "Crack. The ice gives way, and you drop into black water so cold that it steals your breath before you can even shout. You gasp. Your breathing races out of control. Above you is grey sky, and around you the edge keeps breaking. Panic tells you to climb straight out, right now, with all your strength. If you do, you may exhaust yourself in seconds. Here is what your body is doing. This is called cold shock, and although it feels endless, the worst of it usually passes. Decision number one. Do not try to escape yet. Keep your head up, hold the ice, and get your breathing under control. Breathe out slowly, as if you are cooling a hot drink. Say it to yourself: breathe first, move second. Cold water safety experts often teach one, ten, one. About one minute to calm your breathing is the first part. Then you may have around ten minutes of useful movement before your arms and legs grow too weak to help you. Hypothermia that makes you lose consciousness usually takes far longer, often around an hour. These numbers vary, but you do have time to think. Decision number two. Turn back toward the way you came. That ice held your weight just a few moments ago. The ice in front of you is unknown. Your footprints point to the best surface you have. Face them. If people are near, shout for help. If you have a whistle, use it. But keep working on your own escape. Decision number three. Do not pull yourself straight up. First stretch your arms forward onto the ice, and let your legs rise behind you. You want to be flat in the water, like a swimmer, not hanging straight down like a weight. Now kick. Kick hard and steadily, and slide your chest onto the ice. Let your legs do the work your arms cannot. If you carry ice picks around your neck, dig them in and pull. They turn a slippery sheet into something you can grip. If you want to be ready before winter walks, like this video and subscribe, and share these steps with someone who loves frozen lakes. The edge breaks again. It happens. Do not treat this as failure. Keep facing the same way, return to flat, and kick again. Each try may bring you to stronger ice. Keep your effort smooth instead of wild, and breathe out as you slide. Your waist clears the edge. Then your knees. The water lets go, and you are lying on the surface. Do not stand up. Standing puts all your weight on two small boots, right beside the weakest place. Roll, or crawl flat, back along your old path. Spread your weight until you are well away from the hole. Only near the shore, where the ice is firmly behind you, should you carefully get up. Now a new clock starts. You are soaked, the wind is sharp, and your body is still losing heat. Call your emergency number. Get to a car or cabin, out of the wind, and do not wait to feel worse. Remove wet clothes and wrap up in dry layers and blankets. Warm your body gently. Skip hot baths and hard rubbing. Get checked by medical professionals, even if you feel fine. Cold can affect your heart and body after you leave the water. And if you see someone else fall through, do not run onto the ice. Call for help and talk to them from shore. Reach with a long branch or throw a rope from safe ground. A second person in the water helps nobody. Next time, check local ice reports, stay away from moving water, and remember that thickness can change within a few steps. You got out because you did not fight the cold blindly. You breathed, turned back, went flat, and kicked. What would YOU have done? Leave a comment below. And stay close, because next time: A Rip Current Is Pulling You Out: Would You Swim?",
+    "description": "One step sounds hollow, the next one gives way, and you are in freezing water. The cold takes your breath before you can think. Most people expect hypothermia to be the first danger, but the first minute is about breathing.\n\nIn this video you will learn the 1-10-1 idea used in cold water safety: about one minute to control your breathing, around ten minutes of useful movement, and roughly an hour before unconsciousness from hypothermia. These are approximate times that vary with the person and the conditions. We go through the first three decisions, why you should turn back toward the way you came, how to kick yourself flat onto the surface, why rolling beats standing, and what to do if you see someone else go through.\n\nNo ice is ever completely safe. Check local reports, carry ice picks, and take a course if you spend winter time on frozen water. Anyone who has been in icy water needs medical attention, even if they feel fine. It is useful for walkers, anglers, skaters, and families who live near lakes.",
+    "tags": [
+      "ice safety",
+      "fell through ice",
+      "ice self rescue",
+      "cold water shock",
+      "winter survival",
+      "frozen lake",
+      "1-10-1 rule"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "Crack. The ice gives way, and you drop into black water so cold that it steals your breath before you can even shout.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a snowy frozen lake with a man in a bright red winter jacket and black beanie holding the edge of a dark opening in the ice, seen from a distance, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "You gasp. Your breathing races out of control. Above you is grey sky, and around you the edge keeps breaking.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a bright yellow winter jacket and dark braid in dark water with both arms resting on the white ice edge, head well above water, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Panic tells you to climb straight out, right now, with all your strength. If you do, you may exhaust yourself in seconds.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in a bright red winter jacket and black beanie holding the edge of broken ice, snowy shoreline far behind, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Here is what your body is doing. This is called cold shock, and although it feels endless, the worst of it usually passes.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a bright yellow winter jacket and dark braid keeping her chin high above the water, calm snowy lake around, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "worried",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Decision number one. Do not try to escape yet. Keep your head up, hold the ice, and get your breathing under control.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in a bright red winter jacket and black beanie steadying himself with forearms on the ice, breath visible in the cold air, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Breathe out slowly, as if you are cooling a hot drink. Say it to yourself: breathe first, move second.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium shot of a woman in a bright yellow winter jacket and dark braid exhaling a long cloud of breath while holding the ice edge, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Cold water safety experts often teach one, ten, one. About one minute to calm your breathing is the first part.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide aerial-style shot of a frozen lake with a man in a bright red winter jacket and black beanie small beside a dark opening, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Then you may have around ten minutes of useful movement before your arms and legs grow too weak to help you.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a bright yellow winter jacket and dark braid looking along the ice with a determined face, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Hypothermia that makes you lose consciousness usually takes far longer, often around an hour. These numbers vary, but you do have time to think.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in a bright red winter jacket and black beanie holding steady at the edge under a pale winter sky, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Decision number two. Turn back toward the way you came. That ice held your weight just a few moments ago.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a bright yellow winter jacket and dark braid turning in the water toward a line of boot prints on the snow, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "The ice in front of you is unknown. Your footprints point to the best surface you have. Face them.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "over-the-shoulder shot of a man in a bright red winter jacket and black beanie looking at his own footprints leading to the distant shore, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "If people are near, shout for help. If you have a whistle, use it. But keep working on your own escape.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a bright yellow winter jacket and dark braid calling toward a distant person standing on the snowy shore, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "lake",
+          "objects": [
+            "whistle"
+          ]
+        }
+      },
+      {
+        "narration": "Decision number three. Do not pull yourself straight up. First stretch your arms forward onto the ice, and let your legs rise behind you.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide side view of a man in a bright red winter jacket and black beanie with arms stretched flat across the ice, body becoming level in the water, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "You want to be flat in the water, like a swimmer, not hanging straight down like a weight.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide side view of a woman in a bright yellow winter jacket and dark braid floating level with arms flat on the ice sheet, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Now kick. Kick hard and steadily, and slide your chest onto the ice. Let your legs do the work your arms cannot.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in a bright red winter jacket and black beanie sliding forward onto the ice with water splashing behind his boots, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "lake",
+          "objects": [
+            "boots"
+          ]
+        }
+      },
+      {
+        "narration": "If you carry ice picks around your neck, dig them in and pull. They turn a slippery sheet into something you can grip.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a bright yellow winter jacket and dark braid sliding onto the ice, a small orange safety grip in each gloved hand, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "If you want to be ready before winter walks, like this video and subscribe, and share these steps with someone who loves frozen lakes.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "peaceful wide shot of a man in a bright red winter jacket and black beanie standing on a snowy shore admiring a frozen lake, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "The edge breaks again. It happens. Do not treat this as failure. Keep facing the same way, return to flat, and kick again.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a bright yellow winter jacket and dark braid holding a fresh edge of ice, steady and composed, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Each try may bring you to stronger ice. Keep your effort smooth instead of wild, and breathe out as you slide.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in a bright red winter jacket and black beanie with chest and arms on thicker white ice, legs still behind, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Your waist clears the edge. Then your knees. The water lets go, and you are lying on the surface.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a bright yellow winter jacket and dark braid lying flat on the ice a short way from the dark opening, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "hopeful",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Do not stand up. Standing puts all your weight on two small boots, right beside the weakest place.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide low shot of a man in a bright red winter jacket and black beanie staying flat on his stomach on the ice, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Roll, or crawl flat, back along your old path. Spread your weight until you are well away from the hole.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a bright yellow winter jacket and dark braid rolling across snowy ice away from a distant dark opening, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Only near the shore, where the ice is firmly behind you, should you carefully get up.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in a bright red winter jacket and black beanie rising to his knees at the snowy shoreline with reeds, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Now a new clock starts. You are soaked, the wind is sharp, and your body is still losing heat.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a bright yellow winter jacket and dark braid standing on shore hugging herself against the wind, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "worried",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Call your emergency number. Get to a car or cabin, out of the wind, and do not wait to feel worse.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in a bright red winter jacket and black beanie hurrying toward a warm lit cabin with a phone in hand, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "cabin",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Remove wet clothes and wrap up in dry layers and blankets. Warm your body gently. Skip hot baths and hard rubbing.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium shot of a woman in a bright yellow winter jacket and dark braid wrapped in a thick blanket and dry hat inside a cosy cabin, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "cabin",
+          "objects": [
+            "hat"
+          ]
+        }
+      },
+      {
+        "narration": "Get checked by medical professionals, even if you feel fine. Cold can affect your heart and body after you leave the water.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in a bright red winter jacket and black beanie in a blanket talking to a paramedic beside an ambulance in snow, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "roadside",
+          "objects": []
+        }
+      },
+      {
+        "narration": "And if you see someone else fall through, do not run onto the ice. Call for help and talk to them from shore.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a bright yellow winter jacket and dark braid on the snowy shore phoning while looking out toward the lake, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "lake",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Reach with a long branch or throw a rope from safe ground. A second person in the water helps nobody.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in a bright red winter jacket and black beanie kneeling on the shore preparing to throw a coiled rope, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "lake",
+          "objects": [
+            "rope"
+          ]
+        }
+      },
+      {
+        "narration": "Next time, check local ice reports, stay away from moving water, and remember that thickness can change within a few steps.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a bright yellow winter jacket and dark braid standing on the shore studying a warning sign beside a frozen lake, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "lake",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "You got out because you did not fight the cold blindly. You breathed, turned back, went flat, and kicked.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in a bright red winter jacket and black beanie sitting warm beside a cabin window overlooking the frozen lake, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "cabin",
+          "objects": []
+        }
+      },
+      {
+        "narration": "What would YOU have done? Leave a comment below. And stay close, because next time: A Rip Current Is Pulling You Out: Would You Swim?",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a bright yellow winter jacket and dark braid holding a warm mug on a cabin porch at sunset over the snow, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "cabin",
+          "objects": []
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "survivor_man",
+      "action": "medium-wide cinematic shot with a man in a bright red winter jacket and black beanie on the right side of the frame, arms resting on the edge of broken lake ice, head well above water, wide empty white ice on the left, photorealistic documentary wilderness photography, 35mm lens, natural light",
+      "expression": "determined",
+      "background": "lake",
+      "objects": []
+    }
+  },
+  "short": {
+    "title": "Fell Through Ice? Don't Climb Yet",
+    "narration": "The ice cracks, you drop into freezing water, and you cannot breathe. Do not try to climb out yet. First, hold the edge and keep your head up. Let the gasping settle with long, slow breaths out. Next, turn toward the way you came. That ice was holding your weight only a moment ago. Stretch your arms onto the ice, let your legs float up behind you, and kick hard as you slide. Once you are out, don't stand. Roll away, then get warm and get medical help quickly. Even a quick shortcut over the village pond can end this way. Take the path around it. The full step-by-step video is waiting on my channel. Follow for more survival moments worth knowing before winter.",
+    "description": "The ice breaks and the freezing water knocks the air out of you. Every instinct says scramble out immediately, but your breathing is not ready yet.\n\nThis Short gives you one rule for that first moment: breathe first, then get out. You will hear why calming your breath matters, which direction to face, and how getting flat and kicking helps you slide onto the surface. It can start with something as ordinary as a shortcut across a frozen pond with the dog on a quiet winter afternoon.\n\nNo frozen water is guaranteed safe, so the best choice is to stay off doubtful ice. If someone goes through, call emergency services and help from solid ground. Anyone who has been in icy water should get medical attention. The full video on the channel covers each step, including what to do after you get out. Share it with anyone who walks near frozen water in winter.",
+    "tags": [
+      "ice safety",
+      "cold water shock",
+      "winter survival",
+      "ice rescue",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "The ice cracks, you drop into freezing water, and you cannot breathe. Do not try to climb out yet.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide vertical shot of a woman in a bright yellow winter jacket and dark braid holding the edge of broken lake ice, head above water, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "First, hold the edge and keep your head up. Let the gasping settle with long, slow breaths out.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in a bright red winter jacket and black beanie steadying on the ice edge, breath clouding, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Next, turn toward the way you came. That ice was holding your weight only a moment ago.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a bright yellow winter jacket and dark braid turning toward boot prints in the snow, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Stretch your arms onto the ice, let your legs float up behind you, and kick hard as you slide.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "side view of a man in a bright red winter jacket and black beanie sliding flat onto the ice, water splashing behind, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Once you are out, don't stand. Roll away, then get warm and get medical help quickly.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a bright yellow winter jacket and dark braid rolling across the ice away from the dark opening, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Even a quick shortcut over the village pond can end this way. Take the path around it.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in a bright red winter jacket and black beanie walking a snowy path around a small frozen pond with houses beyond, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "lake",
+          "objects": []
+        }
+      },
+      {
+        "narration": "The full step-by-step video is waiting on my channel.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a bright yellow winter jacket and dark braid wrapped warm by a cabin window, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "cabin",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Follow for more survival moments worth knowing before winter.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in a bright red winter jacket and black beanie standing safely on a snowy shore at golden hour, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "lake",
+          "objects": []
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "survivor_woman",
+      "action": "vertical medium-wide cinematic shot of a woman in a bright yellow winter jacket and dark braid holding the edge of broken lake ice, head well above water, vast snowy lake behind, photorealistic documentary wilderness photography, 35mm lens, natural light",
+      "expression": "determined",
+      "background": "lake",
+      "objects": []
+    }
+  }
+}

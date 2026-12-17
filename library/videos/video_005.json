@@ -1,0 +1,582 @@
+{
+  "id": "finance_005",
+  "enabled": true,
+  "title": "Thunder on the Ridge: Where Would You Go?",
+  "theme": "Wilderness Survival",
+  "topic_angle": "Getting off high ground when a storm builds above the tree line",
+  "style": "myth_vs_fact",
+  "thumb_text": "GET OFF NOW",
+  "thumb_highlight": "NOW",
+  "long": {
+    "title": "Thunder on the Ridge: Where Would You Go?",
+    "narration": "A deep roll of thunder moves across the valley. You are on an open ridge, high above the trees, and nothing around you is taller. The summit is only twenty minutes away. Half the sky is still blue. Surely there is time for one photo? The air turns cold. The wind shifts. The clouds that looked like white towers now have dark, flat bottoms. Myth number one says a distant storm cannot reach you. Fact: if you can hear thunder, you are close enough to be struck. Lightning can strike far from the rain. Waiting for the first drops means waiting too long. Decision number one. Turn around now. Not after the photo, and not at the top. The mountain will still be there. Say it clearly to your group. We are going down. A firm decision stops the slow debate that wastes minutes. Summit fever is real. You have trained and climbed for hours, so turning back feels like losing. It is good judgement. Decision number two. Get low, but keep moving. Leave the ridge and the peak, and head downhill by a safe route. Do not rush down cliffs or loose rock. A safe path that loses height steadily is better than a risky shortcut. Your best goal is a solid building or a hard-topped car. If one is within reach, that is where you go. Myth number two says a cave or rock overhang will protect you. Fact: these can be dangerous places during lightning. A tent is not protection either. Neither is a lonely tree that seems to offer a roof. Stay away from water, metal fences, and fixed cables. Move your metal poles off your hands if it is safe to do so. A flash lights the far slope. Count slowly. The thunder arrives sooner than before. The storm is closing in. Your mouth is dry and your pace wants to become a sprint. Stay steady. A fall now would trap you up here. If you are learning something, like this video and subscribe. It may help a fellow hiker turn around at the right time. Decision number three. Spread out. Keep your group well apart while still able to see and hear each other. If lightning strikes nearby, spacing lowers the chance that everyone is hurt at once, so someone can get help. Myth number three says crouching makes you safe. Fact: it does not give real protection. Moving to a safer place is far better. And never lie flat on the ground. That puts more of your body where ground current can travel. If you cannot reach shelter, look for lower ground among trees of similar height, away from the tallest trunks. Avoid the bottom of gullies where water can rise suddenly. Low is good. A rushing stream bed is not. Rain hammers your hood. Thunder cracks overhead. You keep the group in sight and keep walking down. Then the trees open, and there it is: the mountain hut, lights on, door open. Inside, stay away from open doors, windows, and water taps, and give the storm the time it needs. Myth number four says it is safe when the rain stops. Fact: wait thirty minutes after the last thunder. When you finally step out, the air is bright and clean. Your whole group is here, wet, tired, and smiling. Next time, check the mountain forecast, start early, and agree on a turnaround time before anyone leaves the car. Watch the sky all day. Fast-growing, tall clouds are your early warning, long before the first rumble. The summit is optional. Getting home is not. Turn early, go down, spread out, and let the storm pass. What would YOU have done? Leave a comment below. Next time, we step into this: You Smell Smoke on the Trail: Which Way Would You Go?",
+    "description": "You are standing high above the trees when thunder rolls across the valley. The summit is only twenty minutes away, the sky above you still looks partly blue, and your group wants the photo. This is the moment that matters.\n\nThis video takes you through the first three decisions when a mountain storm builds: turning around at once, leaving the high and exposed places, and spreading your group out while you keep moving. Along the way we test popular ideas. Is a rock overhang a good shelter? Does crouching keep you safe? Are you fine if the storm looks far away? You will hear why the answers may not be what you expect.\n\nThe guidance follows national weather and park services. No place outdoors is completely safe during a thunderstorm, so these steps reduce risk rather than remove it. The best protection is planning: read the mountain forecast, start early, set a turnaround time, and be ready to leave the summit for another day. It is made for day hikers, families, and trekkers who love high places but want to get home safely.",
+    "tags": [
+      "lightning safety",
+      "mountain storm",
+      "hiking safety",
+      "thunderstorm hiking",
+      "ridge hiking",
+      "mountain safety"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "A deep roll of thunder moves across the valley. You are on an open ridge, high above the trees, and nothing around you is taller.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie standing on a bare rocky mountain ridge with dark storm clouds building behind, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "snow_ridge",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "The summit is only twenty minutes away. Half the sky is still blue. Surely there is time for one photo?",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail looking up toward a nearby summit, clouds gathering to one side, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "worried",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The air turns cold. The wind shifts. The clouds that looked like white towers now have dark, flat bottoms.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_man",
+          "action": "very wide shot of towering dark storm clouds over peaks with a man in an olive-green outdoor jacket, dark backpack and grey beanie small on the ridge, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "snow_ridge",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Myth number one says a distant storm cannot reach you. Fact: if you can hear thunder, you are close enough to be struck.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail turning toward a distant dark curtain of rain, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Lightning can strike far from the rain. Waiting for the first drops means waiting too long.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a distant storm over a valley, a man in an olive-green outdoor jacket, dark backpack and grey beanie watching with dry rocks around, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Decision number one. Turn around now. Not after the photo, and not at the top. The mountain will still be there.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail turning away from the summit and starting downhill, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack",
+            "trekking_poles"
+          ]
+        }
+      },
+      {
+        "narration": "Say it clearly to your group. We are going down. A firm decision stops the slow debate that wastes minutes.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie pointing downhill while speaking with another hiker, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Summit fever is real. You have trained and climbed for hours, so turning back feels like losing. It is good judgement.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail glancing back once at the peak as she walks down, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Decision number two. Get low, but keep moving. Leave the ridge and the peak, and head downhill by a safe route.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie descending a switchback path below a ridge under heavy sky, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack",
+            "trekking_poles"
+          ]
+        }
+      },
+      {
+        "narration": "Do not rush down cliffs or loose rock. A safe path that loses height steadily is better than a risky shortcut.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail choosing a clear marked path and avoiding a steep scree slope, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Your best goal is a solid building or a hard-topped car. If one is within reach, that is where you go.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "very wide shot of a mountain hut and road far below, a man in an olive-green outdoor jacket, dark backpack and grey beanie heading toward them, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "hopeful",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Myth number two says a cave or rock overhang will protect you. Fact: these can be dangerous places during lightning.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail walking past a shallow rock overhang without stopping, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "canyon",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "A tent is not protection either. Neither is a lonely tree that seems to offer a roof.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie hiking past a single tall tree in an open meadow, keeping a long distance, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "clearing",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Stay away from water, metal fences, and fixed cables. Move your metal poles off your hands if it is safe to do so.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail strapping trekking poles to her backpack near a mountain lake path, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "lake",
+          "objects": [
+            "trekking_poles",
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "A flash lights the far slope. Count slowly. The thunder arrives sooner than before. The storm is closing in.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a distant lightning flash on a far peak, a man in an olive-green outdoor jacket, dark backpack and grey beanie watching from a lower path, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Your mouth is dry and your pace wants to become a sprint. Stay steady. A fall now would trap you up here.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail walking carefully down wet stone steps, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "If you are learning something, like this video and subscribe. It may help a fellow hiker turn around at the right time.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "peaceful wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie hiking a green mountain valley under clear sky, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Decision number three. Spread out. Keep your group well apart while still able to see and hear each other.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail and two other hikers walking down a slope with large gaps between them, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "If lightning strikes nearby, spacing lowers the chance that everyone is hurt at once, so someone can get help.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "very wide shot of three hikers spaced far apart on a descending path, a man in an olive-green outdoor jacket, dark backpack and grey beanie leading, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Myth number three says crouching makes you safe. Fact: it does not give real protection. Moving to a safer place is far better.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail upright and walking steadily downhill into a lower valley, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "And never lie flat on the ground. That puts more of your body where ground current can travel.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie standing and moving across a grassy slope toward forest, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "clearing",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "If you cannot reach shelter, look for lower ground among trees of similar height, away from the tallest trunks.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail entering a stand of young even-height trees below the ridge, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Avoid the bottom of gullies where water can rise suddenly. Low is good. A rushing stream bed is not.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie walking on a bank above a rocky stream bed, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "river",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Rain hammers your hood. Thunder cracks overhead. You keep the group in sight and keep walking down.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail in heavy rain walking a forest path with a companion far ahead, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "forest",
+          "objects": [
+            "backpack",
+            "jacket"
+          ]
+        }
+      },
+      {
+        "narration": "Then the trees open, and there it is: the mountain hut, lights on, door open.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a warm mountain hut in rain with a man in an olive-green outdoor jacket, dark backpack and grey beanie approaching, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "hopeful",
+          "background": "cabin",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Inside, stay away from open doors, windows, and water taps, and give the storm the time it needs.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail sitting in the middle of a wooden hut with a warm drink, rain outside, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "cabin",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Myth number four says it is safe when the rain stops. Fact: wait thirty minutes after the last thunder.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie checking his phone inside the hut while clouds clear outside, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "cabin",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "When you finally step out, the air is bright and clean. Your whole group is here, wet, tired, and smiling.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail and friends stepping out of the hut into sunshine, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "cabin",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Next time, check the mountain forecast, start early, and agree on a turnaround time before anyone leaves the car.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie and a companion studying a map on a car at sunrise, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "roadside",
+          "objects": [
+            "map",
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Watch the sky all day. Fast-growing, tall clouds are your early warning, long before the first rumble.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail with binoculars watching clouds grow over distant peaks, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "mountain_trail",
+          "objects": [
+            "binoculars"
+          ]
+        }
+      },
+      {
+        "narration": "The summit is optional. Getting home is not. Turn early, go down, spread out, and let the storm pass.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie looking up at the peak in evening light from the safe valley, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "What would YOU have done? Leave a comment below. Next time, we step into this: You Smell Smoke on the Trail: Which Way Would You Go?",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail sitting on a hut bench with mountains glowing behind, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "cabin",
+          "objects": [
+            "backpack"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "survivor_woman",
+      "action": "medium-wide cinematic shot with a woman in a rust-orange rain jacket, black backpack and dark ponytail on the right side of the frame, on a bare mountain ridge looking at huge dark storm clouds filling the left side, photorealistic documentary wilderness photography, 35mm lens, natural light",
+      "expression": "alert",
+      "background": "snow_ridge",
+      "objects": [
+        "backpack",
+        "trekking_poles"
+      ]
+    }
+  },
+  "short": {
+    "title": "Hear Thunder on a Summit? Go Down",
+    "narration": "Thunder rolls. You're standing on an open summit, and you are the tallest thing around. Go down now. Don't wait for the rain to start. If you can hear thunder, lightning is close enough to reach you. Leave the peak and the ridge by a safe path, without rushing over wet or loose rock. Skip the cave, the lonely tree, and the tent. None of them will protect you from lightning. Spread your group out as you walk, and aim for a solid building or a hard-topped car. Even a gentle Sunday hill walk can turn into this, so read the forecast before you leave. The full breakdown of lightning myths is on my channel. Follow for more survival decisions before your next hike.",
+    "description": "Thunder rolls while the summit is right in front of you. The sky overhead may still look friendly, which is why many people keep climbing for a few more minutes.\n\nThis Short gives one rule: when you hear thunder on high ground, go down. You will hear why waiting for rain is too late, which places are poor shelter, and why your group should spread out on the way. The same thinking helps on an easy weekend hill walk, not only on big mountains.\n\nNo outdoor spot is truly safe in a thunderstorm, so head for a solid building or a hard-topped vehicle when you can, and wait thirty minutes after the last thunder. Check the forecast and start early. The full video on the channel tests common lightning myths and walks through every decision from ridge to shelter. Send it to your hiking partner before your next day in the hills.",
+    "tags": [
+      "lightning safety",
+      "mountain storm",
+      "hiking tips",
+      "thunder rule",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "Thunder rolls. You're standing on an open summit, and you are the tallest thing around. Go down now.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide vertical shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail on a bare summit under dark clouds, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "snow_ridge",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Don't wait for the rain to start. If you can hear thunder, lightning is close enough to reach you.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie facing a distant storm from a ridge, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Leave the peak and the ridge by a safe path, without rushing over wet or loose rock.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail descending a marked switchback, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "mountain_trail",
+          "objects": [
+            "trekking_poles"
+          ]
+        }
+      },
+      {
+        "narration": "Skip the cave, the lonely tree, and the tent. None of them will protect you from lightning.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie hiking past a single tall tree at a distance, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "clearing",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Spread your group out as you walk, and aim for a solid building or a hard-topped car.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of spaced hikers heading to a distant mountain hut, a woman in a rust-orange rain jacket, black backpack and dark ponytail in front, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Even a gentle Sunday hill walk can turn into this, so read the forecast before you leave.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie checking a phone at the foot of a green hill, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "clearing",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The full breakdown of lightning myths is on my channel.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail inside a warm hut watching the rain, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "cabin",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Follow for more survival decisions before your next hike.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie walking a valley path after the storm, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "survivor_man",
+      "action": "vertical medium-wide cinematic shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie on a bare rocky summit, towering dark storm clouds above, photorealistic documentary wilderness photography, 35mm lens, natural light",
+      "expression": "alert",
+      "background": "snow_ridge",
+      "objects": [
+        "backpack"
+      ]
+    }
+  }
+}

@@ -1,0 +1,584 @@
+{
+  "id": "finance_006",
+  "enabled": true,
+  "title": "You Smell Smoke on the Trail: Which Way Would You Go?",
+  "theme": "Wilderness Survival",
+  "topic_angle": "Choosing an escape route when a wildfire appears during a hike",
+  "style": "question_answer",
+  "thumb_text": "SMOKE. WHICH WAY?",
+  "thumb_highlight": "WAY",
+  "long": {
+    "title": "You Smell Smoke on the Trail: Which Way Would You Go?",
+    "narration": "You smell it before you see it. Then a brown column of smoke rises behind the next hill, and the wind is blowing toward you. The birds have gone quiet. The sunlight turns orange. Somewhere ahead is your planned viewpoint, and somewhere behind is your car. The smoke looks far away. It is tempting to take a picture and keep walking. Those are minutes you may want back. A wildfire can change speed and direction quickly, especially with strong wind, dry grass, or steep ground. Decision number one. Treat the smoke as real and report it. Call your emergency number with your location and what you see. Tell them which trail you are on. The operator may know where the fire is moving, and rescuers will know where you are. If there are official evacuation routes or ranger instructions, follow them. They can see more than you can. Decision number two. Leave now, away from the fire. Do not climb higher to get a better look. Fire usually moves faster uphill, because the heat rises and dries the plants above. People move more slowly uphill. That is a bad match. So when it is safe to do so, head downhill and away from the smoke's path. Watch how the wind carries it. But downhill does not mean into a narrow canyon or gully. These can funnel heat and flames like a chimney. Be careful with mountain saddles too, the low gaps between two high points. Wind can push fire through them. Drop the big viewpoint plan. Your new destination is a road, a town, or a wide area with very little to burn. A large lake, a wide river, bare rock, or a broad sandy area can offer more protection than thick brush. Cover your mouth and nose with a cloth to reduce ash and irritation. It will not stop dangerous gases, so keep moving. Stay with your group. Count heads at every junction, and do not split up to search for different shortcuts. If this could help someone on a summer hike, give it a like and subscribe for more clear decisions like these. Then you round a bend, and the way down is hazy and glowing in the far distance. Your route is closed. Panic says run through the smoke. Don't. Stop for a moment and look for ground with the least fuel around you. A previously burned patch that has cooled may help. So may a wide road or a large rock field. Call again and update your location. Stay where rescuers told you, if they give that instruction. Decision number three is for the worst case, when you cannot get away. Choose a low spot with little vegetation, away from trees. Lie face down, cover your skin with cotton or wool clothing or soil, and breathe the air close to the ground. Move your backpack away if it holds fuel canisters or other things that can burn or burst. This is a last resort, not a plan. The real plan is to leave early, while you still have several ways out. Your early decision to move pays off. Below the next slope, you see a gravel road and flashing lights. A ranger waves you in. You tell her who else you saw on the trail, so crews can check for them. Do not go back for gear, and do not return to your car unless officials say the way is safe. Before your next hike, check fire alerts, closures, and the day's wind. On extreme fire days, choose another adventure. Know two ways out, tell someone your route, and remember that a turned-back hike is never a wasted day. You escaped by acting before you had to. Report, leave, avoid the chimneys, and choose ground with little to burn. What would YOU have done? Leave a comment below, and stay for the next one: Snowed In Inside Your Car: Stay or Walk for Help?",
+    "description": "The smell reaches you first. Then you see a brown column of smoke rising beyond the next hill, and the wind is pushing it your way. Your car is somewhere behind you. Which way do you go?\n\nThis video walks through the first three decisions when you meet a wildfire on foot: reporting it early, leaving while you still have choices, and picking ground that works for you. You will learn why fire moves faster uphill, why narrow canyons and mountain saddles are dangerous, what kinds of places offer less fuel, and what firefighting experts describe as a last resort if escape is cut off.\n\nWildfire is fast and unpredictable, and no rule covers every case. Always follow evacuation orders and instructions from emergency services, even when they differ from general advice. Before summer hikes in Europe, North America, Australia or New Zealand, check fire danger ratings, closures and alerts, and be willing to change your plan. The scenes stay calm and clear, so you can learn the decisions and share them with your hiking group.",
+    "tags": [
+      "wildfire safety",
+      "hiking safety",
+      "forest fire",
+      "wildfire escape",
+      "fire survival",
+      "summer hiking"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "You smell it before you see it. Then a brown column of smoke rises behind the next hill, and the wind is blowing toward you.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail on a dry forest trail looking at a distant column of brown smoke beyond a hill, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "The birds have gone quiet. The sunlight turns orange. Somewhere ahead is your planned viewpoint, and somewhere behind is your car.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_man",
+          "action": "very wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie on a hillside path under hazy orange sky, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "worried",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "The smoke looks far away. It is tempting to take a picture and keep walking. Those are minutes you may want back.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail holding a phone, hesitating, smoke haze on the horizon, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "worried",
+          "background": "mountain_trail",
+          "objects": [
+            "phone",
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "A wildfire can change speed and direction quickly, especially with strong wind, dry grass, or steep ground.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide view of dry hills with smoke leaning in the wind, a man in an olive-green outdoor jacket, dark backpack and grey beanie watching, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "canyon",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Decision number one. Treat the smoke as real and report it. Call your emergency number with your location and what you see.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail speaking urgently but calmly on a phone on the trail, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "forest",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Tell them which trail you are on. The operator may know where the fire is moving, and rescuers will know where you are.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie pointing at a map while talking on his phone, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "forest",
+          "objects": [
+            "map",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "If there are official evacuation routes or ranger instructions, follow them. They can see more than you can.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail reading a trail sign with a route arrow as haze thickens, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Decision number two. Leave now, away from the fire. Do not climb higher to get a better look.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie turning back and walking briskly downhill away from distant smoke, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Fire usually moves faster uphill, because the heat rises and dries the plants above. People move more slowly uphill. That is a bad match.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide side view of a steep slope with smoke below and a woman in a rust-orange rain jacket, black backpack and dark ponytail walking along a lower side path, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "So when it is safe to do so, head downhill and away from the smoke's path. Watch how the wind carries it.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie watching the direction of drifting smoke while descending, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "But downhill does not mean into a narrow canyon or gully. These can funnel heat and flames like a chimney.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail standing at the mouth of a narrow dry gully and choosing the open path instead, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "canyon",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Be careful with mountain saddles too, the low gaps between two high points. Wind can push fire through them.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_man",
+          "action": "very wide shot of a mountain saddle in haze with a man in an olive-green outdoor jacket, dark backpack and grey beanie taking a different route, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Drop the big viewpoint plan. Your new destination is a road, a town, or a wide area with very little to burn.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail hurrying along a path toward a distant gravel road, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "roadside",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "A large lake, a wide river, bare rock, or a broad sandy area can offer more protection than thick brush.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie moving toward a broad rocky lakeshore under smoky sky, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "hopeful",
+          "background": "lake",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Cover your mouth and nose with a cloth to reduce ash and irritation. It will not stop dangerous gases, so keep moving.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail tying a cotton scarf over her nose and mouth, haze behind, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Stay with your group. Count heads at every junction, and do not split up to search for different shortcuts.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie and two hikers checking a trail junction together, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "forest",
+          "objects": [
+            "backpack",
+            "map"
+          ]
+        }
+      },
+      {
+        "narration": "If this could help someone on a summer hike, give it a like and subscribe for more clear decisions like these.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "calm wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail hiking through a green forest under clear blue sky, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Then you round a bend, and the way down is hazy and glowing in the far distance. Your route is closed.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie stopping on a trail, thick smoke with faint orange glow very far down the valley, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Panic says run through the smoke. Don't. Stop for a moment and look for ground with the least fuel around you.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail pausing to scan the landscape with focused eyes, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "mountain_trail",
+          "objects": [
+            "binoculars"
+          ]
+        }
+      },
+      {
+        "narration": "A previously burned patch that has cooled may help. So may a wide road or a large rock field.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie walking across a broad bare rocky area, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "canyon",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Call again and update your location. Stay where rescuers told you, if they give that instruction.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail on the phone standing in the middle of a wide bare rock field, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "canyon",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Decision number three is for the worst case, when you cannot get away. Choose a low spot with little vegetation, away from trees.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie moving to a shallow bare dip on open rocky ground, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "clearing",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Lie face down, cover your skin with cotton or wool clothing or soil, and breathe the air close to the ground.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail lying flat on bare earth covered with a grey wool blanket, hazy sky above, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "clearing",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Move your backpack away if it holds fuel canisters or other things that can burn or burst.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie placing his backpack far from a bare patch of ground, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "clearing",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "This is a last resort, not a plan. The real plan is to leave early, while you still have several ways out.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "very wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail safely on a gravel road with distant smoke far behind the hills, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "roadside",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Your early decision to move pays off. Below the next slope, you see a gravel road and flashing lights.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie reaching a gravel road where a forest service truck waits far ahead, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "hopeful",
+          "background": "roadside",
+          "objects": [
+            "backpack",
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "A ranger waves you in. You tell her who else you saw on the trail, so crews can check for them.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail speaking with a female ranger beside a truck, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Do not go back for gear, and do not return to your car unless officials say the way is safe.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie sitting in a ranger vehicle looking back at distant hills, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Before your next hike, check fire alerts, closures, and the day's wind. On extreme fire days, choose another adventure.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail checking alerts on a phone at a trailhead information board, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "roadside",
+          "objects": [
+            "phone",
+            "map"
+          ]
+        }
+      },
+      {
+        "narration": "Know two ways out, tell someone your route, and remember that a turned-back hike is never a wasted day.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie marking two routes on a map at a campsite, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "campsite",
+          "objects": [
+            "map"
+          ]
+        }
+      },
+      {
+        "narration": "You escaped by acting before you had to. Report, leave, avoid the chimneys, and choose ground with little to burn.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail standing by a lake in clear evening air, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "lake",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "What would YOU have done? Leave a comment below, and stay for the next one: Snowed In Inside Your Car: Stay or Walk for Help?",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie sitting by a calm road at sunset with a water bottle, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "roadside",
+          "objects": [
+            "water_bottle",
+            "backpack"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "survivor_man",
+      "action": "medium-wide cinematic shot with a man in an olive-green outdoor jacket, dark backpack and grey beanie on the right side of the frame, on a dry trail looking at a huge distant smoke column that fills the left side of an orange sky, photorealistic documentary wilderness photography, 35mm lens, natural light",
+      "expression": "alert",
+      "background": "mountain_trail",
+      "objects": [
+        "backpack"
+      ]
+    }
+  },
+  "short": {
+    "title": "Wildfire Smoke While Hiking? Don't Climb",
+    "narration": "You see smoke rising behind the hill. Want a better view from higher up? Do not climb. Fire usually races uphill much faster than it moves on flat ground, and it can outpace you. Call your emergency number, say exactly where you are, and start leaving while you still have choices. Head away from the smoke and the fire's path, and avoid narrow gullies that can funnel heat. Aim for a road, a wide river or lake, or bare ground with very little to burn. A dog walk on a hot, windy afternoon is enough to need this, so check fire alerts first. See the full escape plan in the long video on my channel. Follow for more survival moments before your next summer hike.",
+    "description": "Smoke rises behind the hill while you are halfway up a trail. A higher viewpoint might show you more, but climbing toward it can be a serious mistake.\n\nThis Short teaches one rule to hold on to: do not go uphill to look. You will hear why fire tends to travel faster up a slope, which shapes in the landscape can channel heat, and what kind of destination is better. It can happen on a short local walk on a hot, windy afternoon, not only deep in the wilderness.\n\nReport smoke early with your emergency number, leave as soon as you can, and follow official instructions above general advice. Check fire alerts and closures before you go. The full video on the channel covers all three decisions, including what to do if your route is cut off. Share it with your walking group before the dry season begins, and talk about your exit routes.",
+    "tags": [
+      "wildfire safety",
+      "hiking safety",
+      "forest fire",
+      "fire escape",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "You see smoke rising behind the hill. Want a better view from higher up? Do not climb.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide vertical shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie on a slope seeing distant smoke, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "mountain_trail",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Fire usually races uphill much faster than it moves on flat ground, and it can outpace you.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a dry steep slope with distant smoke, a woman in a rust-orange rain jacket, black backpack and dark ponytail walking on a lower path, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "canyon",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Call your emergency number, say exactly where you are, and start leaving while you still have choices.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie speaking on a phone while heading down the trail, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "forest",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Head away from the smoke and the fire's path, and avoid narrow gullies that can funnel heat.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail choosing an open path past a narrow gully, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "canyon",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Aim for a road, a wide river or lake, or bare ground with very little to burn.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie reaching a gravel road beside a broad lake, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "hopeful",
+          "background": "lake",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "A dog walk on a hot, windy afternoon is enough to need this, so check fire alerts first.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail checking a phone at a dry park entrance, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "clearing",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "See the full escape plan in the long video on my channel.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie studying a map beside a ranger truck, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "roadside",
+          "objects": [
+            "map",
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Follow for more survival moments before your next summer hike.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail standing safely by a lake in clear air, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "lake",
+          "objects": [
+            "backpack"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "survivor_woman",
+      "action": "vertical medium-wide cinematic shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail on a dry trail, a tall distant smoke column in an orange sky, photorealistic documentary wilderness photography, 35mm lens, natural light",
+      "expression": "alert",
+      "background": "mountain_trail",
+      "objects": [
+        "backpack"
+      ]
+    }
+  }
+}

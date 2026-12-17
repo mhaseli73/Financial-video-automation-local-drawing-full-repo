@@ -1,0 +1,604 @@
+{
+  "id": "finance_002",
+  "enabled": true,
+  "title": "Lost in the Forest at Dusk: What Are Your First 3 Moves?",
+  "theme": "Wilderness Survival",
+  "topic_angle": "Staying findable after losing the trail shortly before dark",
+  "style": "story",
+  "thumb_text": "LOST. STAY PUT",
+  "thumb_highlight": "STAY",
+  "long": {
+    "title": "Lost in the Forest at Dusk: What Are Your First 3 Moves?",
+    "narration": "You turn around, and the trail is gone. The sun is almost down, the air is getting cold, and every tree looks exactly the same. Five minutes ago you stepped off the path for a better view. Now you cannot say which direction you came from. Your mind offers a simple answer. Walk faster. The path must be just over there. That thought is how short mistakes become long nights. Every hurried step can carry you farther from the place where people will look. In poor light, it is also easy to trip. Decision number one is the hardest, because it feels like doing nothing. Stop. Sit down if you can, and drink some water. Rescuers teach a simple word for this moment: STOP. It means stop, think, observe, and plan. Think about your last certain point. A bridge, a sign, a fork in the trail. When were you there, and what did you pass? Now observe. Listen for a road or voices. Look for trail markers, footprints, or your own path through the leaves, without wandering off. If the trail is clearly in sight, mark where you are and check it carefully. If you are guessing, do not move. Decision number two. Tell someone now, while you still have daylight and battery. Call your local emergency number. This is what it is for. Across Europe that number is one one two. In the United States and Canada it is nine one one. Know yours. Give your location if your phone can show it. Describe where you started, what you are wearing, and whether anyone is with you. Signal is weak? A short text to the emergency number works in some areas, and a message to a trusted contact may still get through. Then protect your battery. Lower the screen, close other apps, and stop checking it every few seconds. Your phone is a lifeline, not a torch. Now the light is nearly gone. An owl calls. The shapes between the trees start to look like things they are not. Fear gets loud after dark. Give your hands a job, because a simple task can quiet your mind and keep you safer. If this is helping you feel more prepared, give the video a like and subscribe, so these simple steps reach other hikers too. Decision number three. Stay, and prepare for the night before you feel cold. Put on your warm layer and rain jacket early. The ground pulls heat from your body. Sit on your backpack, dry branches, or a folded layer, and keep your hat on. Choose shelter close by, away from water and from dead branches overhead. Stay where searchers can still see and hear you. Why stay? Searchers usually begin near your planned route and last known point. A person who stops moving is a much smaller puzzle. Use your whistle. Three sharp blasts, then listen. A whistle carries farther than your voice and takes far less energy. Repeat it from time to time. Three of anything is widely understood as a call for help. Skip a campfire unless you know it is legal and safe to make one. A rescue should never begin a wildfire. Hours pass. You sip water, move your toes, and keep your head covered. The cold is uncomfortable, but you are ready for it. Then, far away, you hear it. A whistle. And a voice calling your name. Do not run toward it. Stay by your shelter, give three blasts, and point your light toward the sound. The lights grow brighter. A rescuer steps through the ferns and smiles. You are cold, tired, and completely found. Before your next walk, tell a friend your route and return time. Carry a whistle, a light, and one warm layer. Download an offline map too, and learn to use a compass. Good habits begin long before the trail disappears. You did not find your way out by force. You stayed calm, asked for help early, and made yourself easy to find. What would YOU have done? Leave a comment below, and stick around, because next time: You Just Fell Through the Ice: What Would You Do?",
+    "description": "The trail was right behind you a few minutes ago. Now every tree looks the same, the light is fading, and your phone shows one weak bar. What you do next decides how easy you will be to find.\n\nThis video follows the first three moves after you realise you are lost. You will learn the STOP method (Stop, Think, Observe, Plan), why walking faster usually makes the problem bigger, how to use a call to emergency services while your battery still lasts, and why staying near your last known area helps rescuers. We also cover the three-blast whistle signal, staying warm and dry before you get cold, making yourself visible, and what to tell a friend before you ever leave home.\n\nThis is practical advice for day hikers, dog walkers, mushroom pickers, and campers. It is general information, not a replacement for a navigation course or instructions from emergency services. In an emergency, call your local number and follow what the operator tells you. Share it with anyone who likes to wander a little off the path.",
+    "tags": [
+      "lost in forest",
+      "hiking safety",
+      "STOP rule",
+      "survival whistle",
+      "search and rescue",
+      "night in woods"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "You turn around, and the trail is gone. The sun is almost down, the air is getting cold, and every tree looks exactly the same.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail turning in place among identical tall trees, low orange dusk light, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "worried",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Five minutes ago you stepped off the path for a better view. Now you cannot say which direction you came from.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie standing in dense undergrowth looking back over his shoulder, fading light, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "worried",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Your mind offers a simple answer. Walk faster. The path must be just over there. That thought is how short mistakes become long nights.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail leaning forward to push through ferns, shadows deepening, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Every hurried step can carry you farther from the place where people will look. In poor light, it is also easy to trip.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie stepping over a fallen log in dim blue light, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Decision number one is the hardest, because it feels like doing nothing. Stop. Sit down if you can, and drink some water.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail sitting on a fallen log holding a water bottle, quiet forest around, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "forest",
+          "objects": [
+            "backpack",
+            "water_bottle"
+          ]
+        }
+      },
+      {
+        "narration": "Rescuers teach a simple word for this moment: STOP. It means stop, think, observe, and plan.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie sitting on a rock with eyes on the forest, thinking, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Think about your last certain point. A bridge, a sign, a fork in the trail. When were you there, and what did you pass?",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail unfolding a paper map on her knees, trees behind, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "forest",
+          "objects": [
+            "map",
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Now observe. Listen for a road or voices. Look for trail markers, footprints, or your own path through the leaves, without wandering off.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie standing still with head tilted, listening in the quiet woods, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "If the trail is clearly in sight, mark where you are and check it carefully. If you are guessing, do not move.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail tying a bright orange cloth to a branch beside her resting spot, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Decision number two. Tell someone now, while you still have daylight and battery. Call your local emergency number. This is what it is for.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie holding a phone to his ear in a small clearing, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "clearing",
+          "objects": [
+            "phone",
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Across Europe that number is one one two. In the United States and Canada it is nine one one. Know yours.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail looking at her phone screen, map beside her on a stump, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "forest",
+          "objects": [
+            "phone",
+            "map"
+          ]
+        }
+      },
+      {
+        "narration": "Give your location if your phone can show it. Describe where you started, what you are wearing, and whether anyone is with you.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie speaking into his phone while pointing to a map, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "forest",
+          "objects": [
+            "phone",
+            "map"
+          ]
+        }
+      },
+      {
+        "narration": "Signal is weak? A short text to the emergency number works in some areas, and a message to a trusted contact may still get through.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail standing in a gap between trees holding her phone, staying close to her pack, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "hopeful",
+          "background": "clearing",
+          "objects": [
+            "phone",
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Then protect your battery. Lower the screen, close other apps, and stop checking it every few seconds. Your phone is a lifeline, not a torch.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie slipping his phone into an inside jacket pocket, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "forest",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Now the light is nearly gone. An owl calls. The shapes between the trees start to look like things they are not.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail sitting against a large tree trunk in deep blue twilight, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Fear gets loud after dark. Give your hands a job, because a simple task can quiet your mind and keep you safer.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie laying out a tarp between two trees at twilight, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "forest",
+          "objects": [
+            "tarp",
+            "rope"
+          ]
+        }
+      },
+      {
+        "narration": "If this is helping you feel more prepared, give the video a like and subscribe, so these simple steps reach other hikers too.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "calm wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail walking a clear marked forest trail in daylight, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Decision number three. Stay, and prepare for the night before you feel cold. Put on your warm layer and rain jacket early.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie zipping up a warm jacket beside his backpack, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "forest",
+          "objects": [
+            "jacket",
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "The ground pulls heat from your body. Sit on your backpack, dry branches, or a folded layer, and keep your hat on.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail sitting on her backpack under a tree, wearing a warm hat, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "forest",
+          "objects": [
+            "backpack",
+            "hat"
+          ]
+        }
+      },
+      {
+        "narration": "Choose shelter close by, away from water and from dead branches overhead. Stay where searchers can still see and hear you.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie under a simple tarp shelter on dry ground among healthy trees, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "forest",
+          "objects": [
+            "tarp"
+          ]
+        }
+      },
+      {
+        "narration": "Why stay? Searchers usually begin near your planned route and last known point. A person who stops moving is a much smaller puzzle.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "very wide shot from a hillside showing a small light where a woman in a rust-orange rain jacket, black backpack and dark ponytail waits in a vast forest, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "hopeful",
+          "background": "forest",
+          "objects": [
+            "flashlight"
+          ]
+        }
+      },
+      {
+        "narration": "Use your whistle. Three sharp blasts, then listen. A whistle carries farther than your voice and takes far less energy.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie holding a whistle, listening in the darkness with a soft flashlight glow, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "forest",
+          "objects": [
+            "whistle",
+            "flashlight"
+          ]
+        }
+      },
+      {
+        "narration": "Repeat it from time to time. Three of anything is widely understood as a call for help.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail blowing an orange whistle beside her tarp shelter at night, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "forest",
+          "objects": [
+            "whistle",
+            "tarp"
+          ]
+        }
+      },
+      {
+        "narration": "Skip a campfire unless you know it is legal and safe to make one. A rescue should never begin a wildfire.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie sitting wrapped in layers with a small flashlight, no fire, calm night, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "forest",
+          "objects": [
+            "flashlight",
+            "jacket"
+          ]
+        }
+      },
+      {
+        "narration": "Hours pass. You sip water, move your toes, and keep your head covered. The cold is uncomfortable, but you are ready for it.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail curled in warm layers under the tarp, moonlight through branches, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "forest",
+          "objects": [
+            "tarp",
+            "jacket"
+          ]
+        }
+      },
+      {
+        "narration": "Then, far away, you hear it. A whistle. And a voice calling your name.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie sitting up suddenly, looking toward a distant light between the trees, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "hopeful",
+          "background": "forest",
+          "objects": [
+            "flashlight"
+          ]
+        }
+      },
+      {
+        "narration": "Do not run toward it. Stay by your shelter, give three blasts, and point your light toward the sound.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail standing beside her shelter shining a flashlight toward distant lights, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "forest",
+          "objects": [
+            "flashlight",
+            "whistle"
+          ]
+        }
+      },
+      {
+        "narration": "The lights grow brighter. A rescuer steps through the ferns and smiles. You are cold, tired, and completely found.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie greeting a mountain rescue volunteer in a red jacket at dawn, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Before your next walk, tell a friend your route and return time. Carry a whistle, a light, and one warm layer.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail packing a whistle, flashlight and jacket at a car in morning light, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "roadside",
+          "objects": [
+            "whistle",
+            "flashlight",
+            "jacket",
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Download an offline map too, and learn to use a compass. Good habits begin long before the trail disappears.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie practising with a map and compass at a campsite table, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "campsite",
+          "objects": [
+            "map",
+            "compass"
+          ]
+        }
+      },
+      {
+        "narration": "You did not find your way out by force. You stayed calm, asked for help early, and made yourself easy to find.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail walking out of the forest into open morning sunlight, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "clearing",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "What would YOU have done? Leave a comment below, and stick around, because next time: You Just Fell Through the Ice: What Would You Do?",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie sitting on a car bumper with a warm drink at sunrise, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "roadside",
+          "objects": [
+            "car",
+            "backpack"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "survivor_woman",
+      "action": "medium-wide cinematic shot with a woman in a rust-orange rain jacket, black backpack and dark ponytail on the right side of the frame, holding a flashlight and looking around in a dark blue forest at dusk, deep open shadows on the left, photorealistic documentary wilderness photography, 35mm lens, natural light",
+      "expression": "worried",
+      "background": "forest",
+      "objects": [
+        "flashlight",
+        "backpack"
+      ]
+    }
+  },
+  "short": {
+    "title": "Lost in the Woods? Stop Walking",
+    "narration": "The trail has vanished and it's getting dark. Your next hurried step could be the biggest mistake. Stop. If you are only guessing the way, walking can take you farther from the people searching. Call your emergency number while you have battery, and describe where you started and what you're wearing. Put on your warm layer now, before you start to shiver, and sit off the cold ground. Then blow three sharp whistle blasts, pause, and listen for a reply. It can happen on a short mushroom walk, barely beyond the car park. Always carry that whistle. For the full night-time plan, watch the long video on my channel. Follow for more survival decisions that bring you home.",
+    "description": "You step off the trail for one photo, look up, and nothing is familiar. The urge to hurry is powerful, especially when the light is going.\n\nThis Short teaches one decision that can change the whole evening: stop walking. You will hear why moving in a guess can take you away from searchers, what to do with your phone while it still has power, and how three whistle blasts help people find you. The example is one many of us know: a quick shortcut in a local wood that suddenly looks different on the way back.\n\nIf you can clearly see the trail, go back with care. If you are not sure, stay where you are, call your emergency number, and keep warm. The full video on the channel walks through the STOP method, preparing for darkness, and what to do when you hear searchers. Send it to the friend who always suggests taking the shortcut.",
+    "tags": [
+      "lost in woods",
+      "hiking safety",
+      "STOP rule",
+      "survival whistle",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "The trail has vanished and it's getting dark. Your next hurried step could be the biggest mistake.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide vertical shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie standing alone among dim trees at dusk, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "worried",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Stop. If you are only guessing the way, walking can take you farther from the people searching.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail stopped beside a fallen log, deliberately still, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "forest",
+          "objects": [
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Call your emergency number while you have battery, and describe where you started and what you're wearing.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie speaking on a phone in a small clearing, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "clearing",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Put on your warm layer now, before you start to shiver, and sit off the cold ground.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail in a warm jacket sitting on her backpack, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "forest",
+          "objects": [
+            "jacket",
+            "backpack"
+          ]
+        }
+      },
+      {
+        "narration": "Then blow three sharp whistle blasts, pause, and listen for a reply.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie blowing a whistle with a flashlight beside him, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "forest",
+          "objects": [
+            "whistle",
+            "flashlight"
+          ]
+        }
+      },
+      {
+        "narration": "It can happen on a short mushroom walk, barely beyond the car park. Always carry that whistle.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail with a small basket walking from a parked car into autumn woods, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "forest",
+          "objects": [
+            "car",
+            "whistle"
+          ]
+        }
+      },
+      {
+        "narration": "For the full night-time plan, watch the long video on my channel.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie under a tarp with a warm flashlight glow, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "forest",
+          "objects": [
+            "tarp",
+            "flashlight"
+          ]
+        }
+      },
+      {
+        "narration": "Follow for more survival decisions that bring you home.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a rust-orange rain jacket, black backpack and dark ponytail walking out of the woods at sunrise, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "clearing",
+          "objects": [
+            "backpack"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "survivor_man",
+      "action": "vertical medium-wide cinematic shot of a man in an olive-green outdoor jacket, dark backpack and grey beanie holding a flashlight in a deep blue forest at dusk, tall trees all around, photorealistic documentary wilderness photography, 35mm lens, natural light",
+      "expression": "worried",
+      "background": "forest",
+      "objects": [
+        "flashlight",
+        "backpack"
+      ]
+    }
+  }
+}

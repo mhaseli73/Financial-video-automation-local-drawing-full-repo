@@ -1,0 +1,600 @@
+{
+  "id": "finance_007",
+  "enabled": true,
+  "title": "Snowed In Inside Your Car: Stay or Walk for Help?",
+  "theme": "Wilderness Survival",
+  "topic_angle": "Surviving a night stranded in a vehicle during a blizzard",
+  "style": "problem_solution",
+  "thumb_text": "STAY OR WALK?",
+  "thumb_highlight": "STAY",
+  "long": {
+    "title": "Snowed In Inside Your Car: Stay or Walk for Help?",
+    "narration": "Your wheels spin, the engine strains, and the car stops. Outside, the road has vanished into a wall of blowing white snow. Your phone shows one bar. The fuel gauge shows half. And the temperature outside is falling fast. Then you see it, or think you see it: a light, maybe a farmhouse, just across the field. It looks like a five minute walk. Your hand moves to the door handle. This is the most important moment of the night. In a blizzard, distance lies. The light can disappear, your tracks can fill, and you can walk in circles within minutes. Decision number one. Stay with the car. It blocks the wind, and it is far easier for rescuers to find than you. Leave only if a safe shelter is very close, clearly visible, and you are sure you can reach it. In whiteout, stay. Decision number two. Call for help now. Give your road, direction, last town or marker, and how many people are with you. Share your location from your phone if you can. Then ask how long help may take, and follow the advice you hear. Now save power. Lower the screen, close apps, and agree on one check-in time with a friend or family member. Switch on your hazard lights when a vehicle could be near, and tie something bright, ideally red, to the antenna or door. Step out only when you must, hold on to the car, and get back in quickly, before your clothes get wet. Hours may pass. The windows frost over. Your fingers stiffen, and the warm engine starts to sound very tempting. Here is the hidden danger. If snow blocks the exhaust pipe, carbon monoxide can fill the car. You cannot see or smell it. Decision number three. Clear the exhaust pipe before you start the engine, and check it again as snow builds up. Then run the engine and heater for about ten minutes each hour, not all night. Open a window slightly on the sheltered side. If you find this useful, like the video and subscribe. Someone you know may face a snowy road this winter. At night, turn on the inside light while the engine runs. It helps rescuers spot you and uses little power. If you drive an electric car, there is no exhaust pipe to clear, but heat uses battery. Warm the seats and use it wisely. Add layers. Cover your head, hands, and feet. Use blankets, spare clothes, or even floor mats to trap warmth. Move your arms, legs, fingers, and toes every so often. Small movements help your circulation without making you sweat. Sip water and eat a little. If there are others with you, sit close and take turns sleeping. Watch for strong shivering, confusion, or numb skin. If they appear, call emergency services again and say so clearly. Headache, dizziness, or sudden sleepiness with the engine running can mean fumes. Turn it off, get fresh air, and call. The wind howls until early morning. You keep your routine: check the pipe, warm the car, move, and wait. Slowly the sky turns pale. The snow stops. Now you can raise the hood to show that you need help. Far down the road, an orange light begins to flash. It is a snow plow, with a rescue truck behind it. You are tired and stiff, but warm enough, and exactly where you said you would be. That farm light? It was much farther away than it looked, across a ditch hidden under the snow. Before winter trips, pack blankets, warm clothes, water, food, a torch, a shovel, and a phone charger. Keep the tank well filled, check warnings, and tell someone your route. Sometimes the best decision is not to drive. You survived by choosing patience: stay, signal, clear the pipe, and ration the heat. What would YOU have done? Leave a comment below. And to be ready for the next emergency, subscribe so you don't miss what comes next.",
+    "description": "The wheels spin, the car stops, and the road disappears into white. You think you saw a farm light a little way back. It would be easy to open the door and walk toward it. Should you?\n\nThis video takes you through a night stranded in a blizzard and the first three decisions: stay with the vehicle, call and make yourself visible, and stay warm without letting exhaust fumes into the cabin. You will learn why walking in blowing snow is so risky, how often to run the engine, why the exhaust pipe must be clear, how to save your phone and fuel, and what belongs in a winter car kit.\n\nThe advice follows winter safety guidance from weather and emergency agencies. Electric cars have no exhaust, but battery range still matters. Always follow instructions from emergency services, and check road warnings before you travel. The safest blizzard is often the one you watch from home. Watch before winter arrives and share it with a driver you care about.",
+    "tags": [
+      "winter driving",
+      "stranded in car",
+      "blizzard survival",
+      "car emergency kit",
+      "carbon monoxide",
+      "snowstorm safety"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "Your wheels spin, the engine strains, and the car stops. Outside, the road has vanished into a wall of blowing white snow.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a car stuck in deep snow on a rural road at dusk with a woman in a red winter parka and cream knit hat inside behind the windscreen, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Your phone shows one bar. The fuel gauge shows half. And the temperature outside is falling fast.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium shot through the side window of a man in a navy blue winter parka and grey beanie in the driver seat looking at a phone, snow blowing outside, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "worried",
+          "background": "roadside",
+          "objects": [
+            "car",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Then you see it, or think you see it: a light, maybe a farmhouse, just across the field.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot from behind a woman in a red winter parka and cream knit hat inside the car looking at a faint distant light across a snowy field, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "hopeful",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "It looks like a five minute walk. Your hand moves to the door handle. This is the most important moment of the night.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium shot of a man in a navy blue winter parka and grey beanie inside the car with a hand near the door handle, snow swirling outside, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "In a blizzard, distance lies. The light can disappear, your tracks can fill, and you can walk in circles within minutes.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "very wide shot of a whiteout snowfield where a car is barely visible, a woman in a red winter parka and cream knit hat seen through the window, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "worried",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Decision number one. Stay with the car. It blocks the wind, and it is far easier for rescuers to find than you.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in a navy blue winter parka and grey beanie closing the car door and settling back into the seat, car half covered in snow, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Leave only if a safe shelter is very close, clearly visible, and you are sure you can reach it. In whiteout, stay.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium shot of a woman in a red winter parka and cream knit hat inside the car looking calmly into dense white snow, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Decision number two. Call for help now. Give your road, direction, last town or marker, and how many people are with you.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in a navy blue winter parka and grey beanie speaking on a phone inside a car with a map on his lap, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "roadside",
+          "objects": [
+            "phone",
+            "map",
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Share your location from your phone if you can. Then ask how long help may take, and follow the advice you hear.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium shot of a woman in a red winter parka and cream knit hat looking at her phone screen in the lit car interior, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "roadside",
+          "objects": [
+            "phone",
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Now save power. Lower the screen, close apps, and agree on one check-in time with a friend or family member.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium shot of a man in a navy blue winter parka and grey beanie putting the phone inside his parka in the car, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "roadside",
+          "objects": [
+            "phone",
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Switch on your hazard lights when a vehicle could be near, and tie something bright, ideally red, to the antenna or door.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a red winter parka and cream knit hat standing right beside her car tying a red cloth to the antenna in light snow, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Step out only when you must, hold on to the car, and get back in quickly, before your clothes get wet.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in a navy blue winter parka and grey beanie moving along the side of a snowy car with one hand on the roof, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Hours may pass. The windows frost over. Your fingers stiffen, and the warm engine starts to sound very tempting.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium shot of a woman in a red winter parka and cream knit hat in a frosted car interior rubbing her gloved hands, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "worried",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Here is the hidden danger. If snow blocks the exhaust pipe, carbon monoxide can fill the car. You cannot see or smell it.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in a navy blue winter parka and grey beanie standing behind a snowbound car looking at the buried rear end, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Decision number three. Clear the exhaust pipe before you start the engine, and check it again as snow builds up.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a red winter parka and cream knit hat clearing snow away from the car exhaust pipe with a gloved hand, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Then run the engine and heater for about ten minutes each hour, not all night. Open a window slightly on the sheltered side.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium shot of a man in a navy blue winter parka and grey beanie in the driver seat with the window open a little and interior light on, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "If you find this useful, like the video and subscribe. Someone you know may face a snowy road this winter.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "peaceful wide shot of a car on a clear winter road with a woman in a red winter parka and cream knit hat standing beside it in sunshine, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "At night, turn on the inside light while the engine runs. It helps rescuers spot you and uses little power.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide night shot of a snowbound car with warm interior light and a man in a navy blue winter parka and grey beanie inside, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "If you drive an electric car, there is no exhaust pipe to clear, but heat uses battery. Warm the seats and use it wisely.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium shot of a woman in a red winter parka and cream knit hat in a modern electric car interior wrapped in a blanket, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Add layers. Cover your head, hands, and feet. Use blankets, spare clothes, or even floor mats to trap warmth.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium shot of a man in a navy blue winter parka and grey beanie in the back seat wrapped in a sleeping bag and wool hat, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "roadside",
+          "objects": [
+            "car",
+            "hat"
+          ]
+        }
+      },
+      {
+        "narration": "Move your arms, legs, fingers, and toes every so often. Small movements help your circulation without making you sweat.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium shot of a woman in a red winter parka and cream knit hat stretching her arms inside the car under a blanket, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Sip water and eat a little. If there are others with you, sit close and take turns sleeping.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium shot of a man in a navy blue winter parka and grey beanie and a passenger sharing a thermos and a snack bar inside the car, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "roadside",
+          "objects": [
+            "water_bottle",
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Watch for strong shivering, confusion, or numb skin. If they appear, call emergency services again and say so clearly.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium shot of a woman in a red winter parka and cream knit hat attentively checking on a companion wrapped in blankets while holding a phone, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "roadside",
+          "objects": [
+            "phone",
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Headache, dizziness, or sudden sleepiness with the engine running can mean fumes. Turn it off, get fresh air, and call.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in a navy blue winter parka and grey beanie opening the car door to fresh cold air with the engine off, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "alert",
+          "background": "roadside",
+          "objects": [
+            "car",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The wind howls until early morning. You keep your routine: check the pipe, warm the car, move, and wait.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide night shot of a car under snow with a soft glow, a woman in a red winter parka and cream knit hat awake inside, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Slowly the sky turns pale. The snow stops. Now you can raise the hood to show that you need help.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in a navy blue winter parka and grey beanie lifting the hood of a snow-covered car under a clearing dawn sky, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "hopeful",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Far down the road, an orange light begins to flash. It is a snow plow, with a rescue truck behind it.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "very wide shot of a snow plow with flashing orange light approaching, a woman in a red winter parka and cream knit hat waving beside her car, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "hopeful",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "You are tired and stiff, but warm enough, and exactly where you said you would be.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in a navy blue winter parka and grey beanie wrapped in a blanket talking to a rescuer beside a truck, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "That farm light? It was much farther away than it looked, across a ditch hidden under the snow.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide clear morning shot of a woman in a red winter parka and cream knit hat looking across a vast snowy field with a farmhouse far away, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Before winter trips, pack blankets, warm clothes, water, food, a torch, a shovel, and a phone charger.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in a navy blue winter parka and grey beanie loading blankets and a backpack into a car trunk in a driveway, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "roadside",
+          "objects": [
+            "car",
+            "backpack",
+            "flashlight"
+          ]
+        }
+      },
+      {
+        "narration": "Keep the tank well filled, check warnings, and tell someone your route. Sometimes the best decision is not to drive.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a red winter parka and cream knit hat at home looking out at falling snow with car keys set aside, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "cabin",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "You survived by choosing patience: stay, signal, clear the pipe, and ration the heat.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a man in a navy blue winter parka and grey beanie sitting safely by a cabin window with a warm drink, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "cabin",
+          "objects": []
+        }
+      },
+      {
+        "narration": "What would YOU have done? Leave a comment below. And to be ready for the next emergency, subscribe so you don't miss what comes next.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a red winter parka and cream knit hat standing on a cabin porch at golden hour over fresh snow, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "cabin",
+          "objects": []
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "survivor_woman",
+      "action": "medium-wide cinematic shot with a woman in a red winter parka and cream knit hat on the right side of the frame, standing by the open door of a car stuck in deep snow, whiteout fields on the left, photorealistic documentary wilderness photography, 35mm lens, natural light",
+      "expression": "worried",
+      "background": "roadside",
+      "objects": [
+        "car"
+      ]
+    }
+  },
+  "short": {
+    "title": "Stuck in a Blizzard? Stay in the Car",
+    "narration": "Your car is stuck in a blizzard, and you can see a light across the field. Don't walk. In blowing snow you can lose your direction fast. Your car is shelter, and it is easier to find. Call for help, give your location, and tie something bright to the car. Before starting the engine, clear the exhaust pipe, because trapped fumes can be deadly. Then run the engine about ten minutes each hour, with a window open slightly. Even your normal drive home could end this way, so always keep a warm blanket in the boot. The full overnight plan is in the long video on my channel. Follow for more survival decisions this winter.",
+    "description": "Your car is buried on a white road and you think you can see a house light. Walking to it may feel like action, but a blizzard can hide the way in moments.\n\nThis Short teaches one rule: stay with your car unless safe shelter is very close and clearly visible. You will hear why the vehicle helps rescuers find you, how to use your engine carefully, and why a blocked exhaust pipe is dangerous. It can happen on an ordinary drive home from work, just a few kilometres from town.\n\nCall emergency services, give your location and follow their advice. A blanket, warm layers, water and a charger in the boot can make a long wait much easier. The full video on the channel walks through signalling, saving fuel and battery, staying warm, and warning signs during a night in the snow. Share it with someone who drives rural roads in winter.",
+    "tags": [
+      "blizzard survival",
+      "winter driving",
+      "stranded in car",
+      "carbon monoxide",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "Your car is stuck in a blizzard, and you can see a light across the field. Don't walk.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide vertical shot of a man in a navy blue winter parka and grey beanie in a snowbound car looking at a faint distant light, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "tense",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "In blowing snow you can lose your direction fast. Your car is shelter, and it is easier to find.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a car in whiteout with a woman in a red winter parka and cream knit hat inside, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "worried",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Call for help, give your location, and tie something bright to the car.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium-wide shot of a man in a navy blue winter parka and grey beanie tying a red cloth to the car antenna, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "determined",
+          "background": "roadside",
+          "objects": [
+            "car",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Before starting the engine, clear the exhaust pipe, because trapped fumes can be deadly.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a red winter parka and cream knit hat clearing snow from the exhaust pipe, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "focused",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Then run the engine about ten minutes each hour, with a window open slightly.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "survivor_man",
+          "action": "medium shot of a man in a navy blue winter parka and grey beanie inside the car, window open a little, interior light on, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Even your normal drive home could end this way, so always keep a warm blanket in the boot.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "medium-wide shot of a woman in a red winter parka and cream knit hat placing a blanket in a car trunk outside a house, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "The full overnight plan is in the long video on my channel.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "survivor_man",
+          "action": "wide shot of a softly lit car under falling snow with a man in a navy blue winter parka and grey beanie inside, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "calm",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      },
+      {
+        "narration": "Follow for more survival decisions this winter.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "survivor_woman",
+          "action": "wide shot of a woman in a red winter parka and cream knit hat waving to an approaching snow plow at dawn, photorealistic documentary wilderness photography, 35mm lens, natural light",
+          "expression": "relieved",
+          "background": "roadside",
+          "objects": [
+            "car"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "survivor_man",
+      "action": "vertical medium-wide cinematic shot of a man in a navy blue winter parka and grey beanie beside a car half buried in snow, faint distant light across a whiteout field, photorealistic documentary wilderness photography, 35mm lens, natural light",
+      "expression": "worried",
+      "background": "roadside",
+      "objects": [
+        "car"
+      ]
+    }
+  }
+}
