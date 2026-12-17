@@ -6,10 +6,8 @@ video renderer expects. Images already on disk are skipped (cached) unless
 FORCE_REGENERATE=1 is set.
 
 Style: Cinematic, photorealistic, non-violent wilderness documentary photography.
-No cartoons. No close-ups. Both male and female survivors.
-No blood, no gore, no physical contact.
-Emotional and postural coherence is enforced: tense/alarmed/cautious during danger,
-never smiling/laughing/relaxed while a threat is active.
+No cartoons. No close-ups. Both male and female survivors. No blood or gore.
+Cloudflare enforces: prompt length must be <= 2048 characters.
 """
 import base64
 import os
@@ -31,26 +29,36 @@ ENDPOINT = (
 )
 FORCE = os.getenv("FORCE_REGENERATE", "0") == "1"
 
-# Survival Channel Style:
-# Cinematic, realistic, non-violent, environmental shots.
-# Emotional coherence + no smiling in danger.
+# Hard limit from Cloudflare: prompt must be <= 2048 characters.
+MAX_PROMPT_CHARS = 2000
+
+# Survival Channel Style: Cinematic, realistic, non-violent, environmental shots.
 STYLE_PREFIX = (
     "Cinematic documentary photography, ultra-realistic, "
-    "medium-wide environmental shot showing the subject and surrounding terrain, "
+    "medium-wide environmental shot, showing the subject and surrounding terrain, "
     "natural dramatic outdoor lighting, 35mm lens, "
     "tense, authentic, raw and realistic, "
-    "strong authentic emotional expression matching the emergency situation, "
+    "strong authentic emotional expression matching the emergency, "
     "urgent or cautious body language, "
 )
+
 STYLE_SUFFIX = (
     ", clear environmental focal point, "
-    "strong authentic emotional expression matching the danger, "
-    "urgent, cautious, alert or tense body language, "
+    "expression and posture match the danger, "
     "no smiling, no laughing, no casual relaxed pose during danger, "
-    "absolutely no text, no letters, no numbers, no words, "
+    "no text, no letters, no numbers, no words, "
     "no signature, no watermark, no logo, "
     "no blood, no wounds, no injuries, no gore, no violence, "
     "no weapons, no physical contact between human and animal"
+)
+
+# Thumbnail-specific instruction kept short so the total prompt stays <= 2000 chars.
+THUMBNAIL_INSTRUCTION = (
+    "Thumbnail: main person on the RIGHT side, medium shot with face visible and "
+    "alarmed, tense, worried, serious or cautious expression (never smiling or laughing), "
+    "the dangerous threat clearly visible on the LEFT or in the background at a safe "
+    "non-violent distance, uncluttered open area on the left for text, strong contrast, "
+    "dramatic natural lighting, no blood, no injuries, no physical contact, no close-up. "
 )
 
 
@@ -62,29 +70,42 @@ def _as_list(value):
     return list(value)
 
 
+def _short(text, max_len):
+    """Trim text at the nearest space to at most max_len characters."""
+    text = str(text or "").strip()
+    if len(text) <= max_len:
+        return text
+    cut = text[:max_len]
+    if " " in cut:
+        cut = cut.rsplit(" ", 1)[0]
+    return cut.rstrip(",.;: ") + "."
+
+
+def _fit_prompt(body: str, suffix: str) -> str:
+    """Return body + suffix, guaranteed <= MAX_PROMPT_CHARS, preserving suffix."""
+    budget = MAX_PROMPT_CHARS - len(suffix)
+    if budget < 100:
+        budget = 100
+    if len(body) > budget:
+        body = body[:budget]
+        if " " in body:
+            body = body.rsplit(" ", 1)[0]
+        body = body.rstrip(",.;: ") + ". "
+    return (body + suffix)[:MAX_PROMPT_CHARS]
+
+
 def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
     """Convert a scene's visual dict into a cinematic survival image prompt."""
     character = str(visual.get("character", "survivor_man")).lower()
-    action = str(visual.get("action", "")).strip()
-    expression = str(visual.get("expression", "tense")).strip()
-    background = str(visual.get("background", "forest")).strip()
-    objects = _as_list(visual.get("objects"))
+    action = _short(visual.get("action", ""), 380)
+    expression = _short(visual.get("expression", "tense"), 60)
+    background = _short(visual.get("background", "forest"), 60)
+    objects = _as_list(visual.get("objects"))[:6]
 
     parts = [STYLE_PREFIX]
 
     if for_thumbnail:
-        parts.append(
-            "Thumbnail composition: main person on the RIGHT side of the frame, "
-            "medium shot with face clearly visible and showing an alarmed, tense, "
-            "worried, serious, or cautious expression (NEVER smiling, NEVER laughing, "
-            "NEVER relaxed or casual), "
-            "and the dangerous threat clearly visible and recognizable on the LEFT "
-            "or in the background at a safe non-violent distance. "
-            "Strong visual contrast, dramatic natural lighting, "
-            "uncluttered open area on the left for text overlay. "
-            "No blood, no injuries, no physical contact between human and animal, "
-            "no close-up. "
-        )
+        parts.append(THUMBNAIL_INSTRUCTION)
 
     if character in ("none", "object_only", "no_character"):
         if action:
@@ -95,33 +116,30 @@ def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
         subject = action or "standing in the environment"
         if character == "survivor_man":
             parts.append(
-                f"A photorealistic adult man hiker in an olive-green outdoor jacket, "
+                "A photorealistic adult man hiker in an olive-green outdoor jacket, "
                 f"dark backpack, and grey beanie {subject}. "
             )
         elif character == "survivor_woman":
             parts.append(
-                f"A photorealistic adult woman hiker in a rust-orange rain jacket, "
+                "A photorealistic adult woman hiker in a rust-orange rain jacket, "
                 f"black backpack, and dark ponytail {subject}. "
             )
         else:
             parts.append(f"A photorealistic adult hiker {subject}. ")
 
         parts.append(
-            f"The person is uninjured, alert, and has a {expression} expression. "
-            "The person's face and body language clearly show the emotion and tension "
-            "matching the immediate danger in the scene. "
-            "Tense, cautious, serious, focused posture; never smiling, never laughing, "
-            "never relaxed or casual during danger. "
-            "The person is facing or angled appropriately toward the threat. "
-            "Medium-wide environmental shot with full or upper body visible in the "
-            "terrain, not a close-up. "
+            f"The person is uninjured, alert, with a {expression} expression. "
+            "Face and body language clearly show tension matching the danger. "
+            "Facing or angled toward the threat. "
+            "Medium-wide environmental shot, full or upper body visible, not a close-up. "
         )
         if objects:
             parts.append(f"Including {', '.join(objects)}. ")
 
     parts.append(f"Setting: {background}. ")
-    parts.append(STYLE_SUFFIX)
-    return "".join(parts)
+
+    body = "".join(parts)
+    return _fit_prompt(body, STYLE_SUFFIX)
 
 
 def generate_image(prompt: str) -> bytes:
@@ -129,7 +147,12 @@ def generate_image(prompt: str) -> bytes:
 
     Handles 429 rate limiting and specific Error 4006 (Daily Quota Exhausted).
     Cloudflare flux-1-schnell accepts only prompt and steps (max 8).
+    Prompt length must be <= 2048 characters.
     """
+    if len(prompt) > 2048:
+        prompt = prompt[:2048].rsplit(" ", 1)[0]
+        print(f"  WARNING: prompt trimmed to {len(prompt)} chars for Cloudflare limit.")
+
     payload = {"prompt": prompt, "steps": 4}
     headers = {"Authorization": f"Bearer {CF_API_TOKEN}"}
 
@@ -146,7 +169,7 @@ def generate_image(prompt: str) -> bytes:
                 b64 = result.get("image") if isinstance(result, dict) else None
                 if not b64:
                     raise RuntimeError(f"No image in response: {str(data)[:300]}")
-                time.sleep(2)  # Prevent rapid-fire blocks
+                time.sleep(2)
                 return base64.b64decode(b64)
 
             if r.status_code == 429:
@@ -239,7 +262,7 @@ def main():
                 continue
 
             prompt = build_prompt(scene.get("visual", {}))
-            print(f"  [{video_type} scene {scene['scene_id']}] generating...")
+            print(f"  [{video_type} scene {scene['scene_id']}] generating (prompt {len(prompt)} chars)...")
             raw = generate_image(prompt)
             save_jpeg(raw, path, final_size)
             print(f"    -> {path.name}")
@@ -252,7 +275,7 @@ def main():
             cached += 1
         else:
             prompt = build_prompt(data.get("thumbnail_visual", {}), for_thumbnail=True)
-            print(f"  [{video_type} thumbnail] generating...")
+            print(f"  [{video_type} thumbnail] generating (prompt {len(prompt)} chars)...")
             raw = generate_image(prompt)
             save_jpeg(raw, thumb_path, final_size)
             print(f"    -> {thumb_path.name}")
