@@ -19,7 +19,7 @@ KEEP = {"decision_history.json", "bgm.mp3", "bgm1.mp3", "bgm2.mp3", "bgm3.mp3"}
 RESUME_HOURS = 12
 STEPS = [
     ("Select prepared video package", library_runner.main),
-    ("Draw local illustrations", visual_fetcher.main),
+    ("Generate scene illustrations", visual_fetcher.main),
     ("Generate voiceover", voiceover_generator.main),
     ("Render videos", video_renderer.main),
     ("Generate thumbnails", thumbnail_generator.main),
@@ -59,7 +59,7 @@ def clean_generated_files():
         # so tracked files under output/ are never touched by the cleanup pass.
         if item.suffix.lower() == ".mp3" or item.name in KEEP:
             continue
-        shutil.rmtree(item) if item.is_dir() else item.unlink() 
+        shutil.rmtree(item) if item.is_dir() else item.unlink()
 
 
 def run_pipeline():
