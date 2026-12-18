@@ -3,8 +3,10 @@
 The pictures are NOT animated. Each picture is a still illustration with a slow, smooth camera move
 (zoom in, zoom out, pan left/right, pan up/down), and neighbouring pictures blend with a soft crossfade.
 The camera move is calculated with sub-pixel precision for every frame, so slow pans do not jitter.
-Timing: each picture is shown while its part of the narration is spoken (the share of the real audio length
-is calculated from the text length and pauses).
+Timing: each picture is shown while its part of the narration is spoken.
+When per-scene audio clips exist (output/audio/{video_type}_scenes/), their REAL durations are used
+so variable TTS rate/pitch per scene cannot cause audio/image drift. Otherwise falls back to
+text-length weighting.
 """
 import math
 import os
@@ -89,6 +91,34 @@ def scene_weight(text):
 def scene_durations(scenes, total):
     weights = [max(1, scene_weight(s.get("narration", ""))) for s in scenes]
     return [total * w / sum(weights) for w in weights]
+
+
+def per_scene_audio_durations(scenes, scene_audio_dir: Path, total: float):
+    """
+    Read actual per-scene audio durations from scene_audio_dir.
+    Files expected: scene_{scene_id}_trim.mp3 (preferred) or scene_{scene_id}.mp3.
+    Returns None if any scene is missing, so caller can fall back to text-weight timing.
+    """
+    actual = []
+    for scene in scenes:
+        sid = scene.get("scene_id")
+        candidates = [
+            scene_audio_dir / f"scene_{sid}_trim.mp3",
+            scene_audio_dir / f"scene_{sid}.mp3",
+        ]
+        found = next((p for p in candidates if p.exists()), None)
+        if not found:
+            return None
+        clip = AudioFileClip(str(found))
+        try:
+            actual.append(float(clip.duration))
+        finally:
+            clip.close()
+    s = sum(actual)
+    if s <= 0:
+        return None
+    scale = total / s
+    return [d * scale for d in actual]
 
 
 def build_title_clip(text, is_vertical, color=(255, 235, 0), y_frac=0.5):
@@ -194,7 +224,21 @@ def main():
         scenes = load_json(output_dir / "scene_plans" / f"{video_type}_scene_plan.json")["scenes"]
         narration = AudioFileClip(str(audio_path))
         total = narration.duration + TAIL_SECONDS
-        durations = scene_durations(scenes, total)
+
+        # --- NEW: prefer real per-scene audio durations when present ---
+        # This prevents audio/image drift when TTS rate/pitch varies per scene.
+        scene_audio_dir = audio_dir / f"{video_type}_scenes"
+        durations = None
+        if scene_audio_dir.exists():
+            durations = per_scene_audio_durations(scenes, scene_audio_dir, total)
+
+        if durations is None:
+            durations = scene_durations(scenes, total)
+            print("  Timing: text-length fallback (per-scene audio clips not found).", flush=True)
+        else:
+            print(f"  Timing: real per-scene audio durations ({len(durations)} scenes).", flush=True)
+        # ---------------------------------------------------------------
+
         fade = min(fade, 0.5 * min(durations))
 
         clips, last_image, previous_motion, start = [], None, None, 0.0
@@ -222,7 +266,7 @@ def main():
             title = build_title_clip(topic_name, is_vertical, style["title_color"], style["title_y"]).set_start(0)
             visual_track = CompositeVideoClip([visual_track, title]).set_duration(total)
 
-        # CHANGED: pass package_id instead of style_id
+        # Pass package_id so music cycling follows package number.
         final_video = visual_track.set_audio(build_audio(narration, output_dir, total, package_id))
         output_video_path = output_dir / f"{video_type}_final_video.mp4"
 
