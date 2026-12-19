@@ -1,6 +1,6 @@
-
 import asyncio
 import os
+import re
 import subprocess
 import tempfile
 import time
@@ -31,8 +31,9 @@ VOICES = [
 # Format: (rate, pitch)
 #
 # IMPORTANT:
-# Edge TTS requires signed percentages:
-# +0%, +5%, -5%
+# Edge TTS requires signed percentages and signed pitch:
+#   rate:  +0%, +5%, -5%
+#   pitch: +0Hz, +3Hz, -2Hz
 #
 # Avoid excessively strong pitch/rate changes.
 # The objective is natural documentary narration.
@@ -56,10 +57,10 @@ EXPRESSION_PROSODY = {
 
     # ALERTNESS AND CAUTION
     "alert":         ("+7%",  "+2Hz"),
-    "cautious":      ("+3%",  "0Hz"),
+    "cautious":      ("+3%",  "+0Hz"),
     "watchful":      ("+3%",  "+1Hz"),
-    "focused":       ("+2%",  "0Hz"),
-    "attentive":     ("+2%",  "0Hz"),
+    "focused":       ("+2%",  "+0Hz"),
+    "attentive":     ("+2%",  "+0Hz"),
 
     # CONFIDENCE AND ACTION
     "determined":    ("+2%",  "-2Hz"),
@@ -107,7 +108,7 @@ EXPRESSION_PROSODY = {
     "disappointed":  ("-5%",  "-2Hz"),
 
     # DEFAULT
-    "neutral":       ("+0%",  "0Hz"),
+    "neutral":       ("+0%",  "+0Hz"),
 }
 
 
@@ -121,7 +122,7 @@ def get_prosody(expression):
 
     rate, pitch = EXPRESSION_PROSODY.get(
         expression,
-        ("+0%", "0Hz")
+        ("+0%", "+0Hz")
     )
 
     # Ensure Edge TTS always receives a valid signed rate.
@@ -129,13 +130,10 @@ def get_prosody(expression):
 
     if rate == "0%":
         rate = "+0%"
-
     elif rate and not rate.startswith(("+", "-")):
         rate = "+" + rate
 
     # Validate rate format.
-    import re
-
     if not re.fullmatch(r"[+-]\d+%", rate):
         print(
             f"  WARNING: Invalid rate for '{expression}'. "
@@ -144,14 +142,21 @@ def get_prosody(expression):
         )
         rate = "+0%"
 
+    # Ensure Edge TTS always receives a valid signed pitch.
+    pitch = str(pitch).strip()
+
+    # Auto-normalize unsigned pitch like "0Hz" or "2Hz" -> "+0Hz", "+2Hz"
+    if re.fullmatch(r"\d+Hz", pitch):
+        pitch = "+" + pitch
+
     # Validate pitch format.
-    if not re.fullmatch(r"[+-]\d+Hz", str(pitch)):
+    if not re.fullmatch(r"[+-]\d+Hz", pitch):
         print(
             f"  WARNING: Invalid pitch for '{expression}'. "
-            "Using 0Hz.",
+            "Using +0Hz.",
             flush=True
         )
-        pitch = "0Hz"
+        pitch = "+0Hz"
 
     return expression, rate, pitch
 
