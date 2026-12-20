@@ -1,0 +1,748 @@
+{
+  "id": "living_003",
+  "enabled": true,
+  "title": "Everyday Life in a Sherpa Village Above the Clouds",
+  "theme": "Living on the Edge — human life in extreme climates and remote communities",
+  "topic_angle": "A grounded documentary about daily life, the environmental challenge of altitude, steep travel routes, cold seasons, and distance from major services, and a documented local adaptation in Khumjung village in the Khumbu region of Nepal.",
+  "style": "Calm, observational, respectful documentary; photorealistic National Geographic-style visual direction; no sensationalism or exoticizing.",
+  "thumb_text": "LIFE ABOVE THE CLOUDS",
+  "thumb_highlight": "HIGH ALTITUDE",
+  "long": {
+    "title": "Everyday Life in a Sherpa Village Above the Clouds",
+    "narration": "At first light, Khumjung village in the Khumbu region of Nepal appears beneath the local sky, while Sherpa people of the Himalayan region, with East Asian features and dark hair begin the routines that make this settlement a home. The first impression may be the landscape, but the story is about households, relationships, work, and decisions made every day. Homes reflect the conditions around them: stone houses built close together along mountain paths, arranged to protect family life while remaining connected to the wider settlement. A wider view shows high slopes, narrow trails, and distant snow-covered Himalayan peaks; these features are not scenery alone, because they influence routes, work, and the rhythm of daily life. Inside a family home, the morning begins with a simple sequence: preparing food, checking supplies, and planning the day's responsibilities. Adults organise work around household needs, while children learn local routines through school, family responsibilities, and time spent with older relatives. Food combines locally available ingredients with products brought from shops or markets, reflecting both the environment and modern connections. A meal is more than fuel; it is a chance to exchange news, discuss plans, and keep several generations connected. Outside, residents judge the conditions before travelling, because altitude, steep travel routes, cold seasons, and distance from major services can turn an ordinary journey into a task requiring preparation. The practical distance to a school, clinic, market, or workplace depends on transport, weather, road quality, and the season. Many livelihoods are tied directly to the surroundings, including tourism services, guiding, farming, household work, and local trade; other residents work in education, services, trade, or transport. These activities depend on detailed local knowledge, built through experience and adjusted as families respond to changing conditions. Older residents often pass on skills and place knowledge, while younger people bring education, digital communication, and different career plans. A smartphone, vehicle, or modern tool can sit naturally beside long-established practices, because contemporary life is part of the community too. At the same time, wool clothing and stone-built homes remains visible, carrying practical value as well as memories, identity, and knowledge passed between generations. The central challenge is usually persistent rather than spectacular: managing altitude, steep travel routes, cold seasons, and distance from major services while still meeting the ordinary needs of a household. When thin air and difficult trails make even routine journeys physically demanding, people may change their schedules, protect supplies, adjust work, or postpone journeys until conditions improve. Households do not all respond in the same way; income, family size, age, access to transport, and personal choices matter. Neighbours and relatives can provide useful support through shared information, practical help, transport, or cooperation during demanding periods. One documented feature helps explain how residents adapt: Khumjung lies within the Sagarmatha National Park landscape of Nepal’s Khumbu region, a high-altitude Himalayan protected area. This is a specific response to the conditions of this place. That measure does not remove every difficulty, but it shows how practical design and accumulated experience can reduce particular problems. The community also changes over time, as families consider education, healthcare, employment, housing costs, and whether to remain locally. For younger residents, opportunities elsewhere may be attractive, while family ties and a sense of belonging can pull in another direction. The settlement contains both continuity and change: familiar materials and practices alongside newer buildings, equipment, vehicles, and communication. A visitor might focus on the dramatic surroundings, but residents also think about repairs, shopping, childcare, work, and tomorrow's weather. That ordinary perspective matters, because people here are not defined by hardship; their lives include ambitions, celebrations, humour, and routine concerns. Looking closely at the homes and paths reveals a system of adaptation shaped by geography, resources, family knowledge, and cooperation. The landscape sets real limits, yet residents respond with choices and tools suited to the conditions they actually experience. As daylight fades, households return to familiar spaces, prepare evening food, and talk through the tasks that remain for tomorrow. The next morning will bring many of the same responsibilities, although weather, seasons, and changing family circumstances alter the details. Life here is not one continuous emergency; it is a practical relationship between people, place, and the demands of time. For more documentary stories about communities living in challenging environments, watch the next episode and subscribe to Living on the Edge.",
+    "description": "A documentary look at everyday life in Khumjung village in the Khumbu region of Nepal, focusing on family routines, work, the local environment, and practical adaptations. The video distinguishes documented place facts from general description.\n\nVisuals in this video are AI-generated documentary-style images and are not photographs of the specific people or households shown.\n\nSources: https://snp.gov.np/uploads/download/1597001947.pdf | https://trade.ntb.gov.np/tourist-destination/everest-region-2/",
+    "tags": [
+      "Sherpa",
+      "Nepal",
+      "Himalayas",
+      "high altitude",
+      "Khumjung",
+      "documentary"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "At first light, Khumjung village in the Khumbu region of Nepal appears beneath the local sky, while Sherpa people of the Himalayan region, with East Asian features and dark hair begin the routines that make this settlement a home.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Sherpa people of the Himalayan region, with East Asian features and dark hair in the settlement, with high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; include traditional wool clothing and stone-built homes; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "The first impression may be the landscape, but the story is about households, relationships, work, and decisions made every day.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Sherpa people of the Himalayan region, with East Asian features and dark hair at home, with the local architecture and high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; include modern trekking equipment and school facilities; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "Homes reflect the conditions around them: stone houses built close together along mountain paths, arranged to protect family life while remaining connected to the wider settlement.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Sherpa people of the Himalayan region, with East Asian features and dark hair; show high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks and traditional wool clothing and stone-built homes; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "A wider view shows high slopes, narrow trails, and distant snow-covered Himalayan peaks; these features are not scenery alone, because they influence routes, work, and the rhythm of daily life.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Sherpa people of the Himalayan region, with East Asian features and dark hair, with practical tools and modern trekking equipment and school facilities; local setting remains high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "Inside a family home, the morning begins with a simple sequence: preparing food, checking supplies, and planning the day's responsibilities.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Sherpa people of the Himalayan region, with East Asian features and dark hair; show the landscape and traditional wool clothing and stone-built homes in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "Adults organise work around household needs, while children learn local routines through school, family responsibilities, and time spent with older relatives.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Sherpa people of the Himalayan region, with East Asian features and dark hair travelling or working, with high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks and a visible modern item: modern trekking equipment and school facilities; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "Food combines locally available ingredients with products brought from shops or markets, reflecting both the environment and modern connections.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Sherpa people of the Himalayan region, with East Asian features and dark hair; include a recognizable local building and traditional wool clothing and stone-built homes; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "A meal is more than fuel; it is a chance to exchange news, discuss plans, and keep several generations connected.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Sherpa people of the Himalayan region, with East Asian features and dark hair, local surroundings, and a contemporary item: modern trekking equipment and school facilities; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "Outside, residents judge the conditions before travelling, because altitude, steep travel routes, cold seasons, and distance from major services can turn an ordinary journey into a task requiring preparation.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Sherpa people of the Himalayan region, with East Asian features and dark hair in the settlement, with high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; include traditional wool clothing and stone-built homes; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "The practical distance to a school, clinic, market, or workplace depends on transport, weather, road quality, and the season.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Sherpa people of the Himalayan region, with East Asian features and dark hair at home, with the local architecture and high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; include modern trekking equipment and school facilities; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "Many livelihoods are tied directly to the surroundings, including tourism services, guiding, farming, household work, and local trade; other residents work in education, services, trade, or transport.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Sherpa people of the Himalayan region, with East Asian features and dark hair; show high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks and traditional wool clothing and stone-built homes; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "These activities depend on detailed local knowledge, built through experience and adjusted as families respond to changing conditions.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Sherpa people of the Himalayan region, with East Asian features and dark hair, with practical tools and modern trekking equipment and school facilities; local setting remains high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "Older residents often pass on skills and place knowledge, while younger people bring education, digital communication, and different career plans.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Sherpa people of the Himalayan region, with East Asian features and dark hair; show the landscape and traditional wool clothing and stone-built homes in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "A smartphone, vehicle, or modern tool can sit naturally beside long-established practices, because contemporary life is part of the community too.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Sherpa people of the Himalayan region, with East Asian features and dark hair travelling or working, with high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks and a visible modern item: modern trekking equipment and school facilities; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "At the same time, wool clothing and stone-built homes remains visible, carrying practical value as well as memories, identity, and knowledge passed between generations.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Sherpa people of the Himalayan region, with East Asian features and dark hair; include a recognizable local building and traditional wool clothing and stone-built homes; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "The central challenge is usually persistent rather than spectacular: managing altitude, steep travel routes, cold seasons, and distance from major services while still meeting the ordinary needs of a household.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Sherpa people of the Himalayan region, with East Asian features and dark hair, local surroundings, and a contemporary item: modern trekking equipment and school facilities; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "When thin air and difficult trails make even routine journeys physically demanding, people may change their schedules, protect supplies, adjust work, or postpone journeys until conditions improve.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Sherpa people of the Himalayan region, with East Asian features and dark hair in the settlement, with high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; include traditional wool clothing and stone-built homes; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "Households do not all respond in the same way; income, family size, age, access to transport, and personal choices matter.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Sherpa people of the Himalayan region, with East Asian features and dark hair at home, with the local architecture and high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; include modern trekking equipment and school facilities; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "Neighbours and relatives can provide useful support through shared information, practical help, transport, or cooperation during demanding periods.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Sherpa people of the Himalayan region, with East Asian features and dark hair; show high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks and traditional wool clothing and stone-built homes; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "One documented feature helps explain how residents adapt: Khumjung lies within the Sagarmatha National Park landscape of Nepal’s Khumbu region, a high-altitude Himalayan protected area. This is a specific response to the conditions of this place.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Sherpa people of the Himalayan region, with East Asian features and dark hair, with practical tools and modern trekking equipment and school facilities; local setting remains high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "That measure does not remove every difficulty, but it shows how practical design and accumulated experience can reduce particular problems.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Sherpa people of the Himalayan region, with East Asian features and dark hair; show the landscape and traditional wool clothing and stone-built homes in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "The community also changes over time, as families consider education, healthcare, employment, housing costs, and whether to remain locally.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Sherpa people of the Himalayan region, with East Asian features and dark hair travelling or working, with high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks and a visible modern item: modern trekking equipment and school facilities; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "For younger residents, opportunities elsewhere may be attractive, while family ties and a sense of belonging can pull in another direction.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Sherpa people of the Himalayan region, with East Asian features and dark hair; include a recognizable local building and traditional wool clothing and stone-built homes; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "The settlement contains both continuity and change: familiar materials and practices alongside newer buildings, equipment, vehicles, and communication.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Sherpa people of the Himalayan region, with East Asian features and dark hair, local surroundings, and a contemporary item: modern trekking equipment and school facilities; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "A visitor might focus on the dramatic surroundings, but residents also think about repairs, shopping, childcare, work, and tomorrow's weather.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Sherpa people of the Himalayan region, with East Asian features and dark hair in the settlement, with high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; include traditional wool clothing and stone-built homes; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "That ordinary perspective matters, because people here are not defined by hardship; their lives include ambitions, celebrations, humour, and routine concerns.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Sherpa people of the Himalayan region, with East Asian features and dark hair at home, with the local architecture and high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; include modern trekking equipment and school facilities; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "Looking closely at the homes and paths reveals a system of adaptation shaped by geography, resources, family knowledge, and cooperation.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Sherpa people of the Himalayan region, with East Asian features and dark hair; show high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks and traditional wool clothing and stone-built homes; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "The landscape sets real limits, yet residents respond with choices and tools suited to the conditions they actually experience.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Sherpa people of the Himalayan region, with East Asian features and dark hair, with practical tools and modern trekking equipment and school facilities; local setting remains high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "As daylight fades, households return to familiar spaces, prepare evening food, and talk through the tasks that remain for tomorrow.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Sherpa people of the Himalayan region, with East Asian features and dark hair; show the landscape and traditional wool clothing and stone-built homes in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "The next morning will bring many of the same responsibilities, although weather, seasons, and changing family circumstances alter the details.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Sherpa people of the Himalayan region, with East Asian features and dark hair travelling or working, with high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks and a visible modern item: modern trekking equipment and school facilities; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "Life here is not one continuous emergency; it is a practical relationship between people, place, and the demands of time.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Sherpa people of the Himalayan region, with East Asian features and dark hair; include a recognizable local building and traditional wool clothing and stone-built homes; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "For more documentary stories about communities living in challenging environments, watch the next episode and subscribe to Living on the Edge.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Sherpa people of the Himalayan region, with East Asian features and dark hair, local surroundings, and a contemporary item: modern trekking equipment and school facilities; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "people",
+      "action": "Horizontal 16:9 cinematic photorealistic documentary photograph of Sherpa people of the Himalayan region, with East Asian features and dark hair in a recognizable setting in Khumjung village in the Khumbu region of Nepal; high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; composition places the people on the RIGHT and leaves uncluttered negative space on the LEFT for title text; medium-wide shot, 35mm lens, natural light, authentic clothing and architecture, no text, no logos.",
+      "expression": "serious",
+      "background": "mountain_village",
+      "objects": [
+        "house",
+        "boots",
+        "clothing",
+        "rucksack",
+        "school_building"
+      ]
+    }
+  },
+  "short": {
+    "title": "Everyday Life in a Sherpa Village Above the Clouds #Shorts",
+    "narration": "In Khumjung village in the Khumbu region of Nepal, daily life follows the demands of the surrounding landscape. Homes use stone-built homes designed for a high mountain settlement, while families balance work, food, and school. Nearby steep trails connect stone houses beneath high ridgelines and snow-covered peaks shapes travel and livelihoods. The challenge is altitude, steep travel routes, cold seasons, and distance from major services; it sharpens when thin air and difficult trails make even routine journeys physically demanding. Residents combine local knowledge, cooperation, and modern tools. One documented adaptation: Khumjung lies within the Sagarmatha National Park landscape of Nepal’s Khumbu region, a high-altitude Himalayan protected area. It cannot solve everything, but it helps households adjust to local conditions. Watch the full documentary on Living on the Edge, and subscribe for more stories.",
+    "description": "A short introduction to daily life in Khumjung village in the Khumbu region of Nepal and one documented local adaptation.\n\nVisuals in this video are AI-generated documentary-style images and are not photographs of the specific people or households shown.\n\nSources: https://snp.gov.np/uploads/download/1597001947.pdf | https://trade.ntb.gov.np/tourist-destination/everest-region-2/",
+    "tags": [
+      "Sherpa",
+      "Nepal",
+      "Himalayas",
+      "high altitude",
+      "Khumjung",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "In Khumjung village in the Khumbu region of Nepal, daily life follows the demands of the surrounding landscape.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Sherpa people of the Himalayan region, with East Asian features and dark hair in the settlement, with high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; include traditional wool clothing and stone-built homes; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "Homes use stone-built homes designed for a high mountain settlement, while families balance work, food, and school.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Sherpa people of the Himalayan region, with East Asian features and dark hair at home, with the local architecture and high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; include modern trekking equipment and school facilities; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "Nearby steep trails connect stone houses beneath high ridgelines and snow-covered peaks shapes travel and livelihoods.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Sherpa people of the Himalayan region, with East Asian features and dark hair; show high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks and traditional wool clothing and stone-built homes; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "The challenge is altitude, steep travel routes, cold seasons, and distance from major services; it sharpens when thin air and difficult trails make even routine journeys physically demanding.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Sherpa people of the Himalayan region, with East Asian features and dark hair, with practical tools and modern trekking equipment and school facilities; local setting remains high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "Residents combine local knowledge, cooperation, and modern tools.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Sherpa people of the Himalayan region, with East Asian features and dark hair; show the landscape and traditional wool clothing and stone-built homes in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "One documented adaptation: Khumjung lies within the Sagarmatha National Park landscape of Nepal’s Khumbu region, a high-altitude Himalayan protected area.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Sherpa people of the Himalayan region, with East Asian features and dark hair travelling or working, with high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks and a visible modern item: modern trekking equipment and school facilities; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "It cannot solve everything, but it helps households adjust to local conditions.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Sherpa people of the Himalayan region, with East Asian features and dark hair; include a recognizable local building and traditional wool clothing and stone-built homes; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      },
+      {
+        "narration": "Watch the full documentary on Living on the Edge, and subscribe for more stories.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Sherpa people of the Himalayan region, with East Asian features and dark hair, local surroundings, and a contemporary item: modern trekking equipment and school facilities; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "mountain_village",
+          "objects": [
+            "house",
+            "boots",
+            "clothing",
+            "rucksack",
+            "school_building"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "people",
+      "action": "Vertical 9:16 cinematic photorealistic documentary photograph of Sherpa people of the Himalayan region, with East Asian features and dark hair in a recognizable setting in Khumjung village in the Khumbu region of Nepal; high Himalayan slopes, stone-built houses, steep mountain paths, sparse alpine vegetation, and snow-covered peaks; composition places the people on the RIGHT and leaves uncluttered negative space on the LEFT for title text; medium-wide shot, 35mm lens, natural light, authentic clothing and architecture, no text, no logos.",
+      "expression": "focused",
+      "background": "mountain_village",
+      "objects": [
+        "house",
+        "boots",
+        "clothing",
+        "rucksack",
+        "school_building"
+      ]
+    }
+  }
+}

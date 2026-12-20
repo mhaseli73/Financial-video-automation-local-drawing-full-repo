@@ -1,0 +1,748 @@
+{
+  "id": "living_002",
+  "enabled": true,
+  "title": "How a Maasai Community Lives Through Drought",
+  "theme": "Living on the Edge — human life in extreme climates and remote communities",
+  "topic_angle": "A grounded documentary about daily life, the environmental challenge of prolonged drought, limited pasture, and reliable access to water for people and animals, and a documented local adaptation in Olteyani and the wider Kajiado County area, southern Kenya.",
+  "style": "Calm, observational, respectful documentary; photorealistic National Geographic-style visual direction; no sensationalism or exoticizing.",
+  "thumb_text": "LIVING WITH DROUGHT",
+  "thumb_highlight": "DROUGHT",
+  "long": {
+    "title": "How a Maasai Community Lives Through Drought",
+    "narration": "At first light, Olteyani and the wider Kajiado County area, southern Kenya appears beneath the local sky, while Maasai people of East Africa, with dark hair and a range of natural brown skin tones begin the routines that make this settlement a home. The first impression may be the landscape, but the story is about households, relationships, work, and decisions made every day. Homes reflect the conditions around them: family compounds and practical homes set within pastoral land, arranged to protect family life while remaining connected to the wider settlement. A wider view shows dry grazing areas, acacia trees, and seasonal watercourses; these features are not scenery alone, because they influence routes, work, and the rhythm of daily life. Inside a family home, the morning begins with a simple sequence: preparing food, checking supplies, and planning the day's responsibilities. Adults organise work around household needs, while children learn local routines through school, family responsibilities, and time spent with older relatives. Food combines locally available ingredients with products brought from shops or markets, reflecting both the environment and modern connections. A meal is more than fuel; it is a chance to exchange news, discuss plans, and keep several generations connected. Outside, residents judge the conditions before travelling, because prolonged drought, limited pasture, and reliable access to water for people and animals can turn an ordinary journey into a task requiring preparation. The practical distance to a school, clinic, market, or workplace depends on transport, weather, road quality, and the season. Many livelihoods are tied directly to the surroundings, including herding livestock, managing fodder, maintaining water access, and trading; other residents work in education, services, trade, or transport. These activities depend on detailed local knowledge, built through experience and adjusted as families respond to changing conditions. Older residents often pass on skills and place knowledge, while younger people bring education, digital communication, and different career plans. A smartphone, vehicle, or modern tool can sit naturally beside long-established practices, because contemporary life is part of the community too. At the same time, shúkà cloth and livestock herding remains visible, carrying practical value as well as memories, identity, and knowledge passed between generations. The central challenge is usually persistent rather than spectacular: managing prolonged drought, limited pasture, and reliable access to water for people and animals while still meeting the ordinary needs of a household. When rainfall is poor and grazing becomes scarce across the surrounding rangeland, people may change their schedules, protect supplies, adjust work, or postpone journeys until conditions improve. Households do not all respond in the same way; income, family size, age, access to transport, and personal choices matter. Neighbours and relatives can provide useful support through shared information, practical help, transport, or cooperation during demanding periods. One documented feature helps explain how residents adapt: Maasai pastoralists in Kajiado have responded to drought by growing their own fodder to improve feed security for livestock. This is a specific response to the conditions of this place. That measure does not remove every difficulty, but it shows how practical design and accumulated experience can reduce particular problems. The community also changes over time, as families consider education, healthcare, employment, housing costs, and whether to remain locally. For younger residents, opportunities elsewhere may be attractive, while family ties and a sense of belonging can pull in another direction. The settlement contains both continuity and change: familiar materials and practices alongside newer buildings, equipment, vehicles, and communication. A visitor might focus on the dramatic surroundings, but residents also think about repairs, shopping, childcare, work, and tomorrow's weather. That ordinary perspective matters, because people here are not defined by hardship; their lives include ambitions, celebrations, humour, and routine concerns. Looking closely at the homes and paths reveals a system of adaptation shaped by geography, resources, family knowledge, and cooperation. The landscape sets real limits, yet residents respond with choices and tools suited to the conditions they actually experience. As daylight fades, households return to familiar spaces, prepare evening food, and talk through the tasks that remain for tomorrow. The next morning will bring many of the same responsibilities, although weather, seasons, and changing family circumstances alter the details. Life here is not one continuous emergency; it is a practical relationship between people, place, and the demands of time. For more documentary stories about communities living in challenging environments, watch the next episode and subscribe to Living on the Edge.",
+    "description": "A documentary look at everyday life in Olteyani and the wider Kajiado County area, southern Kenya, focusing on family routines, work, the local environment, and practical adaptations. The video distinguishes documented place facts from general description.\n\nVisuals in this video are AI-generated documentary-style images and are not photographs of the specific people or households shown.\n\nSources: https://www.fao.org/newsroom/story/taking-pasture-matters-into-their-own-hands/ | https://www.fao.org/4/X5485E/x5485e0t.htm",
+    "tags": [
+      "Maasai",
+      "Kenya",
+      "drought",
+      "pastoral life",
+      "livestock",
+      "documentary"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "At first light, Olteyani and the wider Kajiado County area, southern Kenya appears beneath the local sky, while Maasai people of East Africa, with dark hair and a range of natural brown skin tones begin the routines that make this settlement a home.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Maasai people of East Africa, with dark hair and a range of natural brown skin tones in the settlement, with semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; include shúkà cloth and livestock herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The first impression may be the landscape, but the story is about households, relationships, work, and decisions made every day.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Maasai people of East Africa, with dark hair and a range of natural brown skin tones at home, with the local architecture and semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; include mobile phones and contemporary water-storage containers; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Homes reflect the conditions around them: family compounds and practical homes set within pastoral land, arranged to protect family life while remaining connected to the wider settlement.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Maasai people of East Africa, with dark hair and a range of natural brown skin tones; show semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads and shúkà cloth and livestock herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "A wider view shows dry grazing areas, acacia trees, and seasonal watercourses; these features are not scenery alone, because they influence routes, work, and the rhythm of daily life.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Maasai people of East Africa, with dark hair and a range of natural brown skin tones, with practical tools and mobile phones and contemporary water-storage containers; local setting remains semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Inside a family home, the morning begins with a simple sequence: preparing food, checking supplies, and planning the day's responsibilities.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Maasai people of East Africa, with dark hair and a range of natural brown skin tones; show the landscape and shúkà cloth and livestock herding in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Adults organise work around household needs, while children learn local routines through school, family responsibilities, and time spent with older relatives.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Maasai people of East Africa, with dark hair and a range of natural brown skin tones travelling or working, with semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads and a visible modern item: mobile phones and contemporary water-storage containers; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Food combines locally available ingredients with products brought from shops or markets, reflecting both the environment and modern connections.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Maasai people of East Africa, with dark hair and a range of natural brown skin tones; include a recognizable local building and shúkà cloth and livestock herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "A meal is more than fuel; it is a chance to exchange news, discuss plans, and keep several generations connected.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Maasai people of East Africa, with dark hair and a range of natural brown skin tones, local surroundings, and a contemporary item: mobile phones and contemporary water-storage containers; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Outside, residents judge the conditions before travelling, because prolonged drought, limited pasture, and reliable access to water for people and animals can turn an ordinary journey into a task requiring preparation.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Maasai people of East Africa, with dark hair and a range of natural brown skin tones in the settlement, with semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; include shúkà cloth and livestock herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The practical distance to a school, clinic, market, or workplace depends on transport, weather, road quality, and the season.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Maasai people of East Africa, with dark hair and a range of natural brown skin tones at home, with the local architecture and semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; include mobile phones and contemporary water-storage containers; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Many livelihoods are tied directly to the surroundings, including herding livestock, managing fodder, maintaining water access, and trading; other residents work in education, services, trade, or transport.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Maasai people of East Africa, with dark hair and a range of natural brown skin tones; show semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads and shúkà cloth and livestock herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "These activities depend on detailed local knowledge, built through experience and adjusted as families respond to changing conditions.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Maasai people of East Africa, with dark hair and a range of natural brown skin tones, with practical tools and mobile phones and contemporary water-storage containers; local setting remains semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Older residents often pass on skills and place knowledge, while younger people bring education, digital communication, and different career plans.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Maasai people of East Africa, with dark hair and a range of natural brown skin tones; show the landscape and shúkà cloth and livestock herding in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "A smartphone, vehicle, or modern tool can sit naturally beside long-established practices, because contemporary life is part of the community too.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Maasai people of East Africa, with dark hair and a range of natural brown skin tones travelling or working, with semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads and a visible modern item: mobile phones and contemporary water-storage containers; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "At the same time, shúkà cloth and livestock herding remains visible, carrying practical value as well as memories, identity, and knowledge passed between generations.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Maasai people of East Africa, with dark hair and a range of natural brown skin tones; include a recognizable local building and shúkà cloth and livestock herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The central challenge is usually persistent rather than spectacular: managing prolonged drought, limited pasture, and reliable access to water for people and animals while still meeting the ordinary needs of a household.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Maasai people of East Africa, with dark hair and a range of natural brown skin tones, local surroundings, and a contemporary item: mobile phones and contemporary water-storage containers; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "When rainfall is poor and grazing becomes scarce across the surrounding rangeland, people may change their schedules, protect supplies, adjust work, or postpone journeys until conditions improve.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Maasai people of East Africa, with dark hair and a range of natural brown skin tones in the settlement, with semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; include shúkà cloth and livestock herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Households do not all respond in the same way; income, family size, age, access to transport, and personal choices matter.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Maasai people of East Africa, with dark hair and a range of natural brown skin tones at home, with the local architecture and semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; include mobile phones and contemporary water-storage containers; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Neighbours and relatives can provide useful support through shared information, practical help, transport, or cooperation during demanding periods.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Maasai people of East Africa, with dark hair and a range of natural brown skin tones; show semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads and shúkà cloth and livestock herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "One documented feature helps explain how residents adapt: Maasai pastoralists in Kajiado have responded to drought by growing their own fodder to improve feed security for livestock. This is a specific response to the conditions of this place.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Maasai people of East Africa, with dark hair and a range of natural brown skin tones, with practical tools and mobile phones and contemporary water-storage containers; local setting remains semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "That measure does not remove every difficulty, but it shows how practical design and accumulated experience can reduce particular problems.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Maasai people of East Africa, with dark hair and a range of natural brown skin tones; show the landscape and shúkà cloth and livestock herding in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The community also changes over time, as families consider education, healthcare, employment, housing costs, and whether to remain locally.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Maasai people of East Africa, with dark hair and a range of natural brown skin tones travelling or working, with semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads and a visible modern item: mobile phones and contemporary water-storage containers; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "For younger residents, opportunities elsewhere may be attractive, while family ties and a sense of belonging can pull in another direction.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Maasai people of East Africa, with dark hair and a range of natural brown skin tones; include a recognizable local building and shúkà cloth and livestock herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The settlement contains both continuity and change: familiar materials and practices alongside newer buildings, equipment, vehicles, and communication.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Maasai people of East Africa, with dark hair and a range of natural brown skin tones, local surroundings, and a contemporary item: mobile phones and contemporary water-storage containers; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "A visitor might focus on the dramatic surroundings, but residents also think about repairs, shopping, childcare, work, and tomorrow's weather.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Maasai people of East Africa, with dark hair and a range of natural brown skin tones in the settlement, with semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; include shúkà cloth and livestock herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "That ordinary perspective matters, because people here are not defined by hardship; their lives include ambitions, celebrations, humour, and routine concerns.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Maasai people of East Africa, with dark hair and a range of natural brown skin tones at home, with the local architecture and semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; include mobile phones and contemporary water-storage containers; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Looking closely at the homes and paths reveals a system of adaptation shaped by geography, resources, family knowledge, and cooperation.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Maasai people of East Africa, with dark hair and a range of natural brown skin tones; show semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads and shúkà cloth and livestock herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The landscape sets real limits, yet residents respond with choices and tools suited to the conditions they actually experience.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Maasai people of East Africa, with dark hair and a range of natural brown skin tones, with practical tools and mobile phones and contemporary water-storage containers; local setting remains semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "As daylight fades, households return to familiar spaces, prepare evening food, and talk through the tasks that remain for tomorrow.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Maasai people of East Africa, with dark hair and a range of natural brown skin tones; show the landscape and shúkà cloth and livestock herding in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The next morning will bring many of the same responsibilities, although weather, seasons, and changing family circumstances alter the details.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Maasai people of East Africa, with dark hair and a range of natural brown skin tones travelling or working, with semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads and a visible modern item: mobile phones and contemporary water-storage containers; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Life here is not one continuous emergency; it is a practical relationship between people, place, and the demands of time.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Maasai people of East Africa, with dark hair and a range of natural brown skin tones; include a recognizable local building and shúkà cloth and livestock herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "For more documentary stories about communities living in challenging environments, watch the next episode and subscribe to Living on the Edge.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Maasai people of East Africa, with dark hair and a range of natural brown skin tones, local surroundings, and a contemporary item: mobile phones and contemporary water-storage containers; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "people",
+      "action": "Horizontal 16:9 cinematic photorealistic documentary photograph of Maasai people of East Africa, with dark hair and a range of natural brown skin tones in a recognizable setting in Olteyani and the wider Kajiado County area, southern Kenya; semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; composition places the people on the RIGHT and leaves uncluttered negative space on the LEFT for title text; medium-wide shot, 35mm lens, natural light, authentic clothing and architecture, no text, no logos.",
+      "expression": "serious",
+      "background": "grassland",
+      "objects": [
+        "house",
+        "cow",
+        "horse",
+        "water",
+        "phone"
+      ]
+    }
+  },
+  "short": {
+    "title": "How a Maasai Community Lives Through Drought #Shorts",
+    "narration": "In Olteyani and the wider Kajiado County area, southern Kenya, daily life follows the demands of the surrounding landscape. Homes use family homesteads adapted to a semi-arid pastoral landscape, while families balance work, food, and school. Nearby acacia trees punctuate dry grassland, with livestock paths crossing open country shapes travel and livelihoods. The challenge is prolonged drought, limited pasture, and reliable access to water for people and animals; it sharpens when rainfall is poor and grazing becomes scarce across the surrounding rangeland. Residents combine local knowledge, cooperation, and modern tools. One documented adaptation: Maasai pastoralists in Kajiado have responded to drought by growing their own fodder to improve feed security for livestock. It cannot solve everything, but it helps households adjust to local conditions. Watch the full documentary on Living on the Edge, and subscribe for more stories.",
+    "description": "A short introduction to daily life in Olteyani and the wider Kajiado County area, southern Kenya and one documented local adaptation.\n\nVisuals in this video are AI-generated documentary-style images and are not photographs of the specific people or households shown.\n\nSources: https://www.fao.org/newsroom/story/taking-pasture-matters-into-their-own-hands/ | https://www.fao.org/4/X5485E/x5485e0t.htm",
+    "tags": [
+      "Maasai",
+      "Kenya",
+      "drought",
+      "pastoral life",
+      "livestock",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "In Olteyani and the wider Kajiado County area, southern Kenya, daily life follows the demands of the surrounding landscape.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Maasai people of East Africa, with dark hair and a range of natural brown skin tones in the settlement, with semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; include shúkà cloth and livestock herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Homes use family homesteads adapted to a semi-arid pastoral landscape, while families balance work, food, and school.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Maasai people of East Africa, with dark hair and a range of natural brown skin tones at home, with the local architecture and semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; include mobile phones and contemporary water-storage containers; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Nearby acacia trees punctuate dry grassland, with livestock paths crossing open country shapes travel and livelihoods.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Maasai people of East Africa, with dark hair and a range of natural brown skin tones; show semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads and shúkà cloth and livestock herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The challenge is prolonged drought, limited pasture, and reliable access to water for people and animals; it sharpens when rainfall is poor and grazing becomes scarce across the surrounding rangeland.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Maasai people of East Africa, with dark hair and a range of natural brown skin tones, with practical tools and mobile phones and contemporary water-storage containers; local setting remains semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Residents combine local knowledge, cooperation, and modern tools.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Maasai people of East Africa, with dark hair and a range of natural brown skin tones; show the landscape and shúkà cloth and livestock herding in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "One documented adaptation: Maasai pastoralists in Kajiado have responded to drought by growing their own fodder to improve feed security for livestock.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Maasai people of East Africa, with dark hair and a range of natural brown skin tones travelling or working, with semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads and a visible modern item: mobile phones and contemporary water-storage containers; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "It cannot solve everything, but it helps households adjust to local conditions.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Maasai people of East Africa, with dark hair and a range of natural brown skin tones; include a recognizable local building and shúkà cloth and livestock herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "Watch the full documentary on Living on the Edge, and subscribe for more stories.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Maasai people of East Africa, with dark hair and a range of natural brown skin tones, local surroundings, and a contemporary item: mobile phones and contemporary water-storage containers; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "grassland",
+          "objects": [
+            "house",
+            "cow",
+            "horse",
+            "water",
+            "phone"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "people",
+      "action": "Vertical 9:16 cinematic photorealistic documentary photograph of Maasai people of East Africa, with dark hair and a range of natural brown skin tones in a recognizable setting in Olteyani and the wider Kajiado County area, southern Kenya; semi-arid grassland, scattered acacia trees, dry seasonal riverbeds, livestock grazing areas, and dispersed homesteads; composition places the people on the RIGHT and leaves uncluttered negative space on the LEFT for title text; medium-wide shot, 35mm lens, natural light, authentic clothing and architecture, no text, no logos.",
+      "expression": "focused",
+      "background": "grassland",
+      "objects": [
+        "house",
+        "cow",
+        "horse",
+        "water",
+        "phone"
+      ]
+    }
+  }
+}

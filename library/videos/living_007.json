@@ -1,0 +1,748 @@
+{
+  "id": "living_007",
+  "enabled": true,
+  "title": "How Mongolian Herders Live on the Open Steppe",
+  "theme": "Living on the Edge — human life in extreme climates and remote communities",
+  "topic_angle": "A grounded documentary about daily life, the environmental challenge of seasonal weather, pasture availability, long distances, and the demands of caring for livestock, and a documented local adaptation in Arkhangai Province in central Mongolia.",
+  "style": "Calm, observational, respectful documentary; photorealistic National Geographic-style visual direction; no sensationalism or exoticizing.",
+  "thumb_text": "LIFE ON THE OPEN STEPPE",
+  "thumb_highlight": "OPEN STEPPE",
+  "long": {
+    "title": "How Mongolian Herders Live on the Open Steppe",
+    "narration": "At first light, Arkhangai Province in central Mongolia appears beneath the local sky, while Mongolian herders with East Asian features, dark hair, and a range of natural skin tones begin the routines that make this settlement a home. The first impression may be the landscape, but the story is about households, relationships, work, and decisions made every day. Homes reflect the conditions around them: portable felt-covered ger homes designed for mobile pastoral life, arranged to protect family life while remaining connected to the wider settlement. A wider view shows open steppe, seasonal streams, grazing herds, and distant mountain ridges; these features are not scenery alone, because they influence routes, work, and the rhythm of daily life. Inside a family home, the morning begins with a simple sequence: preparing food, checking supplies, and planning the day's responsibilities. Adults organise work around household needs, while children learn local routines through school, family responsibilities, and time spent with older relatives. Food combines locally available ingredients with products brought from shops or markets, reflecting both the environment and modern connections. A meal is more than fuel; it is a chance to exchange news, discuss plans, and keep several generations connected. Outside, residents judge the conditions before travelling, because seasonal weather, pasture availability, long distances, and the demands of caring for livestock can turn an ordinary journey into a task requiring preparation. The practical distance to a school, clinic, market, or workplace depends on transport, weather, road quality, and the season. Many livelihoods are tied directly to the surroundings, including herding livestock, preparing dairy foods, maintaining shelter, and moving between seasonal pastures; other residents work in education, services, trade, or transport. These activities depend on detailed local knowledge, built through experience and adjusted as families respond to changing conditions. Older residents often pass on skills and place knowledge, while younger people bring education, digital communication, and different career plans. A smartphone, vehicle, or modern tool can sit naturally beside long-established practices, because contemporary life is part of the community too. At the same time, felt-covered ger homes and mobile pastoral herding remains visible, carrying practical value as well as memories, identity, and knowledge passed between generations. The central challenge is usually persistent rather than spectacular: managing seasonal weather, pasture availability, long distances, and the demands of caring for livestock while still meeting the ordinary needs of a household. When changes in weather and pasture can influence where families graze their animals, people may change their schedules, protect supplies, adjust work, or postpone journeys until conditions improve. Households do not all respond in the same way; income, family size, age, access to transport, and personal choices matter. Neighbours and relatives can provide useful support through shared information, practical help, transport, or cooperation during demanding periods. One documented feature helps explain how residents adapt: UNESCO describes the Mongolian ger as a light, foldable dwelling that can be dismantled, carried, and reassembled by nomadic families. This is a specific response to the conditions of this place. That measure does not remove every difficulty, but it shows how practical design and accumulated experience can reduce particular problems. The community also changes over time, as families consider education, healthcare, employment, housing costs, and whether to remain locally. For younger residents, opportunities elsewhere may be attractive, while family ties and a sense of belonging can pull in another direction. The settlement contains both continuity and change: familiar materials and practices alongside newer buildings, equipment, vehicles, and communication. A visitor might focus on the dramatic surroundings, but residents also think about repairs, shopping, childcare, work, and tomorrow's weather. That ordinary perspective matters, because people here are not defined by hardship; their lives include ambitions, celebrations, humour, and routine concerns. Looking closely at the homes and paths reveals a system of adaptation shaped by geography, resources, family knowledge, and cooperation. The landscape sets real limits, yet residents respond with choices and tools suited to the conditions they actually experience. As daylight fades, households return to familiar spaces, prepare evening food, and talk through the tasks that remain for tomorrow. The next morning will bring many of the same responsibilities, although weather, seasons, and changing family circumstances alter the details. Life here is not one continuous emergency; it is a practical relationship between people, place, and the demands of time. For more documentary stories about communities living in challenging environments, watch the next episode and subscribe to Living on the Edge.",
+    "description": "A documentary look at everyday life in Arkhangai Province in central Mongolia, focusing on family routines, work, the local environment, and practical adaptations. The video distinguishes documented place facts from general description.\n\nVisuals in this video are AI-generated documentary-style images and are not photographs of the specific people or households shown.\n\nSources: https://ich.unesco.org/en/RL/traditional-craftsmanship-of-the-mongol-ger-and-its-associated-customs-00872 | https://ichcourier.unesco-ichcap.org/board.es?act=view&b_list=12&bid=A102&list_no=434&mid=a10202000000",
+    "tags": [
+      "Mongolia",
+      "herders",
+      "ger",
+      "steppe",
+      "pastoral life",
+      "documentary"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "At first light, Arkhangai Province in central Mongolia appears beneath the local sky, while Mongolian herders with East Asian features, dark hair, and a range of natural skin tones begin the routines that make this settlement a home.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Mongolian herders with East Asian features, dark hair, and a range of natural skin tones in the settlement, with open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; include felt-covered ger homes and mobile pastoral herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "The first impression may be the landscape, but the story is about households, relationships, work, and decisions made every day.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Mongolian herders with East Asian features, dark hair, and a range of natural skin tones at home, with the local architecture and open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; include motorbikes and small solar panels; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Homes reflect the conditions around them: portable felt-covered ger homes designed for mobile pastoral life, arranged to protect family life while remaining connected to the wider settlement.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Mongolian herders with East Asian features, dark hair, and a range of natural skin tones; show open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments and felt-covered ger homes and mobile pastoral herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "A wider view shows open steppe, seasonal streams, grazing herds, and distant mountain ridges; these features are not scenery alone, because they influence routes, work, and the rhythm of daily life.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Mongolian herders with East Asian features, dark hair, and a range of natural skin tones, with practical tools and motorbikes and small solar panels; local setting remains open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Inside a family home, the morning begins with a simple sequence: preparing food, checking supplies, and planning the day's responsibilities.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Mongolian herders with East Asian features, dark hair, and a range of natural skin tones; show the landscape and felt-covered ger homes and mobile pastoral herding in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Adults organise work around household needs, while children learn local routines through school, family responsibilities, and time spent with older relatives.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Mongolian herders with East Asian features, dark hair, and a range of natural skin tones travelling or working, with open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments and a visible modern item: motorbikes and small solar panels; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Food combines locally available ingredients with products brought from shops or markets, reflecting both the environment and modern connections.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Mongolian herders with East Asian features, dark hair, and a range of natural skin tones; include a recognizable local building and felt-covered ger homes and mobile pastoral herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "A meal is more than fuel; it is a chance to exchange news, discuss plans, and keep several generations connected.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Mongolian herders with East Asian features, dark hair, and a range of natural skin tones, local surroundings, and a contemporary item: motorbikes and small solar panels; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Outside, residents judge the conditions before travelling, because seasonal weather, pasture availability, long distances, and the demands of caring for livestock can turn an ordinary journey into a task requiring preparation.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Mongolian herders with East Asian features, dark hair, and a range of natural skin tones in the settlement, with open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; include felt-covered ger homes and mobile pastoral herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "The practical distance to a school, clinic, market, or workplace depends on transport, weather, road quality, and the season.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Mongolian herders with East Asian features, dark hair, and a range of natural skin tones at home, with the local architecture and open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; include motorbikes and small solar panels; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Many livelihoods are tied directly to the surroundings, including herding livestock, preparing dairy foods, maintaining shelter, and moving between seasonal pastures; other residents work in education, services, trade, or transport.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Mongolian herders with East Asian features, dark hair, and a range of natural skin tones; show open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments and felt-covered ger homes and mobile pastoral herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "These activities depend on detailed local knowledge, built through experience and adjusted as families respond to changing conditions.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Mongolian herders with East Asian features, dark hair, and a range of natural skin tones, with practical tools and motorbikes and small solar panels; local setting remains open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Older residents often pass on skills and place knowledge, while younger people bring education, digital communication, and different career plans.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Mongolian herders with East Asian features, dark hair, and a range of natural skin tones; show the landscape and felt-covered ger homes and mobile pastoral herding in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "A smartphone, vehicle, or modern tool can sit naturally beside long-established practices, because contemporary life is part of the community too.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Mongolian herders with East Asian features, dark hair, and a range of natural skin tones travelling or working, with open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments and a visible modern item: motorbikes and small solar panels; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "At the same time, felt-covered ger homes and mobile pastoral herding remains visible, carrying practical value as well as memories, identity, and knowledge passed between generations.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Mongolian herders with East Asian features, dark hair, and a range of natural skin tones; include a recognizable local building and felt-covered ger homes and mobile pastoral herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "The central challenge is usually persistent rather than spectacular: managing seasonal weather, pasture availability, long distances, and the demands of caring for livestock while still meeting the ordinary needs of a household.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Mongolian herders with East Asian features, dark hair, and a range of natural skin tones, local surroundings, and a contemporary item: motorbikes and small solar panels; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "When changes in weather and pasture can influence where families graze their animals, people may change their schedules, protect supplies, adjust work, or postpone journeys until conditions improve.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Mongolian herders with East Asian features, dark hair, and a range of natural skin tones in the settlement, with open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; include felt-covered ger homes and mobile pastoral herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Households do not all respond in the same way; income, family size, age, access to transport, and personal choices matter.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Mongolian herders with East Asian features, dark hair, and a range of natural skin tones at home, with the local architecture and open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; include motorbikes and small solar panels; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Neighbours and relatives can provide useful support through shared information, practical help, transport, or cooperation during demanding periods.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Mongolian herders with East Asian features, dark hair, and a range of natural skin tones; show open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments and felt-covered ger homes and mobile pastoral herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "One documented feature helps explain how residents adapt: UNESCO describes the Mongolian ger as a light, foldable dwelling that can be dismantled, carried, and reassembled by nomadic families. This is a specific response to the conditions of this place.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Mongolian herders with East Asian features, dark hair, and a range of natural skin tones, with practical tools and motorbikes and small solar panels; local setting remains open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "That measure does not remove every difficulty, but it shows how practical design and accumulated experience can reduce particular problems.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Mongolian herders with East Asian features, dark hair, and a range of natural skin tones; show the landscape and felt-covered ger homes and mobile pastoral herding in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "The community also changes over time, as families consider education, healthcare, employment, housing costs, and whether to remain locally.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Mongolian herders with East Asian features, dark hair, and a range of natural skin tones travelling or working, with open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments and a visible modern item: motorbikes and small solar panels; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "For younger residents, opportunities elsewhere may be attractive, while family ties and a sense of belonging can pull in another direction.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Mongolian herders with East Asian features, dark hair, and a range of natural skin tones; include a recognizable local building and felt-covered ger homes and mobile pastoral herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "The settlement contains both continuity and change: familiar materials and practices alongside newer buildings, equipment, vehicles, and communication.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Mongolian herders with East Asian features, dark hair, and a range of natural skin tones, local surroundings, and a contemporary item: motorbikes and small solar panels; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "A visitor might focus on the dramatic surroundings, but residents also think about repairs, shopping, childcare, work, and tomorrow's weather.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Mongolian herders with East Asian features, dark hair, and a range of natural skin tones in the settlement, with open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; include felt-covered ger homes and mobile pastoral herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "That ordinary perspective matters, because people here are not defined by hardship; their lives include ambitions, celebrations, humour, and routine concerns.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Mongolian herders with East Asian features, dark hair, and a range of natural skin tones at home, with the local architecture and open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; include motorbikes and small solar panels; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Looking closely at the homes and paths reveals a system of adaptation shaped by geography, resources, family knowledge, and cooperation.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Mongolian herders with East Asian features, dark hair, and a range of natural skin tones; show open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments and felt-covered ger homes and mobile pastoral herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "The landscape sets real limits, yet residents respond with choices and tools suited to the conditions they actually experience.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Mongolian herders with East Asian features, dark hair, and a range of natural skin tones, with practical tools and motorbikes and small solar panels; local setting remains open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "As daylight fades, households return to familiar spaces, prepare evening food, and talk through the tasks that remain for tomorrow.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Mongolian herders with East Asian features, dark hair, and a range of natural skin tones; show the landscape and felt-covered ger homes and mobile pastoral herding in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "The next morning will bring many of the same responsibilities, although weather, seasons, and changing family circumstances alter the details.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Mongolian herders with East Asian features, dark hair, and a range of natural skin tones travelling or working, with open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments and a visible modern item: motorbikes and small solar panels; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Life here is not one continuous emergency; it is a practical relationship between people, place, and the demands of time.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Mongolian herders with East Asian features, dark hair, and a range of natural skin tones; include a recognizable local building and felt-covered ger homes and mobile pastoral herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "For more documentary stories about communities living in challenging environments, watch the next episode and subscribe to Living on the Edge.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Mongolian herders with East Asian features, dark hair, and a range of natural skin tones, local surroundings, and a contemporary item: motorbikes and small solar panels; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "people",
+      "action": "Horizontal 16:9 cinematic photorealistic documentary photograph of Mongolian herders with East Asian features, dark hair, and a range of natural skin tones in a recognizable setting in Arkhangai Province in central Mongolia; open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; composition places the people on the RIGHT and leaves uncluttered negative space on the LEFT for title text; medium-wide shot, 35mm lens, natural light, authentic clothing and architecture, no text, no logos.",
+      "expression": "serious",
+      "background": "steppe",
+      "objects": [
+        "yurt",
+        "horse",
+        "cow",
+        "water",
+        "food"
+      ]
+    }
+  },
+  "short": {
+    "title": "How Mongolian Herders Live on the Open Steppe #Shorts",
+    "narration": "In Arkhangai Province in central Mongolia, daily life follows the demands of the surrounding landscape. Homes use portable felt-covered ger homes set across open pastoral land, while families balance work, food, and school. Nearby wide grassland stretches toward distant mountains, with livestock grazing around family encampments shapes travel and livelihoods. The challenge is seasonal weather, pasture availability, long distances, and the demands of caring for livestock; it sharpens when changes in weather and pasture can influence where families graze their animals. Residents combine local knowledge, cooperation, and modern tools. One documented adaptation: UNESCO describes the Mongolian ger as a light, foldable dwelling that can be dismantled, carried, and reassembled by nomadic families. It cannot solve everything, but it helps households adjust to local conditions. Watch the full documentary on Living on the Edge, and subscribe for more stories.",
+    "description": "A short introduction to daily life in Arkhangai Province in central Mongolia and one documented local adaptation.\n\nVisuals in this video are AI-generated documentary-style images and are not photographs of the specific people or households shown.\n\nSources: https://ich.unesco.org/en/RL/traditional-craftsmanship-of-the-mongol-ger-and-its-associated-customs-00872 | https://ichcourier.unesco-ichcap.org/board.es?act=view&b_list=12&bid=A102&list_no=434&mid=a10202000000",
+    "tags": [
+      "Mongolia",
+      "herders",
+      "ger",
+      "steppe",
+      "pastoral life",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "In Arkhangai Province in central Mongolia, daily life follows the demands of the surrounding landscape.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Mongolian herders with East Asian features, dark hair, and a range of natural skin tones in the settlement, with open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; include felt-covered ger homes and mobile pastoral herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Homes use portable felt-covered ger homes set across open pastoral land, while families balance work, food, and school.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Mongolian herders with East Asian features, dark hair, and a range of natural skin tones at home, with the local architecture and open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; include motorbikes and small solar panels; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Nearby wide grassland stretches toward distant mountains, with livestock grazing around family encampments shapes travel and livelihoods.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Mongolian herders with East Asian features, dark hair, and a range of natural skin tones; show open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments and felt-covered ger homes and mobile pastoral herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "The challenge is seasonal weather, pasture availability, long distances, and the demands of caring for livestock; it sharpens when changes in weather and pasture can influence where families graze their animals.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Mongolian herders with East Asian features, dark hair, and a range of natural skin tones, with practical tools and motorbikes and small solar panels; local setting remains open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Residents combine local knowledge, cooperation, and modern tools.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Mongolian herders with East Asian features, dark hair, and a range of natural skin tones; show the landscape and felt-covered ger homes and mobile pastoral herding in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "One documented adaptation: UNESCO describes the Mongolian ger as a light, foldable dwelling that can be dismantled, carried, and reassembled by nomadic families.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Mongolian herders with East Asian features, dark hair, and a range of natural skin tones travelling or working, with open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments and a visible modern item: motorbikes and small solar panels; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "It cannot solve everything, but it helps households adjust to local conditions.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Mongolian herders with East Asian features, dark hair, and a range of natural skin tones; include a recognizable local building and felt-covered ger homes and mobile pastoral herding; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Watch the full documentary on Living on the Edge, and subscribe for more stories.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Mongolian herders with East Asian features, dark hair, and a range of natural skin tones, local surroundings, and a contemporary item: motorbikes and small solar panels; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "steppe",
+          "objects": [
+            "yurt",
+            "horse",
+            "cow",
+            "water",
+            "food"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "people",
+      "action": "Vertical 9:16 cinematic photorealistic documentary photograph of Mongolian herders with East Asian features, dark hair, and a range of natural skin tones in a recognizable setting in Arkhangai Province in central Mongolia; open grassland steppe, distant mountain ranges, seasonal streams, grazing animals, and widely spaced family encampments; composition places the people on the RIGHT and leaves uncluttered negative space on the LEFT for title text; medium-wide shot, 35mm lens, natural light, authentic clothing and architecture, no text, no logos.",
+      "expression": "focused",
+      "background": "steppe",
+      "objects": [
+        "yurt",
+        "horse",
+        "cow",
+        "water",
+        "food"
+      ]
+    }
+  }
+}

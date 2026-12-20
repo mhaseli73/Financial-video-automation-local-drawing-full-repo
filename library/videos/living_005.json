@@ -1,0 +1,748 @@
+{
+  "id": "living_005",
+  "enabled": true,
+  "title": "Inside a Dayak Longhouse in Borneo",
+  "theme": "Living on the Edge — human life in extreme climates and remote communities",
+  "topic_angle": "A grounded documentary about daily life, the environmental challenge of humid conditions, river access, distance between settlements, and balancing shared life with changing needs, and a documented local adaptation in Interior Sarawak in Malaysian Borneo.",
+  "style": "Calm, observational, respectful documentary; photorealistic National Geographic-style visual direction; no sensationalism or exoticizing.",
+  "thumb_text": "LIFE INSIDE A BORNEO LONGHOUSE",
+  "thumb_highlight": "LONGHOUSE",
+  "long": {
+    "title": "Inside a Dayak Longhouse in Borneo",
+    "narration": "At first light, Interior Sarawak in Malaysian Borneo appears beneath the local sky, while Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair begin the routines that make this settlement a home. The first impression may be the landscape, but the story is about households, relationships, work, and decisions made every day. Homes reflect the conditions around them: raised communal longhouses with family apartments beneath one long roof, arranged to protect family life while remaining connected to the wider settlement. A wider view shows rainforest, river channels, timber walkways, and a shared longhouse veranda; these features are not scenery alone, because they influence routes, work, and the rhythm of daily life. Inside a family home, the morning begins with a simple sequence: preparing food, checking supplies, and planning the day's responsibilities. Adults organise work around household needs, while children learn local routines through school, family responsibilities, and time spent with older relatives. Food combines locally available ingredients with products brought from shops or markets, reflecting both the environment and modern connections. A meal is more than fuel; it is a chance to exchange news, discuss plans, and keep several generations connected. Outside, residents judge the conditions before travelling, because humid conditions, river access, distance between settlements, and balancing shared life with changing needs can turn an ordinary journey into a task requiring preparation. The practical distance to a school, clinic, market, or workplace depends on transport, weather, road quality, and the season. Many livelihoods are tied directly to the surroundings, including planting rice and fruit, fishing, household work, local trade, and travel by river; other residents work in education, services, trade, or transport. These activities depend on detailed local knowledge, built through experience and adjusted as families respond to changing conditions. Older residents often pass on skills and place knowledge, while younger people bring education, digital communication, and different career plans. A smartphone, vehicle, or modern tool can sit naturally beside long-established practices, because contemporary life is part of the community too. At the same time, communal longhouse living and woven crafts remains visible, carrying practical value as well as memories, identity, and knowledge passed between generations. The central challenge is usually persistent rather than spectacular: managing humid conditions, river access, distance between settlements, and balancing shared life with changing needs while still meeting the ordinary needs of a household. When rain, river conditions, and long travel distances can shape access to markets and services, people may change their schedules, protect supplies, adjust work, or postpone journeys until conditions improve. Households do not all respond in the same way; income, family size, age, access to transport, and personal choices matter. Neighbours and relatives can provide useful support through shared information, practical help, transport, or cooperation during demanding periods. One documented feature helps explain how residents adapt: the Sarawak Museum describes the longhouse as a centre of communal life, with multiple family apartments arranged beneath one roof. This is a specific response to the conditions of this place. That measure does not remove every difficulty, but it shows how practical design and accumulated experience can reduce particular problems. The community also changes over time, as families consider education, healthcare, employment, housing costs, and whether to remain locally. For younger residents, opportunities elsewhere may be attractive, while family ties and a sense of belonging can pull in another direction. The settlement contains both continuity and change: familiar materials and practices alongside newer buildings, equipment, vehicles, and communication. A visitor might focus on the dramatic surroundings, but residents also think about repairs, shopping, childcare, work, and tomorrow's weather. That ordinary perspective matters, because people here are not defined by hardship; their lives include ambitions, celebrations, humour, and routine concerns. Looking closely at the homes and paths reveals a system of adaptation shaped by geography, resources, family knowledge, and cooperation. The landscape sets real limits, yet residents respond with choices and tools suited to the conditions they actually experience. As daylight fades, households return to familiar spaces, prepare evening food, and talk through the tasks that remain for tomorrow. The next morning will bring many of the same responsibilities, although weather, seasons, and changing family circumstances alter the details. Life here is not one continuous emergency; it is a practical relationship between people, place, and the demands of time. For more documentary stories about communities living in challenging environments, watch the next episode and subscribe to Living on the Edge.",
+    "description": "A documentary look at everyday life in Interior Sarawak in Malaysian Borneo, focusing on family routines, work, the local environment, and practical adaptations. The video distinguishes documented place facts from general description.\n\nVisuals in this video are AI-generated documentary-style images and are not photographs of the specific people or households shown.\n\nSources: https://museum.sarawak.gov.my/web/subpage/webpage_view/113 | https://museum.sarawak.gov.my/web/subpage/webpage_view/599",
+    "tags": [
+      "Dayak",
+      "Borneo",
+      "Sarawak",
+      "longhouse",
+      "rainforest",
+      "documentary"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "At first light, Interior Sarawak in Malaysian Borneo appears beneath the local sky, while Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair begin the routines that make this settlement a home.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair in the settlement, with dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; include communal longhouse living and woven crafts; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "The first impression may be the landscape, but the story is about households, relationships, work, and decisions made every day.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair at home, with the local architecture and dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; include motorbikes and contemporary household equipment; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Homes reflect the conditions around them: raised communal longhouses with family apartments beneath one long roof, arranged to protect family life while remaining connected to the wider settlement.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair; show dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses and communal longhouse living and woven crafts; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "A wider view shows rainforest, river channels, timber walkways, and a shared longhouse veranda; these features are not scenery alone, because they influence routes, work, and the rhythm of daily life.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair, with practical tools and motorbikes and contemporary household equipment; local setting remains dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Inside a family home, the morning begins with a simple sequence: preparing food, checking supplies, and planning the day's responsibilities.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair; show the landscape and communal longhouse living and woven crafts in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Adults organise work around household needs, while children learn local routines through school, family responsibilities, and time spent with older relatives.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair travelling or working, with dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses and a visible modern item: motorbikes and contemporary household equipment; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Food combines locally available ingredients with products brought from shops or markets, reflecting both the environment and modern connections.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair; include a recognizable local building and communal longhouse living and woven crafts; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "A meal is more than fuel; it is a chance to exchange news, discuss plans, and keep several generations connected.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair, local surroundings, and a contemporary item: motorbikes and contemporary household equipment; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Outside, residents judge the conditions before travelling, because humid conditions, river access, distance between settlements, and balancing shared life with changing needs can turn an ordinary journey into a task requiring preparation.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair in the settlement, with dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; include communal longhouse living and woven crafts; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "The practical distance to a school, clinic, market, or workplace depends on transport, weather, road quality, and the season.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair at home, with the local architecture and dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; include motorbikes and contemporary household equipment; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Many livelihoods are tied directly to the surroundings, including planting rice and fruit, fishing, household work, local trade, and travel by river; other residents work in education, services, trade, or transport.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair; show dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses and communal longhouse living and woven crafts; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "These activities depend on detailed local knowledge, built through experience and adjusted as families respond to changing conditions.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair, with practical tools and motorbikes and contemporary household equipment; local setting remains dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Older residents often pass on skills and place knowledge, while younger people bring education, digital communication, and different career plans.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair; show the landscape and communal longhouse living and woven crafts in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "A smartphone, vehicle, or modern tool can sit naturally beside long-established practices, because contemporary life is part of the community too.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair travelling or working, with dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses and a visible modern item: motorbikes and contemporary household equipment; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "At the same time, communal longhouse living and woven crafts remains visible, carrying practical value as well as memories, identity, and knowledge passed between generations.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair; include a recognizable local building and communal longhouse living and woven crafts; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "The central challenge is usually persistent rather than spectacular: managing humid conditions, river access, distance between settlements, and balancing shared life with changing needs while still meeting the ordinary needs of a household.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair, local surroundings, and a contemporary item: motorbikes and contemporary household equipment; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "When rain, river conditions, and long travel distances can shape access to markets and services, people may change their schedules, protect supplies, adjust work, or postpone journeys until conditions improve.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair in the settlement, with dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; include communal longhouse living and woven crafts; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Households do not all respond in the same way; income, family size, age, access to transport, and personal choices matter.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair at home, with the local architecture and dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; include motorbikes and contemporary household equipment; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Neighbours and relatives can provide useful support through shared information, practical help, transport, or cooperation during demanding periods.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair; show dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses and communal longhouse living and woven crafts; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "One documented feature helps explain how residents adapt: the Sarawak Museum describes the longhouse as a centre of communal life, with multiple family apartments arranged beneath one roof. This is a specific response to the conditions of this place.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair, with practical tools and motorbikes and contemporary household equipment; local setting remains dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "That measure does not remove every difficulty, but it shows how practical design and accumulated experience can reduce particular problems.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair; show the landscape and communal longhouse living and woven crafts in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "The community also changes over time, as families consider education, healthcare, employment, housing costs, and whether to remain locally.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair travelling or working, with dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses and a visible modern item: motorbikes and contemporary household equipment; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "For younger residents, opportunities elsewhere may be attractive, while family ties and a sense of belonging can pull in another direction.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair; include a recognizable local building and communal longhouse living and woven crafts; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "The settlement contains both continuity and change: familiar materials and practices alongside newer buildings, equipment, vehicles, and communication.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair, local surroundings, and a contemporary item: motorbikes and contemporary household equipment; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "A visitor might focus on the dramatic surroundings, but residents also think about repairs, shopping, childcare, work, and tomorrow's weather.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair in the settlement, with dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; include communal longhouse living and woven crafts; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "That ordinary perspective matters, because people here are not defined by hardship; their lives include ambitions, celebrations, humour, and routine concerns.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair at home, with the local architecture and dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; include motorbikes and contemporary household equipment; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Looking closely at the homes and paths reveals a system of adaptation shaped by geography, resources, family knowledge, and cooperation.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair; show dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses and communal longhouse living and woven crafts; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "The landscape sets real limits, yet residents respond with choices and tools suited to the conditions they actually experience.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair, with practical tools and motorbikes and contemporary household equipment; local setting remains dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "As daylight fades, households return to familiar spaces, prepare evening food, and talk through the tasks that remain for tomorrow.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair; show the landscape and communal longhouse living and woven crafts in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "The next morning will bring many of the same responsibilities, although weather, seasons, and changing family circumstances alter the details.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair travelling or working, with dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses and a visible modern item: motorbikes and contemporary household equipment; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Life here is not one continuous emergency; it is a practical relationship between people, place, and the demands of time.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair; include a recognizable local building and communal longhouse living and woven crafts; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "For more documentary stories about communities living in challenging environments, watch the next episode and subscribe to Living on the Edge.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair, local surroundings, and a contemporary item: motorbikes and contemporary household equipment; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "people",
+      "action": "Horizontal 16:9 cinematic photorealistic documentary photograph of Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair in a recognizable setting in Interior Sarawak in Malaysian Borneo; dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; composition places the people on the RIGHT and leaves uncluttered negative space on the LEFT for title text; medium-wide shot, 35mm lens, natural light, authentic clothing and architecture, no text, no logos.",
+      "expression": "serious",
+      "background": "rainforest",
+      "objects": [
+        "house",
+        "boat",
+        "canoe",
+        "phone",
+        "food"
+      ]
+    }
+  },
+  "short": {
+    "title": "Inside a Dayak Longhouse in Borneo #Shorts",
+    "narration": "In Interior Sarawak in Malaysian Borneo, daily life follows the demands of the surrounding landscape. Homes use raised timber longhouses with separate family spaces and a shared covered gallery, while families balance work, food, and school. Nearby a longhouse stands above the ground near a rainforest river, with dense green forest beyond shapes travel and livelihoods. The challenge is humid conditions, river access, distance between settlements, and balancing shared life with changing needs; it sharpens when rain, river conditions, and long travel distances can shape access to markets and services. Residents combine local knowledge, cooperation, and modern tools. One documented adaptation: the Sarawak Museum describes the longhouse as a centre of communal life, with multiple family apartments arranged beneath one roof. It cannot solve everything, but it helps households adjust to local conditions. Watch the full documentary on Living on the Edge, and subscribe for more stories.",
+    "description": "A short introduction to daily life in Interior Sarawak in Malaysian Borneo and one documented local adaptation.\n\nVisuals in this video are AI-generated documentary-style images and are not photographs of the specific people or households shown.\n\nSources: https://museum.sarawak.gov.my/web/subpage/webpage_view/113 | https://museum.sarawak.gov.my/web/subpage/webpage_view/599",
+    "tags": [
+      "Dayak",
+      "Borneo",
+      "Sarawak",
+      "longhouse",
+      "rainforest",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "In Interior Sarawak in Malaysian Borneo, daily life follows the demands of the surrounding landscape.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "wide documentary view of Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair in the settlement, with dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; include communal longhouse living and woven crafts; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "calm",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Homes use raised timber longhouses with separate family spaces and a shared covered gallery, while families balance work, food, and school.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "people",
+          "action": "medium-wide family scene showing Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair at home, with the local architecture and dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; include motorbikes and contemporary household equipment; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "focused",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Nearby a longhouse stands above the ground near a rainforest river, with dense green forest beyond shapes travel and livelihoods.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "residents moving along a local path, all people visibly Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair; show dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses and communal longhouse living and woven crafts; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "thoughtful",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "The challenge is humid conditions, river access, distance between settlements, and balancing shared life with changing needs; it sharpens when rain, river conditions, and long travel distances can shape access to markets and services.",
+        "camera": "slow_zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "a household preparing for the day, Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair, with practical tools and motorbikes and contemporary household equipment; local setting remains dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "serious",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Residents combine local knowledge, cooperation, and modern tools.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "community members at work, all visibly Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair; show the landscape and communal longhouse living and woven crafts in a natural, non-staged way; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "gentle",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "One documented adaptation: the Sarawak Museum describes the longhouse as a centre of communal life, with multiple family apartments arranged beneath one roof.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "people",
+          "action": "a wide environmental shot of Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair travelling or working, with dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses and a visible modern item: motorbikes and contemporary household equipment; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "determined",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "It cannot solve everything, but it helps households adjust to local conditions.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "people",
+          "action": "elders and younger relatives together, all Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair; include a recognizable local building and communal longhouse living and woven crafts; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      },
+      {
+        "narration": "Watch the full documentary on Living on the Edge, and subscribe for more stories.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "a calm evening household scene with Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair, local surroundings, and a contemporary item: motorbikes and contemporary household equipment; medium or wide environmental composition, 35mm documentary photography, natural light, realistic textures, no close-up portrait, no text, no logos",
+          "expression": "neutral",
+          "background": "rainforest",
+          "objects": [
+            "house",
+            "boat",
+            "canoe",
+            "phone",
+            "food"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "people",
+      "action": "Vertical 9:16 cinematic photorealistic documentary photograph of Dayak people of Borneo, including Iban and other communities, with Southeast Asian features, brown skin, and dark hair in a recognizable setting in Interior Sarawak in Malaysian Borneo; dense tropical rainforest, river valleys, humid air, riverside settlements, and raised communal longhouses; composition places the people on the RIGHT and leaves uncluttered negative space on the LEFT for title text; medium-wide shot, 35mm lens, natural light, authentic clothing and architecture, no text, no logos.",
+      "expression": "focused",
+      "background": "rainforest",
+      "objects": [
+        "house",
+        "boat",
+        "canoe",
+        "phone",
+        "food"
+      ]
+    }
+  }
+}
