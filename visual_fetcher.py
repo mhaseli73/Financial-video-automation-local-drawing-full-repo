@@ -1,13 +1,13 @@
-"""Generate survival scene illustrations via Cloudflare Workers AI (FLUX.1 Schnell).
+"""Generate documentary scene images for Living on the Edge via Cloudflare Workers AI (FLUX.1 Schnell).
 
 Reads output/scene_plans/*.json (created by library_runner), calls Cloudflare's
 FLUX.1 Schnell endpoint for each scene, and saves JPEGs at the exact sizes the
 video renderer expects. Images already on disk are skipped (cached) unless
 FORCE_REGENERATE=1 is set.
 
-Style: Cinematic, photorealistic, non-violent wilderness documentary photography.
-No cartoons. No close-ups. Both male and female survivors. No blood or gore.
-Cloudflare enforces: prompt length must be <= 2048 characters.
+Style: National Geographic style documentary photography.
+Photorealistic, realistic, respectful, modern. No cartoons. No close-ups.
+No blood, no violence. Prompt length must be <= 2048 characters (Cloudflare limit).
 """
 import base64
 import os
@@ -32,33 +32,29 @@ FORCE = os.getenv("FORCE_REGENERATE", "0") == "1"
 # Hard limit from Cloudflare: prompt must be <= 2048 characters.
 MAX_PROMPT_CHARS = 2000
 
-# Survival Channel Style: Cinematic, realistic, non-violent, environmental shots.
+# Living on the Edge style: National Geographic style documentary photography.
 STYLE_PREFIX = (
-    "Cinematic documentary photography, ultra-realistic, "
-    "medium-wide environmental shot, showing the subject and surrounding terrain, "
-    "natural dramatic outdoor lighting, 35mm lens, "
-    "tense, authentic, raw and realistic, "
-    "strong authentic emotional expression matching the emergency, "
-    "urgent or cautious body language, "
+    "National Geographic style documentary photography, ultra-realistic, "
+    "medium-wide environmental shot showing people and their surroundings, "
+    "natural daylight, 35mm lens, "
+    "authentic, respectful, human, raw and realistic, "
 )
 
 STYLE_SUFFIX = (
     ", clear environmental focal point, "
-    "expression and posture match the danger, "
-    "no smiling, no laughing, no casual relaxed pose during danger, "
-    "no text, no letters, no numbers, no words, "
+    "authentic natural expressions, "
+    "absolutely no text, no letters, no numbers, no words, "
     "no signature, no watermark, no logo, "
-    "no blood, no wounds, no injuries, no gore, no violence, "
-    "no weapons, no physical contact between human and animal"
+    "no blood, no wounds, no injuries, no gore, no violence"
 )
 
-# Thumbnail-specific instruction kept short so the total prompt stays <= 2000 chars.
+# Thumbnail-specific instruction kept short so total prompt stays <= 2000 chars.
 THUMBNAIL_INSTRUCTION = (
-    "Thumbnail: main person on the RIGHT side, medium shot with face visible and "
-    "alarmed, tense, worried, serious or cautious expression (never smiling or laughing), "
-    "the dangerous threat clearly visible on the LEFT or in the background at a safe "
-    "non-violent distance, uncluttered open area on the left for text, strong contrast, "
-    "dramatic natural lighting, no blood, no injuries, no physical contact, no close-up. "
+    "Thumbnail: main subject(s) on the RIGHT side of the frame, medium shot, "
+    "facing or angled toward the environment, natural authentic expression, "
+    "the harsh environment clearly visible on the LEFT or in the background, "
+    "uncluttered open area on the left for text, strong contrast, "
+    "natural dramatic lighting, no text, no blood, no injuries, no close-up. "
 )
 
 
@@ -95,11 +91,11 @@ def _fit_prompt(body: str, suffix: str) -> str:
 
 
 def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
-    """Convert a scene's visual dict into a cinematic survival image prompt."""
-    character = str(visual.get("character", "survivor_man")).lower()
+    """Convert a scene's visual dict into a National Geographic documentary image prompt."""
+    character = str(visual.get("character", "people")).lower()
     action = _short(visual.get("action", ""), 380)
-    expression = _short(visual.get("expression", "tense"), 60)
-    background = _short(visual.get("background", "forest"), 60)
+    expression = _short(visual.get("expression", "neutral"), 60)
+    background = _short(visual.get("background", "plain"), 60)
     objects = _as_list(visual.get("objects"))[:6]
 
     parts = [STYLE_PREFIX]
@@ -109,29 +105,19 @@ def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
 
     if character in ("none", "object_only", "no_character"):
         if action:
-            parts.append(f"Environmental still-life composition: {action}. ")
+            parts.append(f"Environmental composition: {action}. ")
         if objects:
             parts.append(f"Showing {', '.join(objects)}. ")
     else:
-        subject = action or "standing in the environment"
-        if character == "survivor_man":
-            parts.append(
-                "A photorealistic adult man hiker in an olive-green outdoor jacket, "
-                f"dark backpack, and grey beanie {subject}. "
-            )
-        elif character == "survivor_woman":
-            parts.append(
-                "A photorealistic adult woman hiker in a rust-orange rain jacket, "
-                f"black backpack, and dark ponytail {subject}. "
-            )
-        else:
-            parts.append(f"A photorealistic adult hiker {subject}. ")
-
+        subject = action or "standing in their environment"
+        # Generic documentary people branch — used by 'people' and by any
+        # community-specific values the model might write (e.g. 'inuit_family',
+        # 'herders', 'children'), because the descriptive text lives in `action`.
+        parts.append(f"Photorealistic local people, {subject}. ")
         parts.append(
-            f"The person is uninjured, alert, with a {expression} expression. "
-            "Face and body language clearly show tension matching the danger. "
-            "Facing or angled toward the threat. "
-            "Medium-wide environmental shot, full or upper body visible, not a close-up. "
+            f"Natural authentic {expression} expression. "
+            "Medium-wide environmental shot with full or upper body visible in the terrain, "
+            "not a close-up. "
         )
         if objects:
             parts.append(f"Including {', '.join(objects)}. ")
