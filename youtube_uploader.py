@@ -11,16 +11,14 @@ from common import load_json, save_json
 
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 
-# LIVING ON THE EDGE — pipeline disclaimer.
-# Note: The Master Prompt also writes an AI-disclosure sentence and a Sources line
-# inside the AI description itself. This pipeline disclaimer sits at the bottom
-# of the final description, after the AI text.
+# EVERYDAY AI LAB — pipeline disclaimer.
+# Placed at the bottom of the final YouTube description, after the AI-written text.
 DISCLAIMER = (
     "Disclaimer: This video is for educational and informational purposes only. "
-    "The visual images are AI-generated illustrations and are not photographs of "
-    "real individuals or specific events. "
-    "Always consult official local sources and specialists for travel, safety, "
-    "medical, or legal matters."
+    "Visual images are AI-generated illustrations created for this presentation. "
+    "AI tools, capabilities, and results vary; nothing here is a guarantee of "
+    "income, performance, or outcome. "
+    "This is not professional financial, legal, or business advice."
 )
 STATE_FILE = Path("output/uploaded.json")
 
@@ -106,7 +104,7 @@ def upload_video(youtube, file_path, title, description, tags, thumbnail_path, i
             "title": make_title(title, is_short),
             "description": make_description(description),
             "tags": make_tags(tags),
-            "categoryId": "27",  # Education
+            "categoryId": "28",  # Science & Technology
             "defaultLanguage": "en",
             "defaultAudioLanguage": "en",
         },
@@ -166,21 +164,20 @@ def main():
     long_video = output_dir / "long_final_video.mp4"
     if "long" not in state and long_video.exists():
         script = read_script(output_dir, "long")
-        title = script.get("title") or f"{topic} — Living on the Edge"
+        title = script.get("title") or f"{topic} — Everyday AI Lab"
 
         # 1. Extract AI tags and create dynamic hashtags
         ai_tags = script.get("tags") or []
         hashtags = " ".join([f"#{t.replace(' ', '').replace('-', '')}" for t in ai_tags[:3]])
         if not hashtags:
-            hashtags = "#livingontheedge #documentary #remoteplaces"
+            hashtags = "#everydayai #artificialintelligence #aitools"
 
         # 2. Get AI description and CUT IT at 4000 chars to protect the disclaimer
-        ai_desc = script.get("description") or f"A documentary look at {topic}. {angle}"
+        ai_desc = script.get("description") or f"An Everyday AI Lab look at {topic}. {angle}"
         if len(ai_desc) > 4000:
             ai_desc = ai_desc[:4000].rsplit(" ", 1)[0] + "..."
 
-        # 3. HASHTAGS at the TOP, AI description (with AI-disclosure sentence + Sources line)
-        #    in the middle, pipeline DISCLAIMER at the bottom.
+        # 3. HASHTAGS at the TOP, AI description in the middle, DISCLAIMER at the bottom.
         description = (
             f"{hashtags}\n\n"
             + ai_desc
@@ -189,10 +186,10 @@ def main():
 
         # 4. Combine AI tags with channel base tags for backend SEO
         tags = ai_tags + [
-            "documentary",
-            "human geography",
-            "remote places",
-            "extreme climates",
+            "artificial intelligence",
+            "ai tools",
+            "everyday ai",
+            "ai applications",
         ]
 
         state["long"] = upload_video(youtube, str(long_video), title, description, tags,
@@ -203,20 +200,20 @@ def main():
     short_video = output_dir / "short_final_video.mp4"
     if "short" not in state and short_video.exists():
         script = read_script(output_dir, "short")
-        title = script.get("title") or "Life on the Edge: a quick look at remote communities"
+        title = script.get("title") or "A Practical AI Idea You Can Try"
 
         # 1. Extract AI tags and create dynamic hashtags
         ai_tags = script.get("tags") or []
         hashtags = " ".join([f"#{t.replace(' ', '').replace('-', '')}" for t in ai_tags[:3]])
         if not hashtags:
-            hashtags = "#shorts #livingontheedge"
+            hashtags = "#shorts #everydayai #artificialintelligence"
 
         # 2. Get AI description and CUT IT at 4000 chars
-        ai_desc = script.get("description") or f"A quick documentary look at {topic}. {angle}"
+        ai_desc = script.get("description") or f"A quick practical AI look at {topic}. {angle}"
         if len(ai_desc) > 4000:
             ai_desc = ai_desc[:4000].rsplit(" ", 1)[0] + "..."
 
-        # 3. HASHTAGS at the TOP, AI description (with AI-disclosure sentence + Sources line)
+        # 3. HASHTAGS at the TOP, AI description in the middle
         description = (
             f"#shorts {hashtags}\n\n"
             + ai_desc
@@ -226,7 +223,7 @@ def main():
         description += f"\n\n{DISCLAIMER}"
 
         # 4. Combine AI tags with channel base tags
-        tags = ai_tags + ["shorts", "documentary", "human geography"]
+        tags = ai_tags + ["shorts", "artificial intelligence", "everyday ai"]
 
         state["short"] = upload_video(youtube, str(short_video), title, description, tags,
                                       output_dir / "short_thumbnail.jpg", is_short=True)
