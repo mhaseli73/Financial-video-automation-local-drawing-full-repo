@@ -12,12 +12,17 @@
       "character_id": "character_A",
       "role": "main person",
       "visual_identity": "A 36-year-old woman with an oval face, dark-brown shoulder-length wavy hair, brown eyes, medium olive skin, an average build, wearing a forest-green knit sweater, dark jeans, and simple white sneakers."
+    },
+    {
+      "character_id": "character_B",
+      "role": "partner",
+      "visual_identity": "A 39-year-old man with a square face, short dark-brown hair with a little grey at the temples, light stubble, warm brown eyes, an average build, wearing a charcoal crewneck sweater and dark jeans."
     }
   ],
   "long": {
     "title": "Can AI Help You Create a Custom Family Board Game?",
-    "narration": "The dining table is ready for game night, but the familiar boxes no longer excite this family. One person decides to make something personal. She wants a game built around the family's favorite places, shared memories, and the small adventures they talk about together. The challenge is not simply drawing a colorful board. A playable game needs a clear goal, understandable turns, and fair choices. She begins by listing what the players enjoy: nature walks, cooking, friendly competition, and stories about neighborhood discoveries. The group has different ages and patience levels, so the game must be welcoming without feeling childish or overly complicated. A useful first step is asking AI for several possible game themes based on those interests, rather than accepting its first suggestion. One suggestion becomes a cooperative neighborhood adventure in which players collect useful discoveries before reaching a shared destination. She asks for a simple objective and a short turn sequence that a first-time player could understand after a brief explanation. The first draft has too many special rules, so she asks for a simpler version with fewer exceptions and clearer choices. AI can offer alternatives quickly, but it cannot know which rules will feel fun around this particular family's table. She chooses a shared objective: everyone succeeds by gathering a small collection of discoveries, not by eliminating another player. That decision gives the game a friendly tone and reduces the pressure on younger or less competitive players. Next, she asks AI to suggest event cards that create interesting decisions without relying on obscure facts or complicated arithmetic. The suggestions include a shortcut, a weather delay, a helpful neighbor, and a choice between two routes. She removes ideas that depend on luck alone and keeps choices that let players discuss what they would do. If this kind of practical creative experiment interests you, consider liking the video and subscribing for more everyday AI ideas. The board itself can stay simple: a path, a few locations, and spaces that trigger a card or a small decision. She asks for a layout that can be drawn by hand and printed on ordinary paper, avoiding expensive production requirements. The first layout is crowded, so she removes decorative details and makes the route easier to follow at a glance. A small set of colored wooden pieces gives each player a marker without requiring custom manufacturing. She then asks AI to help write instructions in plain language, with one example turn that demonstrates the rules. The wording sounds polished but leaves one important question unanswered: what happens when two players reach the same space? She makes the decision herself, chooses a simple shared-space rule, and updates the instruction sheet. Now the pieces, cards, route, and instructions form a prototype that can be tested without special equipment. A first playthrough reveals that one card interrupts the game too often and another choice is not meaningful. She records the confusing moments instead of assuming that a promising-looking design is already finished. AI helps turn those notes into possible revisions, but the players decide which changes make the experience better. A second test feels smoother because the instructions are shorter and every card gives players a clear choice. The finished prototype is not a mass-produced product, and it has not been proven suitable for every group. Its value is more personal: a family idea has become an activity they can revise together and make their own. What would you put into a game made for your family? Leave your idea in the comments, and next time I will explore: Can AI Plan a Weekend Trip That Actually Fits Your Budget? She keeps the prototype deliberately low-cost, so the family can change the board after every play session without wasting materials.",
-    "description": "A family game night can start with a simple problem: the games on the shelf do not quite match the people around the table. This story explores how an ordinary person could use AI as a creative partner to develop a custom board-game concept around a family's interests, favorite places, and shared jokes. The process moves from a rough idea to a theme, a simple set of rules, a board layout, cards, and a prototype made with ordinary materials. The emphasis is on practical creative assistance rather than a claim that AI can independently produce a perfectly balanced game. Human decisions still matter: rules need testing, instructions need clarification, and the final design should be enjoyable for the actual players. The result is a realistic example of using AI to move a personal idea toward something tangible that people can gather around and play.  The episode also shows why a prototype should be tested with the intended players before anyone treats the rules as finished. The aim is a usable first version, not a claim of instant professional game design.",
+    "narration": "The dining table is ready for game night, but the familiar boxes no longer excite this family. One person decides to make something personal. She wants a game built around the family's favorite places, shared memories, and the small adventures they talk about together. The challenge is not simply drawing a colorful board. A playable game needs a clear goal, understandable turns, and fair choices. She begins by listing what the players enjoy: nature walks, cooking, friendly competition, and stories about neighborhood discoveries. The group has different ages and patience levels, so the game must be welcoming without feeling childish or overly complicated. A useful first step is asking AI for several possible game themes based on those interests, rather than accepting its first suggestion. One suggestion becomes a cooperative neighborhood adventure in which players collect useful discoveries before reaching a shared destination. She asks for a simple objective and a short turn sequence that a first-time player could understand after a brief explanation. The first draft has too many special rules, so she asks for a simpler version with fewer exceptions and clearer choices. AI can offer alternatives quickly, but it cannot know which rules will feel fun around this particular family's table. She chooses a shared objective: everyone succeeds by gathering a small collection of discoveries, not by eliminating another player. That decision gives the game a friendly tone and reduces the pressure on younger or less competitive players. Next, she asks AI to suggest event cards that create interesting decisions without relying on obscure facts or complicated arithmetic. The suggestions include a shortcut, a weather delay, a helpful neighbor, and a choice between two routes. She removes ideas that depend on luck alone and keeps choices that let players discuss what they would do. If this kind of practical creative experiment interests you, consider liking the video and subscribing for more everyday AI ideas. The board itself can stay simple: a path, a few locations, and spaces that trigger a card or a small decision. She asks for a layout that can be drawn by hand and printed on ordinary paper, avoiding expensive production requirements. The first layout is crowded, so she removes decorative details and makes the route easier to follow at a glance. A small set of colored wooden pieces gives each player a marker without requiring custom manufacturing. She keeps the prototype deliberately low-cost, so the family can change the board after every play session without wasting materials. She then asks AI to help write instructions in plain language, with one example turn that demonstrates the rules. The wording sounds polished but leaves one important question unanswered: what happens when two players reach the same space? She makes the decision herself, chooses a simple shared-space rule, and updates the instruction sheet. Now the pieces, cards, route, and instructions form a prototype that can be tested without special equipment. A first playthrough reveals that one card interrupts the game too often and another choice is not meaningful. She records the confusing moments instead of assuming that a promising-looking design is already finished. AI helps turn those notes into possible revisions, but the players decide which changes make the experience better. A second test feels smoother because the instructions are shorter and every card gives players a clear choice. The finished prototype is not a mass-produced product, and it has not been proven suitable for every group. Its value is more personal: a family idea has become an activity they can revise together and make their own. What would you put into a game made for your family? Leave your idea in the comments, and next time I will explore: Can AI Plan a Weekend Trip That Actually Fits Your Budget?",
+    "description": "A family game night can start with a simple problem: the games on the shelf do not quite match the people around the table. This story explores how an ordinary person could use AI as a creative partner to develop a custom board-game concept around a family's interests, favorite places, and shared jokes. The process moves from a rough idea to a theme, a simple set of rules, a board layout, cards, and a prototype made with ordinary materials. The emphasis is on practical creative assistance rather than a claim that AI can independently produce a perfectly balanced game. Human decisions still matter: rules need testing, instructions need clarification, and the final design should be enjoyable for the actual players. The result is a realistic example of using AI to move a personal idea toward something tangible that people can gather around and play. The episode also shows why a prototype should be tested with the intended players before anyone treats the rules as finished. The aim is a usable first version, not a claim of instant professional game design.",
     "tags": [
       "ai creativity",
       "board game design",
@@ -60,9 +65,9 @@
         "narration": "The challenge is not simply drawing a colorful board. A playable game needs a clear goal, understandable turns, and fair choices.",
         "camera": "zoom_out",
         "visual": {
-          "character": "none",
-          "action": "wide environmental shot of a clean tabletop with a blank sheet, pencil, and a small stack of blank cards; no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
-          "expression": "neutral",
+          "character": "woman",
+          "action": "medium single shot in a bright home office; the woman sits at a clean table with a blank sheet of paper, a pencil resting in her hand, and a small stack of blank cards nearby, thinking quietly about what a playable game needs. A 36-year-old woman with an oval face, dark-brown shoulder-length wavy hair, brown eyes, medium olive skin, an average build, wearing a forest-green knit sweater, dark jeans, and simple white sneakers. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
           "background": "sunlit home office",
           "objects": [
             "pen",
@@ -90,9 +95,9 @@
         "narration": "The group has different ages and patience levels, so the game must be welcoming without feeling childish or overly complicated.",
         "camera": "pan_up",
         "visual": {
-          "character": "none",
-          "action": "wide shot of a simple family dining area with four empty chairs around a table; no people, no game pieces. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
-          "expression": "neutral",
+          "character": "woman",
+          "action": "medium single shot in a family dining room; the woman stands beside the empty dining table with four chairs around it, one hand resting on a chair back, thinking about the different ages and patience levels around her table. A 36-year-old woman with an oval face, dark-brown shoulder-length wavy hair, brown eyes, medium olive skin, an average build, wearing a forest-green knit sweater, dark jeans, and simple white sneakers. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
           "background": "kitchen",
           "objects": [
             "table",
@@ -119,11 +124,12 @@
         "narration": "One suggestion becomes a cooperative neighborhood adventure in which players collect useful discoveries before reaching a shared destination.",
         "camera": "zoom_in",
         "visual": {
-          "character": "none",
-          "action": "wide tabletop concept arrangement: a hand-drawn neighborhood path on plain paper with a few blank tokens; no readable text, no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
-          "expression": "neutral",
+          "character": "woman",
+          "action": "medium single shot in a bright home office; the woman leans over the table drawing a simple winding neighborhood path on plain paper, a few blank wooden tokens beside her, focused on the route. A 36-year-old woman with an oval face, dark-brown shoulder-length wavy hair, brown eyes, medium olive skin, an average build, wearing a forest-green knit sweater, dark jeans, and simple white sneakers. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "hopeful",
           "background": "sunlit home office",
           "objects": [
+            "pen",
             "table"
           ]
         }
@@ -173,9 +179,9 @@
         "narration": "She chooses a shared objective: everyone succeeds by gathering a small collection of discoveries, not by eliminating another player.",
         "camera": "pan_up",
         "visual": {
-          "character": "none",
-          "action": "medium-wide tabletop shot of simple wooden counters and blank cards arranged around a paper path; no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
-          "expression": "neutral",
+          "character": "woman",
+          "action": "medium single shot in a bright home office; the woman arranges a few plain wooden counters and blank cards around a paper path on the table, showing a shared goal in motion. A 36-year-old woman with an oval face, dark-brown shoulder-length wavy hair, brown eyes, medium olive skin, an average build, wearing a forest-green knit sweater, dark jeans, and simple white sneakers. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "confident",
           "background": "sunlit home office",
           "objects": [
             "table",
@@ -215,9 +221,9 @@
         "narration": "The suggestions include a shortcut, a weather delay, a helpful neighbor, and a choice between two routes.",
         "camera": "pan_right",
         "visual": {
-          "character": "none",
-          "action": "product-detail shot of four plain illustrated concept cards with simple nonverbal symbols; no readable words, no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
-          "expression": "neutral",
+          "character": "woman",
+          "action": "medium single shot in a quiet living room; the woman sits at the table holding up four plain illustrated concept cards with simple nonverbal symbols, studying them carefully. A 36-year-old woman with an oval face, dark-brown shoulder-length wavy hair, brown eyes, medium olive skin, an average build, wearing a forest-green knit sweater, dark jeans, and simple white sneakers. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
           "background": "quiet living room",
           "objects": [
             "card"
@@ -254,9 +260,9 @@
         "narration": "The board itself can stay simple: a path, a few locations, and spaces that trigger a card or a small decision.",
         "camera": "pan_up",
         "visual": {
-          "character": "none",
-          "action": "top-down wide tabletop view of a pencil-drawn winding path on plain paper, with a few colored circles and blank spaces. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
-          "expression": "neutral",
+          "character": "woman",
+          "action": "medium single shot in a bright home office; the woman leans over a large sheet of paper sketching a winding pencil-drawn path with a few colored circles and blank spaces, the board staying deliberately simple. A 36-year-old woman with an oval face, dark-brown shoulder-length wavy hair, brown eyes, medium olive skin, an average build, wearing a forest-green knit sweater, dark jeans, and simple white sneakers. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "focused",
           "background": "sunlit home office",
           "objects": [
             "pen",
@@ -281,9 +287,9 @@
         "narration": "The first layout is crowded, so she removes decorative details and makes the route easier to follow at a glance.",
         "camera": "zoom_in",
         "visual": {
-          "character": "none",
-          "action": "wide tabletop shot of a clean simplified paper game board with a single winding route and generous empty space. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
-          "expression": "neutral",
+          "character": "woman",
+          "action": "medium single shot in a bright home office; the woman looks down at her simplified paper game board with a single winding route and generous empty space, quietly satisfied with the cleaner layout. A 36-year-old woman with an oval face, dark-brown shoulder-length wavy hair, brown eyes, medium olive skin, an average build, wearing a forest-green knit sweater, dark jeans, and simple white sneakers. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "relieved",
           "background": "sunlit home office",
           "objects": [
             "table"
@@ -299,6 +305,20 @@
           "expression": "neutral",
           "background": "quiet living room",
           "objects": []
+        }
+      },
+      {
+        "narration": "She keeps the prototype deliberately low-cost, so the family can change the board after every play session without wasting materials.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot in a quiet living room; the woman sorts the handmade paper board, blank cards, and ordinary stationery on the table, deliberately keeping the prototype low-cost. A 36-year-old woman with an oval face, dark-brown shoulder-length wavy hair, brown eyes, medium olive skin, an average build, wearing a forest-green knit sweater, dark jeans, and simple white sneakers. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
+          "background": "quiet living room",
+          "objects": [
+            "table",
+            "card"
+          ]
         }
       },
       {
@@ -318,9 +338,9 @@
         "narration": "The wording sounds polished but leaves one important question unanswered: what happens when two players reach the same space?",
         "camera": "pan_left",
         "visual": {
-          "character": "none",
-          "action": "wide tabletop shot of two colored wooden counters positioned on the same circle of a paper path; no text. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
-          "expression": "neutral",
+          "character": "woman",
+          "action": "over-the-shoulder medium shot in a bright home office; the woman looks down at two colored wooden counters resting on the same circle of her paper path, thinking through the unanswered rule. A 36-year-old woman with an oval face, dark-brown shoulder-length wavy hair, brown eyes, medium olive skin, an average build, wearing a forest-green knit sweater, dark jeans, and simple white sneakers. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
           "background": "sunlit home office",
           "objects": [
             "table"
@@ -342,9 +362,9 @@
         "narration": "Now the pieces, cards, route, and instructions form a prototype that can be tested without special equipment.",
         "camera": "pan_down",
         "visual": {
-          "character": "none",
-          "action": "wide tabletop shot of a complete handmade paper board game, blank cards, colored counters, and folded instructions; no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
-          "expression": "neutral",
+          "character": "woman",
+          "action": "medium single shot in a bright home office; the woman stands beside the finished handmade prototype — paper board, blank cards, colored counters, and folded instructions — ready for a test. A 36-year-old woman with an oval face, dark-brown shoulder-length wavy hair, brown eyes, medium olive skin, an average build, wearing a forest-green knit sweater, dark jeans, and simple white sneakers. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "hopeful",
           "background": "sunlit home office",
           "objects": [
             "table",
@@ -356,9 +376,9 @@
         "narration": "A first playthrough reveals that one card interrupts the game too often and another choice is not meaningful.",
         "camera": "zoom_in",
         "visual": {
-          "character": "none",
-          "action": "wide shot of the prototype on a dining table with several cards set aside for review; no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
-          "expression": "neutral",
+          "character": "couple",
+          "action": "medium two-person shot in a warm dining room; the woman and the man sit across the table playing the first prototype, with a few event cards set aside for review. The woman: A 36-year-old woman with an oval face, dark-brown shoulder-length wavy hair, brown eyes, medium olive skin, an average build, wearing a forest-green knit sweater, dark jeans, and simple white sneakers. The man: A 39-year-old man with a square face, short dark-brown hair with a little grey at the temples, light stubble, warm brown eyes, an average build, wearing a charcoal crewneck sweater and dark jeans. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "focused",
           "background": "kitchen",
           "objects": [
             "table",
@@ -398,9 +418,9 @@
         "narration": "A second test feels smoother because the instructions are shorter and every card gives players a clear choice.",
         "camera": "pan_left",
         "visual": {
-          "character": "none",
-          "action": "wide shot of the revised paper board game laid out neatly, with cards grouped beside the route; no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
-          "expression": "neutral",
+          "character": "couple",
+          "action": "medium two-person shot in a quiet living room; the woman and the man sit across a clean table playing the revised prototype, the paper board laid out neatly with cards grouped beside the route. The woman: A 36-year-old woman with an oval face, dark-brown shoulder-length wavy hair, brown eyes, medium olive skin, an average build, wearing a forest-green knit sweater, dark jeans, and simple white sneakers. The man: A 39-year-old man with a square face, short dark-brown hair with a little grey at the temples, light stubble, warm brown eyes, an average build, wearing a charcoal crewneck sweater and dark jeans. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "hopeful",
           "background": "quiet living room",
           "objects": [
             "card"
@@ -424,9 +444,9 @@
         "narration": "Its value is more personal: a family idea has become an activity they can revise together and make their own.",
         "camera": "pan_down",
         "visual": {
-          "character": "none",
-          "action": "wide warm dining-room shot with the completed prototype centered on the table; no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
-          "expression": "neutral",
+          "character": "couple",
+          "action": "medium two-person shot in a warm dining room; the woman and the man sit at the table with the finished handmade game between them, both quietly pleased. The woman: A 36-year-old woman with an oval face, dark-brown shoulder-length wavy hair, brown eyes, medium olive skin, an average build, wearing a forest-green knit sweater, dark jeans, and simple white sneakers. The man: A 39-year-old man with a square face, short dark-brown hair with a little grey at the temples, light stubble, warm brown eyes, an average build, wearing a charcoal crewneck sweater and dark jeans. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "delighted",
           "background": "kitchen",
           "objects": [
             "table"
@@ -445,20 +465,6 @@
             "table"
           ]
         }
-      },
-      {
-        "narration": "She keeps the prototype deliberately low-cost, so the family can change the board after every play session without wasting materials.",
-        "camera": "pan_right",
-        "visual": {
-          "character": "none",
-          "action": "Wide tabletop view of a handmade paper board game, blank cards, colored wooden counters, and ordinary stationery on a clean dining table. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
-          "expression": "neutral",
-          "background": "kitchen",
-          "objects": [
-            "table",
-            "card"
-          ]
-        }
       }
     ],
     "thumbnail_visual": {
@@ -472,7 +478,7 @@
   "short": {
     "title": "I Turned Family Ideas into a Board Game with AI",
     "narration": "A family game night feels predictable, so one person decides to create a game built around shared memories. She asks AI for themes inspired by favorite places, nature walks, cooking, and friendly competition. A cooperative neighborhood adventure becomes the strongest idea: everyone works toward one shared goal. AI helps draft short rules and event-card ideas, but the first version is too complicated. She removes confusing exceptions and keeps choices that give players something interesting to discuss. A paper board, colored counters, and simple instructions are enough to make a first prototype. Playtesting exposes confusing rules, so she revises them with help from AI and feedback from the players. AI can help turn an idea into a starting point. The full experiment is on my channel; follow for more practical AI ideas.",
-    "description": "A family game night inspires a custom board-game idea. See how AI can help shape a theme, simple rules, cards, and a paper prototype—and why real playtesting still matters.",
+    "description": "A predictable family game night becomes an unexpected creative project. This short follows an ordinary person using AI to develop a custom board-game concept around the family's shared memories, favorite places, and small adventures. You'll see how AI can help brainstorm themes, shape a simple shared objective, suggest event cards, and draft first instructions — and where the process still needs a human decision. The first version turns out too complicated, so the rules get simplified. A paper board, colored counters, and a simple notebook turn the idea into a real, low-cost prototype. Real playtesting exposes confusing rules, and a second round of revisions follows. The point is not that AI can design a perfect game on its own. It is a practical starting point that a real family can shape, test, and make their own. This is a realistic experiment, not a claim of instant professional game design. The full experiment is on the channel.",
     "tags": [
       "ai creativity",
       "board game",
@@ -512,11 +518,12 @@
         "narration": "A cooperative neighborhood adventure becomes the strongest idea: everyone works toward one shared goal.",
         "camera": "zoom_out",
         "visual": {
-          "character": "none",
-          "action": "vertical 9:16 framing, subject centered; simple paper path and a few wooden counters on a clean tabletop. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
-          "expression": "neutral",
+          "character": "woman",
+          "action": "vertical 9:16 framing, subject centered; medium shot of the woman sketching a simple winding path on plain paper at the table, a few blank wooden tokens beside her. A 36-year-old woman with an oval face, dark-brown shoulder-length wavy hair, brown eyes, medium olive skin, an average build, wearing a forest-green knit sweater, dark jeans, and simple white sneakers. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "hopeful",
           "background": "sunlit home office",
           "objects": [
+            "pen",
             "table"
           ]
         }
@@ -574,12 +581,13 @@
         "narration": "AI can help turn an idea into a starting point. The full experiment is on my channel; follow for more practical AI ideas.",
         "camera": "pan_right",
         "visual": {
-          "character": "none",
-          "action": "vertical 9:16 framing, subject centered; finished handmade board game neatly displayed on the dining table, no text. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
-          "expression": "neutral",
+          "character": "couple",
+          "action": "vertical 9:16 framing, subject centered; medium two-person shot of the woman and the man at the dining table with the finished handmade game between them, both quietly pleased. The woman: A 36-year-old woman with an oval face, dark-brown shoulder-length wavy hair, brown eyes, medium olive skin, an average build, wearing a forest-green knit sweater, dark jeans, and simple white sneakers. The man: A 39-year-old man with a square face, short dark-brown hair with a little grey at the temples, light stubble, warm brown eyes, an average build, wearing a charcoal crewneck sweater and dark jeans. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "delighted",
           "background": "kitchen",
           "objects": [
-            "table"
+            "table",
+            "card"
           ]
         }
       }
