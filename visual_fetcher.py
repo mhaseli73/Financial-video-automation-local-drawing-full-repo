@@ -1,13 +1,16 @@
-"""Generate documentary scene images for Living on the Edge via Cloudflare Workers AI (FLUX.1 Schnell).
+"""Generate scene images for Everyday AI Lab via Cloudflare Workers AI (FLUX.1 Schnell).
 
 Reads output/scene_plans/*.json (created by library_runner), calls Cloudflare's
 FLUX.1 Schnell endpoint for each scene, and saves JPEGs at the exact sizes the
 video renderer expects. Images already on disk are skipped (cached) unless
 FORCE_REGENERATE=1 is set.
 
-Style: National Geographic style documentary photography.
-Photorealistic, realistic, respectful, modern. No cartoons. No close-ups.
-No blood, no violence. Prompt length must be <= 2048 characters (Cloudflare limit).
+Style: photorealistic cinematic photography showing the real-world result of
+an AI-assisted project — a finished house, a completed book, a studio
+workspace, a small business storefront. Real environments, natural light,
+respectful and human. Never AI logos, robots, computer screens, or software
+interfaces. Prompt length must stay <= 2000 characters (Cloudflare limit is
+2048).
 """
 import base64
 import os
@@ -29,32 +32,36 @@ ENDPOINT = (
 )
 FORCE = os.getenv("FORCE_REGENERATE", "0") == "1"
 
-# Hard limit from Cloudflare: prompt must be <= 2048 characters.
+# Hard limit from Cloudflare: prompt must be <= 2048 characters. Leave headroom.
 MAX_PROMPT_CHARS = 2000
 
-# Living on the Edge style: National Geographic style documentary photography.
+# Everyday AI Lab style: photorealistic, cinematic, results-focused.
 STYLE_PREFIX = (
-    "National Geographic style documentary photography, ultra-realistic, "
-    "medium-wide environmental shot showing people and their surroundings, "
-    "natural daylight, 35mm lens, "
-    "authentic, respectful, human, raw and realistic, "
+    "Photorealistic cinematic documentary photography, ultra-realistic, "
+    "medium-wide environmental shot showing the real-world result of a creative "
+    "or everyday AI-assisted project, natural light, 35mm lens, "
+    "professional photography aesthetics, detailed materials and textures, "
+    "realistic proportions, authentic, respectful, human, "
 )
 
 STYLE_SUFFIX = (
-    ", clear environmental focal point, "
-    "authentic natural expressions, "
+    ", clear focal point, authentic natural expressions, "
     "absolutely no text, no letters, no numbers, no words, "
     "no signature, no watermark, no logo, "
-    "no blood, no wounds, no injuries, no gore, no violence"
+    "no cartoon, no illustration, no anime, "
+    "no AI logo, no robot, no circuit board, no glowing digital brain, "
+    "no computer screen, no software interface, no dashboard, no collage, no split screen"
 )
 
-# Thumbnail-specific instruction kept short so total prompt stays <= 2000 chars.
+# Thumbnail-specific framing. Subject on the right, clean space on the left
+# for the text overlay. Communicate the result or challenge — not a computer.
 THUMBNAIL_INSTRUCTION = (
-    "Thumbnail: main subject(s) on the RIGHT side of the frame, medium shot, "
-    "facing or angled toward the environment, natural authentic expression, "
-    "the harsh environment clearly visible on the LEFT or in the background, "
-    "uncluttered open area on the left for text, strong contrast, "
-    "natural dramatic lighting, no text, no blood, no injuries, no close-up. "
+    "Thumbnail composition: main subject(s) or completed result on the RIGHT "
+    "third of the frame, medium shot, angled toward the result or environment, "
+    "natural authentic expression, the result or challenge clearly visible on "
+    "the LEFT or in the background, uncluttered open area on the left for text, "
+    "strong contrast, natural dramatic lighting, no text, no computer screen, "
+    "no AI logo, no close-up. "
 )
 
 
@@ -91,8 +98,8 @@ def _fit_prompt(body: str, suffix: str) -> str:
 
 
 def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
-    """Convert a scene's visual dict into a National Geographic documentary image prompt."""
-    character = str(visual.get("character", "people")).lower()
+    """Convert a scene's visual dict into an Everyday AI Lab image prompt."""
+    character = str(visual.get("character", "person")).lower()
     action = _short(visual.get("action", ""), 380)
     expression = _short(visual.get("expression", "neutral"), 60)
     background = _short(visual.get("background", "plain"), 60)
@@ -104,20 +111,21 @@ def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
         parts.append(THUMBNAIL_INSTRUCTION)
 
     if character in ("none", "object_only", "no_character"):
+        # Result / environment / product shot with no people.
         if action:
             parts.append(f"Environmental composition: {action}. ")
         if objects:
             parts.append(f"Showing {', '.join(objects)}. ")
     else:
+        # Any named-character value (man, woman, person, couple, etc.) routes
+        # through this branch. The `action` text carries the full character
+        # description and shot details, so the branch only adds safe styling.
         subject = action or "standing in their environment"
-        # Generic documentary people branch — used by 'people' and by any
-        # community-specific values the model might write (e.g. 'inuit_family',
-        # 'herders', 'children'), because the descriptive text lives in `action`.
-        parts.append(f"Photorealistic local people, {subject}. ")
+        parts.append(f"Photorealistic scene, {subject}. ")
         parts.append(
             f"Natural authentic {expression} expression. "
-            "Medium-wide environmental shot with full or upper body visible in the terrain, "
-            "not a close-up. "
+            "Medium-wide environmental shot with full or upper body visible in "
+            "the setting, not a close-up. "
         )
         if objects:
             parts.append(f"Including {', '.join(objects)}. ")
