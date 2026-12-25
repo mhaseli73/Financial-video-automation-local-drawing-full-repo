@@ -1,0 +1,654 @@
+{
+  "id": "everyday_ai_002",
+  "enabled": true,
+  "title": "Can AI Plan a Weekend Trip That Actually Fits Your Budget?",
+  "theme": "Everyday AI",
+  "topic_angle": "Building a realistic short-trip plan around time, budget, interests, and travel constraints",
+  "style": "story",
+  "thumb_text": "A BETTER WEEKEND",
+  "thumb_highlight": "WEEKEND",
+  "characters": [
+    {
+      "character_id": "character_A",
+      "role": "main person",
+      "visual_identity": "A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes."
+    }
+  ],
+  "long": {
+    "title": "Can AI Plan a Weekend Trip That Actually Fits Your Budget?",
+    "narration": "Friday evening arrives, and a traveler has two free days but no plan that fits his budget or available time. He wants a change of scenery, good food, and one memorable activity without spending the weekend rushing between places. The first problem is that attractive travel ideas often ignore transport time, meal costs, and the limits of a short weekend. He writes down his actual constraints: departure window, return time, total spending limit, and the activities he enjoys. He also notes practical needs, including a comfortable pace, reliable transport, and enough time to eat without rushing. Rather than asking AI for a generic list of attractions, he gives it the limits that matter to him. AI can organize the brief into possible destinations and a draft schedule, but the suggestions are only starting points. He compares places that are reachable within the available travel window instead of choosing the most exciting distant option. A nearby city emerges as a better fit because less time in transit leaves more time for the actual visit. The next task is grouping activities by area so he does not cross the city repeatedly. He asks AI to arrange a relaxed sequence with one main activity, a meal break, and an optional stop. The first schedule looks efficient on paper but leaves almost no time for unexpected delays or simply sitting down. He asks for a slower version with realistic gaps between locations and a clear point where the day can end. The plan now includes a central activity, nearby food options, and a flexible afternoon rather than a checklist. Before relying on it, he checks current transport schedules directly with the operator and confirms the route still works. He verifies attraction opening times and ticket requirements through the official venue information, not an AI guess. If these practical AI experiments are useful, consider liking the video and subscribing for more everyday applications. Accommodation is another budget risk, so he compares the total cost, location, and cancellation conditions before choosing. He keeps food spending realistic by planning one special meal and leaving room for inexpensive local choices. The itinerary includes a backup indoor activity in case rain makes the outdoor plan unpleasant. AI helps generate alternatives, but it cannot guarantee that a venue will be open or a service will run. He marks the details that must be checked again on the day, especially transport changes and weather. The budget is divided into travel, accommodation, food, tickets, and a small reserve for surprises. That reserve matters because a plan that uses every last unit of money is fragile. He also keeps the schedule adjustable, with one optional stop that can be removed without spoiling the day. The finished plan feels more useful because it reflects his real limits rather than an imaginary perfect holiday. It is still his responsibility to confirm prices, bookings, local rules, and the latest travel information. AI has helped turn scattered ideas into a clear sequence, while human checking has kept the plan grounded. A good itinerary is not a race to visit everything; it protects time for the experience that matters most. The traveler now has a plan, a budget limit, and alternatives instead of a stressful list of guesses. Where would you go with one free weekend and a fixed budget? Leave your idea in the comments. Next: Can AI Create a Professional Product Campaign for a Tiny Business? He saves the final schedule with verified links and contact details, so the plan can be checked again before departure. A flexible weekend plan should make the trip easier, not turn every hour into another obligation.",
+    "description": "A weekend away sounds simple until travel time, accommodation, meals, opening hours, and a limited budget all compete for attention. This episode follows one traveler as he explores how AI can help organize a realistic short-trip plan. The process begins with constraints: available hours, a spending limit, preferred activities, mobility needs, and a sensible travel radius. AI can help compare possible schedules, group nearby activities, and identify questions that still need checking. It should not be treated as a live booking system or an unquestionable source for current prices, opening times, or transport disruptions. Those details must be verified with current providers before anyone pays or travels. The finished result is a flexible itinerary with room for rest, realistic travel gaps, and alternatives if conditions change. It shows AI as a planning assistant—not a substitute for checking facts or making personal decisions.  The itinerary remains a draft until the traveler confirms every time-sensitive detail. A useful plan should make trade-offs visible, leave room for delays, and support decisions rather than pretending uncertainty has disappeared.",
+    "tags": [
+      "ai travel planning",
+      "weekend trip",
+      "travel budget",
+      "trip itinerary",
+      "everyday ai"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "Friday evening arrives, and a traveler has two free days but no plan that fits his budget or available time.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "man",
+          "action": "medium single shot in a quiet apartment; the man stands beside a small travel bag and an open notebook. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "bag",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "He wants a change of scenery, good food, and one memorable activity without spending the weekend rushing between places.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "man",
+          "action": "medium single shot; the man sits at a kitchen table reviewing a blank calendar page and a notebook. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "focused",
+          "background": "kitchen",
+          "objects": [
+            "notebook",
+            "calendar",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "The first problem is that attractive travel ideas often ignore transport time, meal costs, and the limits of a short weekend.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "none",
+          "action": "wide environmental shot of a small travel bag, paper map, notebook, and calculator arranged on a kitchen table. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "kitchen",
+          "objects": [
+            "notebook",
+            "book",
+            "bag"
+          ]
+        }
+      },
+      {
+        "narration": "He writes down his actual constraints: departure window, return time, total spending limit, and the activities he enjoys.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "man",
+          "action": "medium single shot; the man writes a short planning list in his notebook, natural posture. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "He also notes practical needs, including a comfortable pace, reliable transport, and enough time to eat without rushing.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of a simple notebook beside a watch, wallet, and folded city map; no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "Rather than asking AI for a generic list of attractions, he gives it the limits that matter to him.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "man",
+          "action": "over-the-shoulder medium shot; the man uses a laptop at the kitchen table, screen turned away and unreadable. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "relieved",
+          "background": "kitchen",
+          "objects": [
+            "laptop",
+            "table"
+          ]
+        }
+      },
+      {
+        "narration": "AI can organize the brief into possible destinations and a draft schedule, but the suggestions are only starting points.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of a notebook with several destination names represented by simple blank lines, beside a folded map; no readable text. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "He compares places that are reachable within the available travel window instead of choosing the most exciting distant option.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "man",
+          "action": "medium single shot; the man studies a paper map at the table, one finger resting beside a route. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "focused",
+          "background": "sunlit home office",
+          "objects": [
+            "book",
+            "table"
+          ]
+        }
+      },
+      {
+        "narration": "A nearby city emerges as a better fit because less time in transit leaves more time for the actual visit.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "none",
+          "action": "wide establishing shot of a European city square with ordinary pedestrians at a distance, no identifiable landmarks or signage. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "city street",
+          "objects": []
+        }
+      },
+      {
+        "narration": "The next task is grouping activities by area so he does not cross the city repeatedly.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "none",
+          "action": "top-down shot of a paper city map with three small plain markers clustered in one district; no labels. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": [
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "He asks AI to arrange a relaxed sequence with one main activity, a meal break, and an optional stop.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "man",
+          "action": "medium single shot; the man writes a draft itinerary in a notebook beside a laptop. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "confident",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "laptop",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "The first schedule looks efficient on paper but leaves almost no time for unexpected delays or simply sitting down.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of a crowded handwritten schedule page beside a watch and coffee cup; no readable text. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "He asks for a slower version with realistic gaps between locations and a clear point where the day can end.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "man",
+          "action": "medium single shot; the man revises the itinerary at the kitchen table, calm focused expression. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "table"
+          ]
+        }
+      },
+      {
+        "narration": "The plan now includes a central activity, nearby food options, and a flexible afternoon rather than a checklist.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "none",
+          "action": "wide environmental shot of a simple travel notebook, folded map, and small day bag ready on a chair. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book",
+            "bag"
+          ]
+        }
+      },
+      {
+        "narration": "Before relying on it, he checks current transport schedules directly with the operator and confirms the route still works.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "man",
+          "action": "medium shot; the man checks a phone beside his notebook, screen angled away with no readable interface. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "hopeful",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book",
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "He verifies attraction opening times and ticket requirements through the official venue information, not an AI guess.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of a printed visitor leaflet and a closed laptop on a table; no legible text. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "laptop",
+            "table"
+          ]
+        }
+      },
+      {
+        "narration": "If these practical AI experiments are useful, consider liking the video and subscribing for more everyday applications.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "man",
+          "action": "medium single shot; the man sits with the completed notebook and travel bag, looking thoughtful. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "confident",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "bag",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "Accommodation is another budget risk, so he compares the total cost, location, and cancellation conditions before choosing.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of a notebook, wallet, and simple accommodation comparison notes on a desk; no readable text. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book",
+            "box"
+          ]
+        }
+      },
+      {
+        "narration": "He keeps food spending realistic by planning one special meal and leaving room for inexpensive local choices.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of a modest café table with a simple meal and a paper notebook; no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book",
+            "table"
+          ]
+        }
+      },
+      {
+        "narration": "The itinerary includes a backup indoor activity in case rain makes the outdoor plan unpleasant.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "none",
+          "action": "wide environmental shot of a quiet indoor museum-like gallery with neutral displays and no identifiable artwork. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "exhibition room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "AI helps generate alternatives, but it cannot guarantee that a venue will be open or a service will run.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "man",
+          "action": "medium single shot; the man compares two printed notes at a desk, laptop closed. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "hopeful",
+          "background": "sunlit home office",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "He marks the details that must be checked again on the day, especially transport changes and weather.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "man",
+          "action": "medium single shot; the man circles a few items in his notebook with a pen. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book",
+            "pen"
+          ]
+        }
+      },
+      {
+        "narration": "The budget is divided into travel, accommodation, food, tickets, and a small reserve for surprises.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "none",
+          "action": "top-down shot of a notebook, calculator, wallet, and five neatly separated blank paper slips. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book",
+            "box"
+          ]
+        }
+      },
+      {
+        "narration": "That reserve matters because a plan that uses every last unit of money is fragile.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of a wallet beside a calculator and a small stack of coins, uncluttered tabletop. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "table",
+            "box",
+            "tool"
+          ]
+        }
+      },
+      {
+        "narration": "He also keeps the schedule adjustable, with one optional stop that can be removed without spoiling the day.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of a simple paper itinerary with one separate optional note card; no readable text. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": [
+            "card"
+          ]
+        }
+      },
+      {
+        "narration": "The finished plan feels more useful because it reflects his real limits rather than an imaginary perfect holiday.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "man",
+          "action": "medium single shot; the man reviews the itinerary beside a packed day bag, natural apartment setting. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "focused",
+          "background": "quiet living room",
+          "objects": [
+            "bag"
+          ]
+        }
+      },
+      {
+        "narration": "It is still his responsibility to confirm prices, bookings, local rules, and the latest travel information.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of a travel folder, wallet, phone, and notebook arranged for departure; no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book",
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "AI has helped turn scattered ideas into a clear sequence, while human checking has kept the plan grounded.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of the completed notebook and folded map beside a small packed bag, morning light. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book",
+            "bag"
+          ]
+        }
+      },
+      {
+        "narration": "A good itinerary is not a race to visit everything; it protects time for the experience that matters most.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "none",
+          "action": "wide establishing shot of a peaceful riverside promenade with a few distant pedestrians, calm daylight. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "The traveler now has a plan, a budget limit, and alternatives instead of a stressful list of guesses.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "man",
+          "action": "medium single shot; the man closes his notebook beside the ready travel bag, relaxed expression. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "relieved",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "bag",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "Where would you go with one free weekend and a fixed budget? Leave your idea in the comments. Next: Can AI Create a Professional Product Campaign for a Tiny Business?",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "man",
+          "action": "medium single shot; the man stands near the apartment door holding a small travel bag and notebook. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "bag",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "He saves the final schedule with verified links and contact details, so the plan can be checked again before departure.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "man",
+          "action": "Medium single shot; the man organizes printed travel notes in a small folder beside his notebook, natural apartment setting. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "focused",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "A flexible weekend plan should make the trip easier, not turn every hour into another obligation.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "none",
+          "action": "Wide environmental shot of a peaceful public garden with a bench and open walking path, no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": [
+            "pen"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "none",
+      "action": "Horizontal 16:9 professional photorealistic thumbnail. One clear visual concept representing Building a realistic short-trip plan around time, budget, interests, and travel constraints. Place the main finished result on the RIGHT third of the frame and leave the LEFT side uncluttered for title text overlay. Natural lighting, strong realistic contrast, no people, no computer, no AI logos, no text, no watermarks, no collage.",
+      "expression": "neutral",
+      "background": "plain",
+      "objects": []
+    }
+  },
+  "short": {
+    "title": "Can AI Build a Weekend Trip Around Your Budget?",
+    "narration": "Two free days, one limited budget, and too many travel ideas. A traveler needs a plan that is realistic. He gives AI his departure window, spending limit, interests, and preferred pace. Instead of choosing the farthest attraction, he compares destinations that leave time to enjoy the visit. AI helps group nearby activities into a relaxed schedule with meal breaks and optional stops. But opening hours, ticket rules, transport, and prices must be checked with current official sources. He adds a backup plan and a small reserve for unexpected costs. The result is a flexible plan built around real constraints, not a fantasy schedule. The full planning experiment is on my channel. Follow for more practical ways to use AI. Before leaving, he checks current prices, opening times, and transport details again.",
+    "description": "A limited budget does not have to mean a chaotic weekend. See how AI can organize travel constraints and build a flexible itinerary—while current prices and opening times still need verification.",
+    "tags": [
+      "ai travel",
+      "weekend trip",
+      "travel budget",
+      "ai planning",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "Two free days, one limited budget, and too many travel ideas. A traveler needs a plan that is realistic.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "man",
+          "action": "vertical 9:16 framing, subject centered; the man stands beside a small travel bag and notebook in a quiet apartment. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "bag",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "He gives AI his departure window, spending limit, interests, and preferred pace.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "man",
+          "action": "vertical 9:16 framing, subject centered; the man writes constraints in a notebook beside a laptop with screen turned away. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "focused",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "laptop",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "Instead of choosing the farthest attraction, he compares destinations that leave time to enjoy the visit.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "none",
+          "action": "vertical 9:16 framing, subject centered; folded city map and notebook on a clean table. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "AI helps group nearby activities into a relaxed schedule with meal breaks and optional stops.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "none",
+          "action": "vertical 9:16 framing, subject centered; simple travel notebook, map, and day bag arranged neatly. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book",
+            "bag"
+          ]
+        }
+      },
+      {
+        "narration": "But opening hours, ticket rules, transport, and prices must be checked with current official sources.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "man",
+          "action": "vertical 9:16 framing, subject centered; the man checks a phone beside his itinerary, screen unreadable. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "confident",
+          "background": "quiet living room",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "He adds a backup plan and a small reserve for unexpected costs.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "none",
+          "action": "vertical 9:16 framing, subject centered; wallet, calculator, notebook, and a few coins on a desk. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book",
+            "box"
+          ]
+        }
+      },
+      {
+        "narration": "The result is a flexible plan built around real constraints, not a fantasy schedule.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "man",
+          "action": "vertical 9:16 framing, subject centered; the man closes his notebook beside the packed bag. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "bag",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "The full planning experiment is on my channel. Follow for more practical ways to use AI.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "none",
+          "action": "vertical 9:16 framing, subject centered; travel bag and notebook ready beside the apartment door. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "bag",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "Before leaving, he checks current prices, opening times, and transport details again.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "man",
+          "action": "Medium shot; the man reviews a travel folder beside his packed bag, screen not visible. A 34-year-old man with a gently square face, short dark-blond hair, blue eyes, fair skin, an average build, wearing a navy overshirt over a light-gray T-shirt, dark trousers, and clean casual shoes. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "hopeful",
+          "background": "quiet living room",
+          "objects": [
+            "bag"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "none",
+      "action": "Vertical 9:16 photorealistic thumbnail, one clear centered visual representing Building a realistic short-trip plan around time, budget, interests, and travel constraints. Leave clean space at the top for text overlay. Natural lighting, realistic materials, no people, no computer, no AI logos, no embedded text, no watermarks, no collage.",
+      "expression": "neutral",
+      "background": "plain",
+      "objects": []
+    }
+  }
+}

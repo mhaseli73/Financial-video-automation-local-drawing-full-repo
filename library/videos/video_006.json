@@ -1,0 +1,622 @@
+{
+  "id": "everyday_ai_006",
+  "enabled": true,
+  "title": "Can AI Help You Build a Practical Capsule Wardrobe?",
+  "theme": "Everyday AI",
+  "topic_angle": "Planning a small, versatile wardrobe around existing clothes, lifestyle, and budget",
+  "style": "story",
+  "thumb_text": "FEWER CLOTHES MORE OUTFITS",
+  "thumb_highlight": "MORE",
+  "characters": [
+    {
+      "character_id": "character_A",
+      "role": "main person",
+      "visual_identity": "A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots."
+    }
+  ],
+  "long": {
+    "title": "Can AI Help You Build a Practical Capsule Wardrobe?",
+    "narration": "The wardrobe is full, yet choosing an outfit for an ordinary workday still takes too long. She wants fewer decisions, more combinations, and no unnecessary shopping spree. The first step is understanding what she already owns instead of starting with a fashionable shopping list. She sorts the clothes into categories: work, casual, outer layers, shoes, and items needing repair. She also writes down her routine, climate, comfort preferences, and the occasions she actually dresses for. AI can help organize the list and suggest combinations that use the same pieces in different ways. The first suggestions include outfits that look coordinated but would be uncomfortable for her daily routine. She removes anything that depends on shoes she cannot walk in or layers unsuitable for the local weather. A useful wardrobe is not a collection of idealized photographs; it has to work in real life. She asks AI to build combinations around a few reliable basics she already wears often. A neutral base makes it easier to combine a small number of pieces without every outfit looking identical. She adds one accent color from a scarf and a shirt she already owns. The plan now includes work outfits, relaxed weekend combinations, and one option for a slightly formal occasion. She checks each combination by trying on the actual garments, not by trusting a text suggestion. One combination fails because the jacket is too warm for her usual commute. If these everyday AI experiments are useful, consider liking the video and subscribing for more practical ideas. She updates the plan and adds a lighter layer already hanging in the wardrobe. AI can also identify apparent gaps, but a suggested gap does not automatically mean a purchase is necessary. She first considers whether an existing item can be repaired, altered, or styled differently. A missing basic can sometimes be found second-hand or borrowed for an occasional event. She sets a spending limit and delays buying anything until she has tested the combinations for a week. The plan includes a simple laundry rhythm so the most useful pieces are clean when she needs them. She photographs the combinations for her own reference, keeping the images simple and realistic. The result is a small set of repeatable outfits, not a rigid rule about how many clothes she may own. Some suggestions still fail because AI cannot feel fabric, assess fit, or know how she feels wearing an item. Her own judgment remains the final test for comfort, confidence, weather, and personal taste. The biggest improvement is that every item has a clearer purpose and more than one possible use. She has reduced decision-making without buying a new wardrobe or chasing every trend. AI has helped organize options, while the actual choices remain grounded in her body, routine, and preferences. A practical capsule wardrobe starts with honest inventory, not an expensive makeover. Which clothing item do you wear in more than one way? Leave a comment. Next: Can AI Turn a Local Story into a Self-Guided Walking Tour? She keeps a short list of combinations that work, making weekday choices faster without turning personal style into a strict formula. The plan also leaves room for seasonal changes, because a useful wardrobe must respond to real weather. She checks whether each item works with at least two other pieces before deciding it deserves regular space. A small wardrobe can still offer variety when colors, layers, and everyday needs are considered together. She treats AI's suggestions as prompts to test, not rules she has to follow. After several days, she keeps only the combinations that feel comfortable, suit her routine, and make getting dressed easier.",
+    "description": "A crowded wardrobe does not always make getting dressed easier. This episode follows one person who wants more useful outfit combinations without buying a completely new set of clothes. She begins by listing the pieces she already owns, the situations she dresses for, the local climate, comfort requirements, and a realistic spending limit. AI can help group items, suggest combinations, and identify possible gaps, but it cannot reliably judge fit, fabric feel, or personal comfort from a list alone. The process therefore keeps the person in control: she checks every suggestion against the actual garments, rejects impractical combinations, and considers repairs or second-hand options before buying anything. The result is a practical wardrobe plan built around existing clothes rather than a shopping list. It demonstrates a low-pressure use of AI for everyday organization and decision support.  The goal is to make better use of clothes already in the wardrobe, while leaving room for individual taste and changing needs. No body type, personal style, or fixed number of garments is presented as the correct standard.",
+    "tags": [
+      "ai fashion planning",
+      "capsule wardrobe",
+      "personal style",
+      "wardrobe organization",
+      "everyday ai"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "The wardrobe is full, yet choosing an outfit for an ordinary workday still takes too long.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot in a tidy bedroom; the woman stands beside an open wardrobe with a few garments visible. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
+          "background": "bedroom",
+          "objects": [
+            "pen"
+          ]
+        }
+      },
+      {
+        "narration": "She wants fewer decisions, more combinations, and no unnecessary shopping spree.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot; the woman sits on the bed with a notebook and a small selection of folded clothes. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "focused",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "The first step is understanding what she already owns instead of starting with a fashionable shopping list.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of a neat clothing rail with a limited selection of everyday garments, no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "She sorts the clothes into categories: work, casual, outer layers, shoes, and items needing repair.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot; the woman sorts folded garments on the bed, natural posture. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "She also writes down her routine, climate, comfort preferences, and the occasions she actually dresses for.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot; the woman writes a short wardrobe inventory in a notebook beside folded clothes. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "confident",
+          "background": "bedroom",
+          "objects": [
+            "notebook",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "AI can help organize the list and suggest combinations that use the same pieces in different ways.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "woman",
+          "action": "over-the-shoulder medium shot; the woman uses a laptop at a bedroom desk, screen turned away and unreadable. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "relieved",
+          "background": "bedroom",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "The first suggestions include outfits that look coordinated but would be uncomfortable for her daily routine.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of two simple outfit combinations laid out on a bed, one practical and one impractical, no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "She removes anything that depends on shoes she cannot walk in or layers unsuitable for the local weather.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot; the woman checks a pair of comfortable shoes beside a folded coat. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "focused",
+          "background": "sunlit home office",
+          "objects": [
+            "table"
+          ]
+        }
+      },
+      {
+        "narration": "A useful wardrobe is not a collection of idealized photographs; it has to work in real life.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "none",
+          "action": "wide environmental shot of a modest bedroom with practical everyday clothes arranged neatly. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "bedroom",
+          "objects": []
+        }
+      },
+      {
+        "narration": "She asks AI to build combinations around a few reliable basics she already wears often.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot; the woman selects a neutral sweater and dark trousers from the bed. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "A neutral base makes it easier to combine a small number of pieces without every outfit looking identical.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of three simple neutral garments arranged together on a clean bed, no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "She adds one accent color from a scarf and a shirt she already owns.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "none",
+          "action": "product-detail shot of a folded scarf and shirt in a muted accent color beside neutral clothing. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "The plan now includes work outfits, relaxed weekend combinations, and one option for a slightly formal occasion.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of three distinct everyday outfit combinations laid out separately on a bed, no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "She checks each combination by trying on the actual garments, not by trusting a text suggestion.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot; the woman stands naturally in front of a full-length mirror wearing a simple outfit. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "focused",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "One combination fails because the jacket is too warm for her usual commute.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot; the woman holds a light jacket beside a window, thoughtful expression. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "hopeful",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "If these everyday AI experiments are useful, consider liking the video and subscribing for more practical ideas.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot; the woman sits beside neatly folded clothes and her wardrobe notebook. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "bedroom",
+          "objects": [
+            "notebook",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "She updates the plan and adds a lighter layer already hanging in the wardrobe.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of a light cardigan placed beside a simple outfit on the bed, no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": [
+            "card"
+          ]
+        }
+      },
+      {
+        "narration": "AI can also identify apparent gaps, but a suggested gap does not automatically mean a purchase is necessary.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of a notebook with a short blank checklist beside a wardrobe rail, no readable text. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "bedroom",
+          "objects": [
+            "notebook",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "She first considers whether an existing item can be repaired, altered, or styled differently.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot; the woman examines a loose button on a shirt at a bedroom table. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
+          "background": "bedroom",
+          "objects": [
+            "table"
+          ]
+        }
+      },
+      {
+        "narration": "A missing basic can sometimes be found second-hand or borrowed for an occasional event.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of a clean second-hand clothing rail in a modest shop, no people or readable signs. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "She sets a spending limit and delays buying anything until she has tested the combinations for a week.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot; the woman marks a calendar in her notebook beside a closed wallet. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "hopeful",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "calendar",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "The plan includes a simple laundry rhythm so the most useful pieces are clean when she needs them.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of neatly folded everyday clothes in a laundry basket beside a tidy wardrobe. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "bedroom",
+          "objects": []
+        }
+      },
+      {
+        "narration": "She photographs the combinations for her own reference, keeping the images simple and realistic.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot; the woman photographs a laid-out outfit with a phone, screen not visible. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "confident",
+          "background": "quiet living room",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "The result is a small set of repeatable outfits, not a rigid rule about how many clothes she may own.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of several practical outfits arranged on a bed with clear spacing, no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Some suggestions still fail because AI cannot feel fabric, assess fit, or know how she feels wearing an item.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot; the woman checks the fit of a cardigan in a mirror, natural posture. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
+          "background": "quiet living room",
+          "objects": [
+            "card"
+          ]
+        }
+      },
+      {
+        "narration": "Her own judgment remains the final test for comfort, confidence, weather, and personal taste.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot; the woman chooses between two simple outfits in front of the open wardrobe. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "focused",
+          "background": "bedroom",
+          "objects": [
+            "pen"
+          ]
+        }
+      },
+      {
+        "narration": "The biggest improvement is that every item has a clearer purpose and more than one possible use.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of a tidy wardrobe rail with versatile garments grouped by type, no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "bedroom",
+          "objects": []
+        }
+      },
+      {
+        "narration": "She has reduced decision-making without buying a new wardrobe or chasing every trend.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of a simple bedroom with a neat wardrobe and folded clothes on a chair. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "bedroom",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "AI has helped organize options, while the actual choices remain grounded in her body, routine, and preferences.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot; the woman closes her wardrobe and holds her small planning notebook. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "confident",
+          "background": "bedroom",
+          "objects": [
+            "notebook",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "A practical capsule wardrobe starts with honest inventory, not an expensive makeover.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "none",
+          "action": "wide shot of a small, coordinated set of existing clothes arranged neatly on a bed. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Which clothing item do you wear in more than one way? Leave a comment. Next: Can AI Turn a Local Story into a Self-Guided Walking Tour?",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "woman",
+          "action": "medium single shot; the woman stands beside the organized wardrobe, relaxed expression. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
+          "background": "bedroom",
+          "objects": []
+        }
+      },
+      {
+        "narration": "She keeps a short list of combinations that work, making weekday choices faster without turning personal style into a strict formula.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "woman",
+          "action": "Medium single shot; the woman adds a note to her wardrobe notebook beside neatly folded clothes. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "focused",
+          "background": "bedroom",
+          "objects": [
+            "notebook",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "The plan also leaves room for seasonal changes, because a useful wardrobe must respond to real weather.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "none",
+          "action": "Wide shot of a light jacket, a sweater, and practical shoes arranged neatly on a bedroom chair. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "bedroom",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "She checks whether each item works with at least two other pieces before deciding it deserves regular space.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "woman",
+          "action": "Medium single shot; the woman compares a shirt with two folded garments on the bed. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "A small wardrobe can still offer variety when colors, layers, and everyday needs are considered together.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "none",
+          "action": "Wide shot of several versatile garments arranged in coordinated but distinct outfit combinations on a bed. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "She treats AI's suggestions as prompts to test, not rules she has to follow.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "woman",
+          "action": "Medium single shot; the woman closes her wardrobe notebook beside an organized clothing rail. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "relieved",
+          "background": "bedroom",
+          "objects": [
+            "notebook",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "After several days, she keeps only the combinations that feel comfortable, suit her routine, and make getting dressed easier.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "woman",
+          "action": "Medium single shot; the woman reviews her wardrobe notebook beside a neatly arranged set of everyday clothes. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
+          "background": "bedroom",
+          "objects": [
+            "notebook",
+            "book"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "none",
+      "action": "Horizontal 16:9 professional photorealistic thumbnail. One clear visual concept representing Planning a small, versatile wardrobe around existing clothes, lifestyle, and budget. Place the main finished result on the RIGHT third of the frame and leave the LEFT side uncluttered for title text overlay. Natural lighting, strong realistic contrast, no people, no computer, no AI logos, no text, no watermarks, no collage.",
+      "expression": "neutral",
+      "background": "plain",
+      "objects": []
+    }
+  },
+  "short": {
+    "title": "Can AI Help You Make More Outfits from Fewer Clothes?",
+    "narration": "A full wardrobe can still make everyday outfit choices frustrating. She lists the clothes she already owns, her routine, climate, comfort needs, and budget. AI suggests combinations, but some do not fit her real life. She tries the actual clothes, removes impractical ideas, and uses pieces she already owns. Before buying anything, she considers repairs, second-hand options, and combinations she has not tested. The result is a small set of useful outfits, not a shopping list. AI can organize ideas, but fit, comfort, and personal taste remain human decisions. The full wardrobe experiment is on my channel. Follow for more practical AI ideas. She tests the outfits in real life before buying anything new. The full example is available on my channel.",
+    "description": "A crowded wardrobe can still leave you feeling you have nothing to wear. See how AI can help organize existing clothes into useful combinations without pushing unnecessary shopping.",
+    "tags": [
+      "capsule wardrobe",
+      "ai fashion",
+      "wardrobe tips",
+      "everyday ai",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "A full wardrobe can still make everyday outfit choices frustrating.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "woman",
+          "action": "vertical 9:16 framing, subject centered; the woman stands beside an open wardrobe in a tidy bedroom. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
+          "background": "bedroom",
+          "objects": [
+            "pen"
+          ]
+        }
+      },
+      {
+        "narration": "She lists the clothes she already owns, her routine, climate, comfort needs, and budget.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "woman",
+          "action": "vertical 9:16 framing, subject centered; the woman writes in a notebook beside folded garments. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "focused",
+          "background": "sunlit home office",
+          "objects": [
+            "notebook",
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "AI suggests combinations, but some do not fit her real life.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "none",
+          "action": "vertical 9:16 framing, subject centered; two simple outfit combinations laid out on a bed. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "She tries the actual clothes, removes impractical ideas, and uses pieces she already owns.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "woman",
+          "action": "vertical 9:16 framing, subject centered; the woman checks a practical outfit in a full-length mirror. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Before buying anything, she considers repairs, second-hand options, and combinations she has not tested.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "none",
+          "action": "vertical 9:16 framing, subject centered; a shirt, sewing kit, and folded clothes on a table. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "sunlit home office",
+          "objects": [
+            "table"
+          ]
+        }
+      },
+      {
+        "narration": "The result is a small set of useful outfits, not a shopping list.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "none",
+          "action": "vertical 9:16 framing, subject centered; several coordinated everyday outfits arranged neatly on a bed. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "quiet living room",
+          "objects": []
+        }
+      },
+      {
+        "narration": "AI can organize ideas, but fit, comfort, and personal taste remain human decisions.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "woman",
+          "action": "vertical 9:16 framing, subject centered; the woman chooses between two outfits beside the wardrobe. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "thoughtful",
+          "background": "bedroom",
+          "objects": []
+        }
+      },
+      {
+        "narration": "The full wardrobe experiment is on my channel. Follow for more practical AI ideas.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "none",
+          "action": "vertical 9:16 framing, subject centered; tidy wardrobe with versatile clothes, no people. No people appear. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "neutral",
+          "background": "bedroom",
+          "objects": []
+        }
+      },
+      {
+        "narration": "She tests the outfits in real life before buying anything new. The full example is available on my channel.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "woman",
+          "action": "Medium shot; the woman checks a practical outfit in a full-length mirror. A 31-year-old woman with a softly square face, straight chestnut-brown hair cut just below the shoulders, green eyes, fair skin, a slim-average build, wearing a cream sweater, dark straight-leg trousers, and simple ankle boots. Photorealistic professional documentary photography, natural lighting, realistic proportions and materials, clear uncluttered composition. Vertical 9:16 framing, subject centered. No embedded text, logos, watermarks, collages, split screens, or unrelated objects.",
+          "expression": "hopeful",
+          "background": "quiet living room",
+          "objects": []
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "none",
+      "action": "Vertical 9:16 photorealistic thumbnail, one clear centered visual representing Planning a small, versatile wardrobe around existing clothes, lifestyle, and budget. Leave clean space at the top for text overlay. Natural lighting, realistic materials, no people, no computer, no AI logos, no embedded text, no watermarks, no collage.",
+      "expression": "neutral",
+      "background": "plain",
+      "objects": []
+    }
+  }
+}
