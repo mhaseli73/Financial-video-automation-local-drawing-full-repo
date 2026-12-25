@@ -1,16 +1,15 @@
-"""Uniform-rate calm documentary voiceover generation.
+"""Uniform-rate warm documentary voiceover generation.
 
 Generates one MP3 per video (long and short) from the approved narration
 stored in output/scripts/{video_type}_script.json.
 
-Design choices for "Living on the Edge":
-- No per-scene emotional prosody (the channel uses calm, observational
-  third-person documentary narration).
-- No rate/pitch adjustment, no silence trimming, no audio concatenation.
-- One single TTS request per video, at the default voice speed.
+Design choices for Everyday AI Lab:
+- Warm American male narrator (en-US-AndrewNeural by default).
+- One single TTS request per video at the default voice speed — no prosody
+  manipulation, no per-scene emotional shaping.
+- The video renderer falls back to text-length scene timing automatically.
 
-The video renderer falls back to text-length scene timing automatically,
-because output/audio/{video_type}_scenes/ is not created by this module.
+Override the voice with the TTS_VOICE environment variable (set in daily.yml).
 """
 import asyncio
 import os
@@ -26,17 +25,17 @@ from common import clean_for_speech, load_json
 # VOICE CONFIGURATION
 # ============================================================
 
-DEFAULT_VOICE = "en-US-ChristopherNeural"
+# Warm, natural American male — the Everyday AI Lab channel voice.
+DEFAULT_VOICE = "en-US-AndrewNeural"
 
-# Informational list of Edge neural voices suitable for documentary narration.
-# The active voice is chosen with the TTS_VOICE environment variable,
-# set per repository in .github/workflows/daily.yml.
+# Informational list of Edge neural voices suitable for warm explanatory
+# narration. The active voice is chosen via TTS_VOICE (set in daily.yml).
 VOICES = [
-    "en-US-ChristopherNeural",
-    "en-US-GuyNeural",
-    "en-US-EricNeural",
-    "en-GB-RyanNeural",
-    "en-AU-WilliamNeural",
+    "en-US-AndrewNeural",       # warm, confident, conversational (default)
+    "en-US-ChristopherNeural",  # warm, mature, authoritative
+    "en-US-GuyNeural",          # warm, passionate, confident
+    "en-US-BrianNeural",        # mature, professional, casual
+    "en-US-EricNeural",         # calm, clear (less warm)
 ]
 
 
@@ -85,7 +84,7 @@ def main():
     voice = os.getenv("TTS_VOICE") or DEFAULT_VOICE
 
     print("=" * 55, flush=True)
-    print("STARTING CALM DOCUMENTARY VOICEOVER GENERATION", flush=True)
+    print("STARTING EVERYDAY AI LAB VOICEOVER GENERATION", flush=True)
     print(f"Selected voice: {voice}", flush=True)
     print("=" * 55, flush=True)
 
