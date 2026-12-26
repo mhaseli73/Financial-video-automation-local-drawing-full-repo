@@ -1,10 +1,11 @@
 """Uniform-rate warm documentary voiceover generation.
 
 Generates one MP3 per video (long and short) from the approved narration
-stored in output/scripts/{video_type}_script.json.
+stored in output/scripts/{video_type_script}.json.
 
-Design choices for Everyday AI Lab:
-- Warm American male narrator (en-US-AndrewNeural by default).
+Design choices for What If Tomorrow:
+- Warm, mature American male narrator (en-US-ChristopherNeural by default) —
+  the classic science-documentary voice.
 - One single TTS request per video at the default voice speed — no prosody
   manipulation, no per-scene emotional shaping.
 - The video renderer falls back to text-length scene timing automatically.
@@ -25,14 +26,14 @@ from common import clean_for_speech, load_json
 # VOICE CONFIGURATION
 # ============================================================
 
-# Warm, natural American male — the Everyday AI Lab channel voice.
-DEFAULT_VOICE = "en-US-AndrewNeural"
+# Warm, mature American male — the What If Tomorrow documentary voice.
+DEFAULT_VOICE = "en-US-ChristopherNeural"
 
-# Informational list of Edge neural voices suitable for warm explanatory
-# narration. The active voice is chosen via TTS_VOICE (set in daily.yml).
+# Informational list of Edge neural voices suitable for documentary narration.
+# The active voice is chosen via TTS_VOICE (set in daily.yml).
 VOICES = [
-    "en-US-AndrewNeural",       # warm, confident, conversational (default)
-    "en-US-ChristopherNeural",  # warm, mature, authoritative
+    "en-US-ChristopherNeural",  # warm, mature, authoritative (default)
+    "en-US-AndrewNeural",       # warm, confident, conversational
     "en-US-GuyNeural",          # warm, passionate, confident
     "en-US-BrianNeural",        # mature, professional, casual
     "en-US-EricNeural",         # calm, clear (less warm)
@@ -84,7 +85,7 @@ def main():
     voice = os.getenv("TTS_VOICE") or DEFAULT_VOICE
 
     print("=" * 55, flush=True)
-    print("STARTING EVERYDAY AI LAB VOICEOVER GENERATION", flush=True)
+    print("STARTING WHAT IF TOMORROW VOICEOVER GENERATION", flush=True)
     print(f"Selected voice: {voice}", flush=True)
     print("=" * 55, flush=True)
 
