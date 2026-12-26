@@ -8,6 +8,7 @@ from pathlib import Path
 
 import library_runner
 import visual_fetcher
+import check_images
 import voiceover_generator
 import video_renderer
 import thumbnail_generator
@@ -20,6 +21,7 @@ RESUME_HOURS = 12
 STEPS = [
     ("Select prepared video package", library_runner.main),
     ("Generate scene illustrations", visual_fetcher.main),
+    ("Check and repair images", check_images.auto_repair),
     ("Generate voiceover", voiceover_generator.main),
     ("Render videos", video_renderer.main),
     ("Generate thumbnails", thumbnail_generator.main),
@@ -63,7 +65,7 @@ def clean_generated_files():
 
 
 def run_pipeline():
-    print("Starting prepared-library Survival Moments pipeline (Cloudflare FLUX illustrations).", flush=True)
+    print("Starting prepared-library What If Tomorrow pipeline (Cloudflare FLUX illustrations).", flush=True)
     state = load_state()
     if state:
         print(f"Resuming unfinished run. Completed: {state['done']}", flush=True)
