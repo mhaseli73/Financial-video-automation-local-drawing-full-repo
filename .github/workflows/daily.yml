@@ -53,6 +53,11 @@ jobs:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           TTS_VOICE: en-US-ChristopherNeural
           YT_PRIVACY_STATUS: public
+          # Image QA: local checks always run (zero Cloudflare cost).
+          # Vision checks are opt-in and capped; set VISION_CHECK=0 to disable.
+          VISION_CHECK: "1"
+          MAX_VISION_CALLS: "10"
+          MAX_REPAIRS: "1"
 
       - name: Commit package usage and history
         if: success()
