@@ -1,16 +1,15 @@
-"""Generate scene images for Everyday AI Lab via Cloudflare Workers AI (FLUX.1 Schnell).
+"""Generate scene images for What If Tomorrow via Cloudflare Workers AI (FLUX.1 Schnell).
 
 Reads output/scene_plans/*.json (created by library_runner), calls Cloudflare's
 FLUX.1 Schnell endpoint for each scene, and saves JPEGs at the exact sizes the
 video renderer expects. Images already on disk are skipped (cached) unless
 FORCE_REGENERATE=1 is set.
 
-Style: photorealistic cinematic photography showing the real-world result of
-an AI-assisted project — a finished house, a completed book, a studio
-workspace, a small business storefront. Real environments, natural light,
-respectful and human. Never AI logos, robots, computer screens, or software
-interfaces. Prompt length must stay <= 2000 characters (Cloudflare limit is
-2048).
+Style: photorealistic cinematic science documentary. Realistic photographs or
+live-action documentary frames showing hypothetical scenarios at real-world
+scale — cities, landscapes, environments, infrastructure, ordinary people.
+Never cartoons, anime, fantasy concept art, or plastic faces. Prompt length
+must stay <= 2000 characters (Cloudflare limit is 2048).
 """
 import base64
 import os
@@ -35,34 +34,40 @@ FORCE = os.getenv("FORCE_REGENERATE", "0") == "1"
 # Hard limit from Cloudflare: prompt must be <= 2048 characters. Leave headroom.
 MAX_PROMPT_CHARS = 2000
 
-# Everyday AI Lab style: photorealistic, cinematic, results-focused.
+# What If Tomorrow style: photorealistic science documentary.
 STYLE_PREFIX = (
     "Photorealistic cinematic documentary photography, ultra-realistic, "
-    "medium-wide environmental shot showing the real-world result of a creative "
-    "or everyday AI-assisted project, natural light, 35mm lens, "
-    "professional photography aesthetics, detailed materials and textures, "
-    "realistic proportions, authentic, respectful, human, "
+    "professional documentary cinematography, natural lighting, 35mm lens, "
+    "detailed environmental textures, realistic materials, "
+    "believable weather and atmospheric conditions, "
 )
 
 STYLE_SUFFIX = (
-    ", clear focal point, authentic natural expressions, "
+    ", realistic human anatomy, realistic proportions, "
     "absolutely no text, no letters, no numbers, no words, "
     "no signature, no watermark, no logo, "
-    "no cartoon, no illustration, no anime, "
-    "no AI logo, no robot, no circuit board, no glowing digital brain, "
-    "no computer screen, no software interface, no dashboard, no collage, no split screen"
+    "no cartoon, no illustration, no anime, no comic-book aesthetic, "
+    "no flat vector art, no fantasy concept art, no plastic skin, "
+    "no collage, no split screen, "
+    "no blood, no gore, no graphic injuries"
 )
 
-# Thumbnail-specific framing. Subject on the right, clean space on the left
-# for the text overlay. Communicate the result or challenge — not a computer.
-THUMBNAIL_INSTRUCTION = (
-    "Thumbnail composition: main subject(s) or completed result on the RIGHT "
-    "third of the frame, medium shot, angled toward the result or environment, "
-    "natural authentic expression, the result or challenge clearly visible on "
-    "the LEFT or in the background, uncluttered open area on the left for text, "
-    "strong contrast, natural dramatic lighting, no text, no computer screen, "
-    "no AI logo, no close-up. "
+# Thumbnail composition hints. The model's output is square; save_jpeg crops
+# to 16:9 (long) or 9:16 (short), so the subject must be placed where the crop
+# keeps it and where the text overlay will sit.
+THUMBNAIL_LONG = (
+    "Horizontal 16:9 thumbnail composition: one dominant focal subject positioned "
+    "on the RIGHT third of the frame, clear visual hierarchy, dramatic but "
+    "realistic lighting, strong contrast, left side uncluttered for text overlay. "
 )
+THUMBNAIL_SHORT = (
+    "Vertical 9:16 thumbnail composition: one dominant focal subject positioned "
+    "slightly right of center, clear visual hierarchy, dramatic but realistic "
+    "lighting, strong contrast, top third uncluttered for text overlay. "
+)
+
+# Character values that mean "no named person in the shot".
+_NO_PERSON = {"", "none", "null", "object_only", "no_character", "no_people", "no people"}
 
 
 def _as_list(value):
@@ -84,6 +89,13 @@ def _short(text, max_len):
     return cut.rstrip(",.;: ") + "."
 
 
+def _ensure_period(text: str) -> str:
+    text = (text or "").strip()
+    if not text:
+        return text
+    return text if text[-1] in ".!?" else text + "."
+
+
 def _fit_prompt(body: str, suffix: str) -> str:
     """Return body + suffix, guaranteed <= MAX_PROMPT_CHARS, preserving suffix."""
     budget = MAX_PROMPT_CHARS - len(suffix)
@@ -97,40 +109,45 @@ def _fit_prompt(body: str, suffix: str) -> str:
     return (body + suffix)[:MAX_PROMPT_CHARS]
 
 
-def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
-    """Convert a scene's visual dict into an Everyday AI Lab image prompt."""
-    character = str(visual.get("character", "person")).lower()
+def build_prompt(visual: dict, for_thumbnail: bool = False, vertical: bool = False) -> str:
+    """Convert a scene's visual dict into a What If Tomorrow image prompt."""
+    character = str(visual.get("character") or "").strip().lower()
     action = _short(visual.get("action", ""), 380)
-    expression = _short(visual.get("expression", "neutral"), 60)
-    background = _short(visual.get("background", "plain"), 60)
-    objects = _as_list(visual.get("objects"))[:6]
+    expression = _short(visual.get("expression", ""), 60)
+    background = _short(visual.get("background", ""), 60)
+    objects = [str(o).strip() for o in _as_list(visual.get("objects")) if str(o).strip()][:4]
+    action_l = action.lower()
 
     parts = [STYLE_PREFIX]
 
     if for_thumbnail:
-        parts.append(THUMBNAIL_INSTRUCTION)
+        parts.append(THUMBNAIL_SHORT if vertical else THUMBNAIL_LONG)
+    elif vertical:
+        # Short-video scene on a 9:16 canvas — hint vertical framing if the
+        # author didn't already include it in the action.
+        if "vertical" not in action_l and "9:16" not in action_l:
+            parts.append("Vertical 9:16 framing, subject centered. ")
 
-    if character in ("none", "object_only", "no_character"):
-        # Result / environment / product shot with no people.
-        if action:
-            parts.append(f"Environmental composition: {action}. ")
-        if objects:
-            parts.append(f"Showing {', '.join(objects)}. ")
+    # The action written by the package author is a complete, self-contained
+    # prompt (shot type + subject + environment + lighting). Use it verbatim;
+    # only append expression, objects, and setting when they add information.
+    if action:
+        parts.append(_ensure_period(action) + " ")
+    elif character in _NO_PERSON:
+        parts.append("Wide environmental establishing shot of the scene. ")
     else:
-        # Any named-character value (man, woman, person, couple, etc.) routes
-        # through this branch. The `action` text carries the full character
-        # description and shot details, so the branch only adds safe styling.
-        subject = action or "standing in their environment"
-        parts.append(f"Photorealistic scene, {subject}. ")
-        parts.append(
-            f"Natural authentic {expression} expression. "
-            "Medium-wide environmental shot with full or upper body visible in "
-            "the setting, not a close-up. "
-        )
-        if objects:
-            parts.append(f"Including {', '.join(objects)}. ")
+        parts.append(f"People in the environment ({character}). ")
 
-    parts.append(f"Setting: {background}. ")
+    if expression and expression.lower() != "neutral" and expression.lower() not in action_l:
+        parts.append(f"Emotional tone: {expression}. ")
+
+    if objects:
+        missing = [o for o in objects if o.lower() not in action_l]
+        if missing:
+            parts.append(f"Visible details: {', '.join(missing)}. ")
+
+    if background and background.lower() not in action_l:
+        parts.append(f"Setting: {background}. ")
 
     body = "".join(parts)
     return _fit_prompt(body, STYLE_SUFFIX)
@@ -255,7 +272,7 @@ def main():
                 cached += 1
                 continue
 
-            prompt = build_prompt(scene.get("visual", {}))
+            prompt = build_prompt(scene.get("visual", {}), vertical=is_short)
             print(f"  [{video_type} scene {scene['scene_id']}] generating (prompt {len(prompt)} chars)...")
             raw = generate_image(prompt)
             save_jpeg(raw, path, final_size)
@@ -268,7 +285,11 @@ def main():
             print(f"  [cached] {thumb_path.name}")
             cached += 1
         else:
-            prompt = build_prompt(data.get("thumbnail_visual", {}), for_thumbnail=True)
+            prompt = build_prompt(
+                data.get("thumbnail_visual", {}),
+                for_thumbnail=True,
+                vertical=is_short,
+            )
             print(f"  [{video_type} thumbnail] generating (prompt {len(prompt)} chars)...")
             raw = generate_image(prompt)
             save_jpeg(raw, thumb_path, final_size)
