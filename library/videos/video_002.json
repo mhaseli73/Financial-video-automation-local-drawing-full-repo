@@ -26,7 +26,7 @@
         "camera": "zoom_in",
         "visual": {
           "character": "none",
-          "action": "Wide establishing view of a humid tropical wetland at sunrise, still pools among reeds and forest edges, a dense natural insect habitat without visible mosquitoes. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
+          "action": "Wide establishing view of a humid tropical wetland at sunrise, still pools among reeds and forest edges, calm untouched natural habitat with morning mist over water. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
           "expression": "neutral",
           "background": "tropical wetland at sunrise",
           "objects": [
@@ -53,8 +53,8 @@
         "narration": "Public health could benefit substantially if important disease-transmitting species disappeared. Mosquitoes transmit pathogens responsible for malaria, dengue, yellow fever, and other illnesses. Removing competent vectors would interrupt those specific transmission routes, although other diseases and vectors would remain.",
         "camera": "zoom_out",
         "visual": {
-          "character": "none",
-          "action": "Medium public-health field scene with a female epidemiologist in practical field clothing inspecting a water container and recording observations in a neighborhood courtyard. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
+          "character": "woman",
+          "action": "Medium public-health field scene with a female epidemiologist in practical field clothing inspecting a water container and recording observations in a neighborhood courtyard, natural daylight. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
           "expression": "neutral",
           "background": "urban health fieldwork",
           "objects": [
@@ -110,7 +110,7 @@
         "camera": "pan_down",
         "visual": {
           "character": "none",
-          "action": "Medium wildlife shot of a bat flying above a wetland at dusk, wings extended against a darkening sky with insects faintly visible near water. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
+          "action": "Medium wildlife shot of a bat flying above a wetland at dusk, wings extended against a darkening sky with small insects faintly visible near water. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
           "expression": "neutral",
           "background": "wetland at dusk",
           "objects": [
@@ -138,7 +138,7 @@
         "camera": "zoom_out",
         "visual": {
           "character": "none",
-          "action": "Wide meadow scene with bees, butterflies, and hoverflies visiting flowering plants in bright daylight, diverse pollinators clearly separated in the composition. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
+          "action": "Wide meadow scene with bees, butterflies, and hoverflies visiting flowering plants in bright daylight, diverse pollinators distributed across the composition. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
           "expression": "neutral",
           "background": "flowering meadow",
           "objects": [
@@ -165,8 +165,8 @@
         "narration": "Researchers could not responsibly predict one global ecological outcome from a single thought experiment. Species interactions vary by region, season, and habitat. Some changes might be small, others locally important, and some difficult to detect amid natural variation.",
         "camera": "zoom_in",
         "visual": {
-          "character": "none",
-          "action": "Medium field ecologist in outdoor research clothing collecting insects beside a marsh using a sampling net and labeled specimen containers. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
+          "character": "person",
+          "action": "Medium field ecologist in outdoor research clothing collecting insects beside a marsh using a sampling net and labeled specimen containers, overcast daylight. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
           "expression": "neutral",
           "background": "wetland research site",
           "objects": [
@@ -179,21 +179,7 @@
         "narration": "Human communities would notice a more direct change. Outdoor work, recreation, and tourism in mosquito-heavy regions could become easier. Health systems might see fewer cases of diseases transmitted by the missing mosquito species, depending on local epidemiology.",
         "camera": "pan_up",
         "visual": {
-          "character": "none",
-          "action": "Close-up of a bird feeding nestlings in a natural nest among reeds, adult bird carrying a small insect against a softly blurred wetland background. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
-          "expression": "neutral",
-          "background": "reedbed nesting site",
-          "objects": [
-            "bird nest",
-            "insect"
-          ]
-        }
-      },
-      {
-        "narration": "But public health programs would still need surveillance. Other mosquito species could remain in the scenario if only selected vectors disappeared, and ticks, sand flies, and other disease vectors would continue to transmit their own pathogens.",
-        "camera": "zoom_out",
-        "visual": {
-          "character": "none",
+          "character": "people",
           "action": "Wide urban outdoor café terrace in a warm climate with people comfortably dining at dusk, gardens and streetlights creating a calm public space. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
           "expression": "neutral",
           "background": "subtropical city terrace",
@@ -204,11 +190,11 @@
         }
       },
       {
-        "narration": "Ecologists would monitor wetlands, fish diets, bird breeding success, and plant reproduction over many seasons. The critical question would be whether other organisms replace mosquitoes in the same ecological roles, or whether certain relationships are unusually specialized.",
-        "camera": "pan_right",
+        "narration": "But public health programs would still need surveillance. Other mosquito species could remain in the scenario if only selected vectors disappeared, and ticks, sand flies, and other disease vectors would continue to transmit their own pathogens.",
+        "camera": "zoom_out",
         "visual": {
-          "character": "none",
-          "action": "Medium shot of a vector-control scientist examining a sand fly specimen under a laboratory microscope, careful gloved hands and clean bench setting. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
+          "character": "scientist",
+          "action": "Medium shot of a vector-control scientist in a clean medical entomology laboratory examining a sand fly specimen under a microscope, careful gloved hands and bench setting. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
           "expression": "neutral",
           "background": "medical entomology lab",
           "objects": [
@@ -218,11 +204,25 @@
         }
       },
       {
+        "narration": "Ecologists would monitor wetlands, fish diets, bird breeding success, and plant reproduction over many seasons. The critical question would be whether other organisms replace mosquitoes in the same ecological roles, or whether certain relationships are unusually specialized.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "people",
+          "action": "Medium field ecologists in outdoor research clothing monitoring a marsh with sampling nets and specimen jars, reeds and birds in the background, overcast daylight. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
+          "expression": "neutral",
+          "background": "wetland research site",
+          "objects": [
+            "sampling net",
+            "specimen jars"
+          ]
+        }
+      },
+      {
         "narration": "If you value science that looks beyond the obvious answer, consider liking the documentary and subscribing. It helps this channel investigate complicated questions without turning a simple headline into an unsupported certainty.",
         "camera": "zoom_in",
         "visual": {
           "character": "none",
-          "action": "Aerial view of a mosaic wetland ecosystem with ponds, reed beds, forest margins, and open water showing multiple connected habitats. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
+          "action": "Aerial view of a mosaic wetland ecosystem with ponds, reed beds, forest margins, and open water showing multiple connected habitats, natural daylight. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
           "expression": "neutral",
           "background": "wetland aerial landscape",
           "objects": [
@@ -236,7 +236,7 @@
         "camera": "pan_down",
         "visual": {
           "character": "none",
-          "action": "Documentary presenter standing beside a marsh boardwalk, outdoor field jacket and thoughtful expression, shallow water and reeds behind in late afternoon. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
+          "action": "Wide view of a wooden marsh boardwalk winding through reeds and shallow water in late afternoon light, quiet natural scenery with open water and distant trees. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
           "expression": "neutral",
           "background": "marsh boardwalk",
           "objects": [
@@ -250,7 +250,7 @@
         "camera": "zoom_out",
         "visual": {
           "character": "none",
-          "action": "Wide cinematic view of a wetland at sunset with birds crossing the sky and reflective pools beneath a warm horizon, no single species dominating. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
+          "action": "Wide cinematic view of a wetland at sunset with birds crossing the sky and reflective pools beneath a warm horizon, balanced natural landscape. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
           "expression": "neutral",
           "background": "wetland sunset",
           "objects": [
@@ -262,7 +262,7 @@
     ],
     "thumbnail_visual": {
       "character": "none",
-      "action": "Horizontal 16:9 thumbnail concept with one dominant focal subject representing A hypothetical global disappearance of mosquitoes, examining ecological roles, species-specific food webs, disease transmission, and uncertainty about ecosystem responses.; place the subject on the RIGHT third, leaving the LEFT half clean and uncluttered for title overlay. Dramatic but physically...",
+      "action": "Horizontal 16:9 photorealistic documentary thumbnail. One dominant macro subject: a mosquito resting on a green reed tip on the RIGHT third of the frame, sharply lit with detailed wings and legs; the LEFT half is clean soft-focus wetland water and morning mist, open and uncluttered for title text. Dramatic natural lighting, high contrast, shallow depth of field, realistic nature photography.",
       "expression": "neutral",
       "background": "plain",
       "objects": []
@@ -286,7 +286,7 @@
         "camera": "pan_right",
         "visual": {
           "character": "none",
-          "action": "Vertical 9:16 framing with the main subject centered. Wide establishing view of a humid tropical wetland at sunrise, still pools among reeds and forest edges, a dense natural insect habitat without visible mosquitoes. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
+          "action": "Vertical 9:16 framing with the main subject centered. Wide establishing view of a humid tropical wetland at sunrise, still pools among reeds and forest edges, calm natural habitat with morning mist over water. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
           "expression": "neutral",
           "background": "tropical wetland at sunrise",
           "objects": [
@@ -300,48 +300,6 @@
         "camera": "zoom_out",
         "visual": {
           "character": "none",
-          "action": "Vertical 9:16 framing with the main subject centered. Close-up macro view of a mosquito resting on a leaf beside a shallow pool, delicate legs and wings sharply visible in natural diffuse light. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
-          "expression": "neutral",
-          "background": "wetland leaf close-up",
-          "objects": [
-            "mosquito",
-            "leaf"
-          ]
-        }
-      },
-      {
-        "narration": "Some species visit flowers for nectar and can contribute to pollination.",
-        "camera": "pan_left",
-        "visual": {
-          "character": "none",
-          "action": "Vertical 9:16 framing with the main subject centered. Medium public-health field scene with a female epidemiologist in practical field clothing inspecting a water container and recording observations in a neighborhood courtyard. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
-          "expression": "neutral",
-          "background": "urban health fieldwork",
-          "objects": [
-            "water container",
-            "clipboard"
-          ]
-        }
-      },
-      {
-        "narration": "Most predators have alternatives, and other insects may fill some gaps, so ecological collapse is not inevitable.",
-        "camera": "pan_up",
-        "visual": {
-          "character": "none",
-          "action": "Vertical 9:16 framing with the main subject centered. Macro documentary image of mosquito larvae suspended near the surface of dark freshwater, aquatic vegetation and reflected daylight visible around them. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
-          "expression": "neutral",
-          "background": "freshwater pool",
-          "objects": [
-            "larvae",
-            "aquatic plants"
-          ]
-        }
-      },
-      {
-        "narration": "The full documentary is on my channel. Follow for more What If Tomorrow stories.",
-        "camera": "zoom_in",
-        "visual": {
-          "character": "none",
           "action": "Vertical 9:16 framing with the main subject centered. Underwater close-up of a small freshwater fish feeding among mosquito larvae near submerged vegetation, clear natural pond light and realistic scale. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
           "expression": "neutral",
           "background": "shallow freshwater habitat",
@@ -350,11 +308,53 @@
             "vegetation"
           ]
         }
+      },
+      {
+        "narration": "Some species visit flowers for nectar and can contribute to pollination.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "none",
+          "action": "Vertical 9:16 framing with the main subject centered. Macro close-up of an adult mosquito feeding on nectar from a tiny white flower, pollen grains and flower structure visible in soft natural light. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
+          "expression": "neutral",
+          "background": "wildflower macro scene",
+          "objects": [
+            "mosquito",
+            "flower"
+          ]
+        }
+      },
+      {
+        "narration": "Most predators have alternatives, and other insects may fill some gaps, so ecological collapse is not inevitable.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "none",
+          "action": "Vertical 9:16 framing with the main subject centered. Wide nature shot of a dragonfly hovering above a marsh pool with reeds and rippling water behind it, late-afternoon sunlight and natural colors. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
+          "expression": "neutral",
+          "background": "marsh pool in afternoon",
+          "objects": [
+            "dragonfly",
+            "reeds"
+          ]
+        }
+      },
+      {
+        "narration": "The full documentary is on my channel. Follow for more What If Tomorrow stories.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "none",
+          "action": "Vertical 9:16 framing with the main subject centered. Aerial view of a mosaic wetland ecosystem with ponds, reed beds, forest margins, and open water showing multiple connected habitats. Natural documentary composition, physically plausible details, and lighting consistent with the location and time of day.",
+          "expression": "neutral",
+          "background": "wetland aerial landscape",
+          "objects": [
+            "ponds",
+            "reed beds"
+          ]
+        }
       }
     ],
     "thumbnail_visual": {
       "character": "none",
-      "action": "Vertical 9:16 framing with the main subject centered. Vertical 9:16 thumbnail concept independently composed around one dominant focal subject representing A hypothetical global disappearance of mosquitoes, examining ecological roles, species-specific food webs, disease transmission, and uncertainty about ecosystem responses.; position it slightly RIGHT of center and keep...",
+      "action": "Vertical 9:16 photorealistic documentary thumbnail. One dominant macro subject: a mosquito resting on a green reed tip positioned slightly right of center, sharply lit with detailed wings and legs; the top third is clean soft-focus wetland water and morning mist, open and uncluttered for title text. Dramatic natural lighting, high contrast, shallow depth of field, realistic nature photography.",
       "expression": "neutral",
       "background": "plain",
       "objects": []
