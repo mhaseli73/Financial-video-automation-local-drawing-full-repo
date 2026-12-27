@@ -56,7 +56,7 @@ jobs:
           # Image QA: local checks always run (zero Cloudflare cost).
           # Vision checks are opt-in and capped; set VISION_CHECK=0 to disable.
           VISION_CHECK: "1"
-          MAX_VISION_CALLS: "25"
+          MAX_VISION_CALLS: "50"
           MAX_REPAIRS: "1"
 
       - name: Commit package usage and history
