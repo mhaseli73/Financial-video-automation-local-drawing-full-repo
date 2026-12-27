@@ -518,7 +518,7 @@ def auto_repair():
         # Delete vision-flagged files (respecting MAX_REPAIRS)
         vision_to_delete = []
         for name, r in vision_results.items():
-            if r.get("verdict") not in ("flag", "error"):
+            if r.get("verdict") != "flag":
                 continue
             repairs = cache.get(name, {}).get("repairs", 0)
             if repairs >= MAX_REPAIRS:
