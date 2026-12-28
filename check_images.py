@@ -192,7 +192,8 @@ def check_action_text(action: str, era: str = ""):
         warns.append("mentions an exact number of people "
                      "(FLUX cannot count reliably)")
     for scene, hints in _FACING_HINTS.items():
-        if scene in low and not any(h in low for h in hints):
+        # Word-boundary match so "cinematic" does not trigger "cinema".
+        if re.search(rf"\b{re.escape(scene)}\b", low) and not any(h in low for h in hints):
             warns.append(f"'{scene}' scene without a facing direction")
     if era and re.search(r"\b1[89]\d\d\b", era):
         for word in ("car ", "smartphone", "laptop", "led ", "plastic",
@@ -253,8 +254,48 @@ def _encode_image(path: Path) -> str:
     return f"data:image/jpeg;base64,{b64}"
 
 
-def _parse_verdict(text: str):
-    if not text:
+def _extract_text(value) -> str:
+    """Return a plain string from whatever shape Cloudflare returns.
+
+    Llama 3.2 Vision on Workers AI may return result.response as a dict
+    (e.g. {"content": "..."}) or a list of content blocks instead of a
+    plain string. This unwraps all common shapes.
+    """
+    if value is None:
+        return ""
+    if isinstance(value, str):
+        return value
+    if isinstance(value, dict):
+        for key in ("response", "text", "content", "message", "output"):
+            if key in value:
+                got = _extract_text(value[key])
+                if got:
+                    return got
+        choices = value.get("choices")
+        if isinstance(choices, list) and choices:
+            return _extract_text(choices[0])
+        return ""
+    if isinstance(value, list):
+        parts = [_extract_text(v) for v in value]
+        return "\n".join(p for p in parts if p)
+    return str(value)
+
+
+def _parse_verdict(text):
+    """Extract a JSON object from whatever the vision model returned.
+
+    Accepts a dict/list/str. Returns a dict or None.
+    """
+    if isinstance(text, dict):
+        if "verdict" in text:
+            return text
+        text = json.dumps(text)
+    elif isinstance(text, list):
+        text = json.dumps(text)
+    elif not isinstance(text, str):
+        text = "" if text is None else str(text)
+
+    if not text.strip():
         return None
     try:
         return json.loads(text)
@@ -289,7 +330,15 @@ def _ask_vision(era, narration, no_people_note, data_url) -> str:
     data = r.json()
     if not data.get("success"):
         raise RuntimeError(f"API error: {data.get('errors')}")
-    return (data.get("result") or {}).get("response", "")
+
+    # Llama 3.2 Vision may return result.response as a dict or list.
+    # Unwrap it to a plain string before returning.
+    result = data.get("result")
+    raw = result.get("response") if isinstance(result, dict) else result
+    text = _extract_text(raw)
+    if not text and isinstance(result, dict):
+        text = _extract_text(result)
+    return text
 
 
 # ============================================================================
