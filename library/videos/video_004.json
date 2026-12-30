@@ -81,7 +81,7 @@
         "camera": "pan_down",
         "visual": {
           "character": "none",
-          "action": "Wide shot of an empty rural highway stretching across flat farmland at dawn, no vehicles, dry grass and fence posts along the road, pale morning light.",
+          "action": "Wide shot of an empty rural highway stretching across flat farmland at dawn, dry grass and fence posts along the road, pale morning light.",
           "expression": "neutral",
           "background": "empty rural highway at dawn",
           "objects": ["highway", "fence posts"]
@@ -114,7 +114,7 @@
         "camera": "zoom_out",
         "visual": {
           "character": "man",
-          "action": "Medium shot inside a delivery van cab: a driver studies a dashboard-mounted smartphone showing an approximate map with no readable text, a blurred street through the windshield.",
+          "action": "Medium shot inside a delivery van cab: a driver studies a dashboard-mounted smartphone with a soft blurred glowing map, a street softly blurred through the windshield.",
           "expression": "focused",
           "background": "delivery van cab",
           "objects": ["smartphone", "windshield"]
