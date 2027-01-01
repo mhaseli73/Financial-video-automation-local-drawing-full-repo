@@ -105,7 +105,7 @@ def upload_video(youtube, file_path, title, description, tags, thumbnail_path, i
             "title": make_title(title, is_short),
             "description": make_description(description),
             "tags": make_tags(tags),
-            "categoryId": "28",  # Science & Technology
+            "categoryId": "27",  # Education
             "defaultLanguage": "en",
             "defaultAudioLanguage": "en",
         },
@@ -114,12 +114,22 @@ def upload_video(youtube, file_path, title, description, tags, thumbnail_path, i
             "selfDeclaredMadeForKids": False,
             # YouTube "Altered or synthetic content" disclosure flag.
             # Required because all scene images are AI-generated.
+            # In Studio the matching category is:
+            # "Generate a realistic-looking scene that didn't actually occur".
             "containsSyntheticMedia": True,
+        },
+        # Paid promotion = No. This is a top-level field, NOT inside status.
+        "paidProductPlacementDetails": {
+            "hasPaidProductPlacement": False,
         },
     }
 
     media = MediaFileUpload(file_path, chunksize=-1, resumable=True, mimetype="video/mp4")
-    request = youtube.videos().insert(part="snippet,status", body=body, media_body=media)
+    request = youtube.videos().insert(
+        part="snippet,status,paidProductPlacementDetails",
+        body=body,
+        media_body=media,
+    )
 
     response = None
     while response is None:
